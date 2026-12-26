@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXWorktreeBearing · 工作树归属核对",
+    "description": "将工作树列表快照与目标路径按目录边界核对，列出命中的分支及锁定、游离或可清理状态。 输入 /lxworktrees help 查看用法。"
+  }
+}

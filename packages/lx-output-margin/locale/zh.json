@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXOutputMargin · 回复长度余量",
+    "description": "按当前估计占用、上下文窗口、模型上限和目标长度计算回复余量与所需腾空量。 输入 /lxroom help 查看用法。"
+  }
+}

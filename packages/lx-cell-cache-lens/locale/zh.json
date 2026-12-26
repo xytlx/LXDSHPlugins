@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCellCacheLens · 表格公式缓存核查",
+    "description": "统计 XLSX 公式单元格，定位无缓存、错误值、空结果及手动计算标记。 输入 /lxformulas help 查看用法。"
+  }
+}

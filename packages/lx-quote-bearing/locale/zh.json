@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXQuoteBearing · 原话回查定位",
+    "description": "查找当前会话的用户和助手正文，按轮次列出事件、行列及空白差异。 输入 /lxquote help 查看用法。"
+  }
+}

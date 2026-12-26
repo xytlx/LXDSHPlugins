@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCompactYield · 上下文压缩复盘",
+    "description": "配对压缩起止、摘要和报错，核对反复覆盖区间、耗时和估算的覆盖量。 输入 /lxcompacts help 查看用法。"
+  }
+}

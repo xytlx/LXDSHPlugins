@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXProfileRoster · 配置启用清单核对",
+    "description": "离线读取脱敏 profile 清单副本，核对启用项和依赖、重复选择及两版顺序变化。 输入 /lxprofile help 查看用法。"
+  }
+}

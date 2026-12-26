@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTurnMooring · 中断回合定位",
+    "description": "核对回合起止、可见回复与结束原因，标出缺末尾或没有可见文字的轮次。 输入 /lxturns help 查看用法。"
+  }
+}

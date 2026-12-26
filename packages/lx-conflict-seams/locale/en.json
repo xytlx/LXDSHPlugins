@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXConflictSeams · Merge conflict map",
+    "description": "Locate both sides and the optional base of Git merge conflicts, including broken markers. Use /lxconflicts help."
+  }
+}

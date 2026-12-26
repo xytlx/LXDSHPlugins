@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXStageEdges · 提交遗漏核对",
+    "description": "解析 git status --porcelain=v1 的文本快照，标记半暂存、冲突、未跟踪与纯暂存文件。 输入 /lxstage help 查看用法。"
+  }
+}

@@ -336,8 +336,140 @@ const css = [
   '@self button.lx-main:focus-visible{outline-color:#209a80}',
 ].join('\n')
 
+// Inspector for the second series. The original reader and v0.1 packages
+// continue to use their first client, including its page navigation.
+function inspector(require,def) {
+ const React=require('react')
+ const h=React.createElement
+ const labels={
+  title:def.title, hint:def.hint, intro:def.intro, detail:def.detail,run:def.action,
+  copy:['Copy report','复制报告'],copied:['Report copied','报告已复制'],
+  blocked:['Copy unavailable. Select the result text to copy it.','无法复制，请手动选取结果文字。'],
+  unsaved:['Preference not saved','偏好未保存'],busy:['Working…','处理中…'],help:['Help','帮助'],
+  back:['Back to result','返回结果'],close:['Close','关闭'],lang:['Language','语言'],
+  report:['Check result','检查结果'],failed:['Check the connection and try again.','请检查连接后重试。'],
+  example:['Try example','填入示例'],edit:['Correct the input and try again.','请核对输入后重试。']
+ }
+ const dict={}
+ for(const [k,v] of Object.entries(labels)){
+  dict[k+'.en']=v[0]
+  dict[k+'.zh']=v[1]
+ }
+ return {
+  inject:['slots','remote','remote.commands','locale'],
+  apply(ctx){
+   const feed=subscribeResults(def)
+   ctx.on('command/executed',feed.emit)
+   ctx.effect(()=>ctx.locale.register(def.id,{en:dict,zh:dict}))
+   function Dock({lxSession,t}){
+    const [view,show]=React.useState(null),[input,fill]=React.useState(''),[help,toggle]=React.useState(false)
+    const [notice,announce]=React.useState(''),[busy,lock]=React.useState(false)
+    const generation=React.useRef(0),body=React.useRef(null),field=React.useRef(null),position=React.useRef(0)
+    function reset(data){
+     generation.current++
+     fill('');toggle(false);announce('');lock(false);position.current=0
+     show(data?{...data,session:lxSession}:null)
+    }
+    React.useEffect(()=>{
+     reset(null)
+     const off=feed.listen(lxSession,reset)
+     return ()=>{generation.current++;off()}
+    },[lxSession])
+    React.useEffect(()=>{
+     if(body.current)body.current.scrollTop=help?0:position.current
+    },[view,help])
+    if(!view||view.session!==lxSession)return null
+    const {zh,content,error}=view
+    const tr=k=>t(k+(zh?'.zh':'.en'))
+    const learn=help||view.help
+    const selector='[data-lx-panel="'+def.id+'"]'
+    const btn=(name,click,opts={})=>h('button',{type:'button',onClick:click,disabled:busy,...opts},name)
+    async function issue(command){
+     const out=await ctx.remote.commands.execute(lxSession,'/'+def.command+' '+command,[])
+     if(!out.ok||!out.value?.result)throw Error('unavailable')
+     return present(def,out.value.result)
+    }
+    async function run(command,language){
+     if(busy)return
+     const key=++generation.current
+     lock(true);announce('')
+     if(!help)position.current=language?(body.current?.scrollTop||0):0
+     try{
+      let next=await issue(command)
+      if(key!==generation.current)return
+      if(language&&!next.error){
+       if(/未保存|could not be saved/iu.test(next.content))announce(t('unsaved.'+(command==='zh-CN'?'zh':'en')))
+       next=await issue(view.help?'help':'show')
+      }
+      if(key!==generation.current)return
+      show({...next,session:lxSession})
+      if(!language)toggle(false)
+     }catch{
+      if(key===generation.current)announce(tr('failed'))
+     }finally{
+      if(key===generation.current)lock(false)
+     }
+    }
+    async function copy(){
+     const key=generation.current
+     try{
+      await navigator.clipboard.writeText(content)
+      if(generation.current===key)announce(tr('copied'))
+     }catch{
+      if(generation.current===key)announce(tr('blocked'))
+     }
+    }
+    const disabled=busy||(!input.trim()&&!def.allowEmpty)
+    const [head,...lines]=content.split('\n')
+    const label=head.startsWith(def.identity+' · ')?head.slice(def.identity.length+3):head
+    return h('section',{
+     'data-lx-panel':def.id,lang:zh?'zh-CN':'en',role:'region','aria-label':tr('title'),'aria-busy':busy,
+     onKeyDown:e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();reset(null)}}},
+     h('style',null,css.replaceAll('@self',selector)),
+     h('div',{className:'lx-bar'},
+      h('svg',{width:26,height:26,viewBox:'0 0 24 24','aria-hidden':true,fill:'none',stroke:'currentColor',strokeWidth:1.7,strokeLinejoin:'round',strokeLinecap:'round'},h('path',{d:def.path})),
+      h('strong',null,tr('title')),
+      h('span',{className:'lx-code'},'/'+def.command),
+      h('span',{className:'lx-spacer'}),
+      h('div',{role:'group','aria-label':tr('lang'),className:'lx-switch'},
+        btn('English',()=>run('en',true),{'aria-pressed':!zh,lang:'en'}),
+        btn('简体中文',()=>run('zh-CN',true),{'aria-pressed':zh,lang:'zh-CN'})),
+      btn('×',()=>reset(null),{'aria-label':tr('close'),title:tr('close'),className:'lx-close',disabled:false})),
+     h('div',{ref:body,className:'lx-data'+(learn?' lx-intro':error?' lx-warning':''),
+       role:error&&!learn?'alert':'region','aria-label':tr('report'),'aria-live':'polite',tabIndex:0},
+       learn?h(React.Fragment,null,h('div',null,tr('intro')),h('div',{className:'lx-detail'},tr('detail'))):
+       h(React.Fragment,null,h('div',{className:'lx-head'},label),
+        ...lines.map((row,i)=>h('div',{className:'lx-line',dir:'auto',key:i},row)))),
+     h('form',{className:'lx-bar',onSubmit:e=>{e.preventDefault();if(!disabled)void run((def.verb+' '+input.trim()).trim(),false)}},
+       def.noInput?null:h('input',{type:'text',placeholder:tr('hint'),'aria-label':tr('hint'),maxLength:4096,autoComplete:'off',spellCheck:false,disabled:busy,value:input,ref:field,onChange:e=>fill(e.target.value)}),
+       btn(tr('run'),undefined,{type:'submit',disabled,className:'lx-main'}),
+       learn&&def.example?btn(tr('example'),()=>{fill(def.example);field.current?.focus()}):null,
+       !learn&&!error?btn(tr('copy'),copy):null,
+       !view.help?btn(tr(help?'back':'help'),()=>{if(!help)position.current=body.current?.scrollTop||0;toggle(!help);announce('')}):null,
+       notice||busy?h('span',{role:'status',className:'lx-status'},busy?tr('busy'):notice):null
+     )
+    )
+   }
+   ctx.slots.inject('conversation.input.dock',()=>ctx.slots.register({
+    name:'conversation.input.dock',id:def.id,locale:def.id,order:22,inject:sessionId=>({lxSession:sessionId})
+   },Dock))
+  }
+ }
+}
+const inspectionStyles=[
+ '@self .lx-code{font:12px/1.6 ui-monospace,Consolas,monospace;opacity:.84;margin-inline-start:3px}',
+ '@self .lx-head{font:600 14px/1.5 system-ui,sans-serif;padding-bottom:4px}',
+ '@self .lx-line{line-height:1.55;padding:3px 0}',
+ '@self .lx-line+.lx-line{border-top:1px solid color-mix(in srgb,currentColor 9%,transparent)}',
+ '@self .lx-data{max-height:clamp(112px,28vh,320px);scrollbar-gutter:stable}',
+ '@self .lx-status{font-size:13px;overflow-wrap:anywhere}',
+ '@self svg{flex:none}',
+ '@self .lx-intro{font-size:14px;line-height:1.55}'
+].join('\n')
+
 export function artifact(def) {
-  const functions = [present, subscribeResults, client]
+  const modern = def.version === "0.2.0"
+  const functions = [present, subscribeResults, modern ? inspector : client]
     .map((fn) => fn.toString().replaceAll('\r\n', '\n'))
     .join('\n\n')
   return (
@@ -345,13 +477,13 @@ export function artifact(def) {
     JSON.stringify(def.id) +
     ',\n  factory(require) {\n' +
     '    const css = ' +
-    JSON.stringify(css) +
+    JSON.stringify(modern ? css + "\n" + inspectionStyles : css) +
     '\n' +
     functions
       .split('\n')
       .map((s) => (s ? '    ' + s : ''))
       .join('\n') +
-    '\n    return client(require, ' +
+    '\n    return ' + (modern ? "inspector" : "client") + "(require, " +
     JSON.stringify(def) +
     ')\n  }\n})\n'
   )

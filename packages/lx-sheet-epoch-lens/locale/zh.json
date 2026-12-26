@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSheetEpochLens · 表格日期基准核验",
+    "description": "识别工作簿 1900 或 1904 日期基准，对显式日期样式的数值列出两套解释。 输入 /lxdates help 查看用法。"
+  }
+}

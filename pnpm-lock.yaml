@@ -8,42 +8,122 @@ importers:
 
   .: {}
 
+  packages/lx-approval-span: {}
+
+  packages/lx-bundle-envelope: {}
+
   packages/lx-bundle-ruler: {}
 
   packages/lx-byte-selvedge: {}
 
+  packages/lx-cache-turnpoints: {}
+
+  packages/lx-call-refrain: {}
+
+  packages/lx-cell-cache-lens: {}
+
+  packages/lx-clause-buoy: {}
+
+  packages/lx-compact-yield: {}
+
+  packages/lx-conflict-seams: {}
+
   packages/lx-context-allotment: {}
+
+  packages/lx-copy-frontier: {}
 
   packages/lx-cron-rehearsal: {}
 
+  packages/lx-deck-disclosure: {}
+
   packages/lx-deliverable-stamp: {}
 
+  packages/lx-delivery-trail: {}
+
   packages/lx-encoding-scout: {}
+
+  packages/lx-exemption-shelf: {}
 
   packages/lx-export-text-check: {}
 
   packages/lx-host-bearing: {}
 
+  packages/lx-hunk-landings: {}
+
+  packages/lx-image-aliases: {}
+
+  packages/lx-image-eviction: {}
+
   packages/lx-image-request-size: {}
+
+  packages/lx-item-pressure: {}
 
   packages/lx-job-departure: {}
 
+  packages/lx-line-treaty: {}
+
   packages/lx-link-caliper: {}
+
+  packages/lx-locale-stitch: {}
+
+  packages/lx-math-span-audit: {}
 
   packages/lx-mcp-name-audit: {}
 
   packages/lx-model-route-pair: {}
 
+  packages/lx-office-tethers: {}
+
+  packages/lx-output-margin: {}
+
+  packages/lx-page-gutter-lens: {}
+
+  packages/lx-patch-recross: {}
+
+  packages/lx-profile-roster: {}
+
+  packages/lx-quote-bearing: {}
+
+  packages/lx-retry-intervals: {}
+
   packages/lx-root-clearance: {}
+
+  packages/lx-root-nest-lens: {}
+
+  packages/lx-schedule-gaps: {}
 
   packages/lx-session-seams: {}
 
+  packages/lx-sheet-epoch-lens: {}
+
+  packages/lx-skill-cue-shelf: {}
+
   packages/lx-skill-packing-list: {}
+
+  packages/lx-slash-prompt-lens: {}
 
   packages/lx-slide-concordance: {}
 
+  packages/lx-snapshot-weight: {}
+
+  packages/lx-stage-edges: {}
+
   packages/lx-table-intake: {}
+
+  packages/lx-team-block-map: {}
+
+  packages/lx-team-relay-ledger: {}
+
+  packages/lx-todo-reprise: {}
 
   packages/lx-tool-latency-log: {}
 
   packages/lx-tool-presence-check: {}
+
+  packages/lx-tool-spelling: {}
+
+  packages/lx-turn-mooring: {}
+
+  packages/lx-usage-sources: {}
+
+  packages/lx-worktree-bearing: {}

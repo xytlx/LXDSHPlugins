@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXLocaleStitch · 双语资源缺项核对",
+    "description": "对照两个 JSON 语言包，定位缺键、值类型、空串及占位符数量差异。 输入 /lxlocales help 查看用法。"
+  }
+}

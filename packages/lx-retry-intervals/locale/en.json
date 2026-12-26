@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRetryIntervals · Model retry intervals",
+    "description": "Compare planned model retry delays with observed starts, matched by retry ID. Use /lxretries help."
+  }
+}

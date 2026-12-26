@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDeliveryTrail · 交付文件回溯",
+    "description": "按宿主交付事件整理最近文件、重复交付次数和同名异路径提示。 输入 /lxsent help 查看用法。"
+  }
+}

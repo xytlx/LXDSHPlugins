@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCellCacheLens · Spreadsheet formula results",
+    "description": "Locate missing, blank and error results for spreadsheet formulas without recalculating the workbook. Use /lxformulas help."
+  }
+}

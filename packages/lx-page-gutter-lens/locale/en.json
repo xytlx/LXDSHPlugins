@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPageGutterLens · Word page geometry",
+    "description": "Check DOCX page geometry by section and find invalid paper sizes, margins and usable regions. Use /lxpagesize help."
+  }
+}

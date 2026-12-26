@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXExemptionShelf · Version exemption inventory",
+    "description": "Compare saved plugin version exemptions with the versions found in the current DSH profile. Use /lxexemptions help."
+  }
+}

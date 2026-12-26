@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCopyFrontier · Copied text boundary",
+    "description": "Compare a saved paste with its source and find the first missing UTF-8 byte, line and column. Use /lxcopied help."
+  }
+}

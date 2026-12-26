@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSheetEpochLens · Spreadsheet date system",
+    "description": "Show both Excel date systems side by side for cells with calendar formats in an XLSX workbook. Use /lxdates help."
+  }
+}

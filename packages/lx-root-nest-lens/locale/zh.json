@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRootNestLens · 多根工作区导入预览",
+    "description": "读取 .code-workspace，解析相对目录和路径风格，区分重复、嵌套、未展开变量与远程项。 输入 /lxfolders help 查看用法。"
+  }
+}

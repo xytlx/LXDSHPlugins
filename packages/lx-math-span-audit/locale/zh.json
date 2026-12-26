@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMathSpanAudit · Markdown 公式边界",
+    "description": "检查 Markdown 中可疑货币符、数学块开闭和代码围栏冲突，给出行号及修订提示。 输入 /lxmath help 查看用法。"
+  }
+}

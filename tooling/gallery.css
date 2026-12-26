@@ -395,3 +395,159 @@ footer {
     flex-wrap: wrap;
   }
 }
+
+.filters,
+.check {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.filters {
+  margin-top: 10px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.check {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--sub);
+  gap: 6px;
+  cursor: pointer;
+}
+#new-only {
+  margin: 0;
+  width: 17px;
+  height: 17px;
+  min-height: 0;
+  accent-color: var(--brand);
+}
+#category {
+  min-width: 0;
+  max-width: 100%;
+  flex: 1 1 125px;
+  border: 1px solid var(--sub);
+  border-radius: 7px;
+  padding: 6px 3px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+}
+#category,
+.check {
+  min-height: 36px;
+}
+.item .number {
+  margin-left: auto;
+  font:
+    12px/1.4 ui-monospace,
+    Consolas,
+    monospace;
+  color: var(--sub);
+}
+#reset {
+  margin: 6px auto 12px;
+}
+#jump:not(:focus) {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+}
+#jump:focus {
+  margin: 3px 6px;
+}
+@media (max-width: 1100px) {
+  .filters {
+    gap: 6px;
+  }
+  .item {
+    gap: 8px;
+    padding: 10px 6px;
+  }
+  .item img {
+    width: 26px;
+    height: 26px;
+  }
+}
+@media (max-height: 580px) {
+  .lookup {
+    padding-block: 8px 4px;
+  }
+  #repo {
+    padding-block: 8px;
+  }
+  .filters {
+    margin-top: 6px;
+  }
+  #reset {
+    margin: 0 6px 6px;
+  }
+}
+
+:lang(zh-CN) #intro {
+  max-width: none;
+  text-wrap: pretty;
+}
+#enlarge {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: none;
+  cursor: zoom-in;
+  max-width: 100%;
+  border-radius: 9px;
+}
+.stage {
+  grid-template-columns: minmax(0, 1fr);
+}
+#zoom-tip {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  background: #12483f;
+  color: white;
+  font-size: 13px;
+  padding: 3px 9px;
+  border-radius: 7px;
+  opacity: 0;
+  pointer-events: none;
+}
+#enlarge:hover #zoom-tip,
+#enlarge:focus-visible #zoom-tip {
+  opacity: 1;
+}
+#lightbox {
+  padding: 14px 18px 20px;
+  max-width: 96vw;
+  max-height: 94vh;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  color: var(--ink);
+}
+#lightbox::backdrop {
+  background: rgba(5, 17, 15, 0.77);
+}
+#shot-name {
+  margin: 0;
+  font-size: 18px;
+}
+#wide {
+  margin-top: 12px;
+  overflow: auto;
+  max-height: calc(94vh - 96px);
+}
+#large {
+  display: block;
+  min-width: 100%;
+}
+#prep {
+  font-size: 15px;
+  color: var(--sub);
+}
+#prep pre {
+  color: var(--ink);
+}

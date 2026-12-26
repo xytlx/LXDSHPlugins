@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSnapshotWeight · 未跟踪文件体积排行",
+    "description": "按给定未跟踪文件清单在项目内逐个核对大小，按目录汇总体积与占比。 输入 /lxweights help 查看用法。"
+  }
+}

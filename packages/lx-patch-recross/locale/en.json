@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPatchRecross · Patch revision review",
+    "description": "Compare two patch revisions by changed lines and separate moved edits from additions and withdrawals. Use /lxpatchsets help."
+  }
+}

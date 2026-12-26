@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXItemPressure · Request item budget",
+    "description": "Count active messages and content blocks separately against a chosen item limit. Use /lxitems help."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScheduleGaps · Scheduled delivery gaps",
+    "description": "Match expected and recorded delivery times once each to locate missed and extra events. Use /lxgaps help."
+  }
+}

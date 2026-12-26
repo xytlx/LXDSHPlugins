@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCallRefrain · 重复工具序列定位",
+    "description": "在同一回合识别连续重复的工具名称序列，列出周期、重复轮数和失败数。 输入 /lxcycles help 查看用法。"
+  }
+}

@@ -904,5 +904,2018 @@
       "markup"
     ],
     "tool": "lx_slides_check"
+  },
+  {
+    "id": "lx-turn-mooring",
+    "identity": "LXTurnMooring",
+    "version": "0.2.0",
+    "command": "lxturns",
+    "title": [
+      "Interrupted turns",
+      "中断回合定位"
+    ],
+    "heading": [
+      "Interrupted turns help",
+      "中断回合定位用法"
+    ],
+    "action": [
+      "Check turns",
+      "核对回合"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Find interrupted turns, missing endings and replies without visible text.",
+      "核对回合起止、可见回复与结束原因，标出缺末尾或没有可见文字的轮次。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#165e60",
+    "path": "M20 12a8 8 0 1 1-2.35-5.66L20 8M20 3v5h-5M10 9v6m4-6v6",
+    "detail": [
+      "Read from the latest turn back. T is the turn and @ is its event number.",
+      "从最近一次往回看。T 表示回合，@ 表示事件序号。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Checks recorded assistant text blocks, not whether the screen rendered them. An active turn can look unfinished. No replay, model request or automatic recovery.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。只核对已记录的助手文本块。无法判断屏幕是否成功渲染。进行中的回合也可能没有结尾。不会重放、请求模型或自动恢复。"
+    ]
+  },
+  {
+    "id": "lx-todo-reprise",
+    "identity": "LXTodoReprise",
+    "version": "0.2.0",
+    "command": "lxtodos",
+    "title": [
+      "Unfinished task changes",
+      "待办断点比对"
+    ],
+    "heading": [
+      "Unfinished task changes help",
+      "待办断点比对用法"
+    ],
+    "action": [
+      "Compare lists",
+      "比对清单"
+    ],
+    "verb": "compare",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Compare the two latest task lists to find missing, reopened and still-active tasks.",
+      "比较最近两次待办快照，定位消失、重开、停滞和重复的任务序号。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#225383",
+    "path": "M4 4h16v16H4zM8 3v3m8-3v3M7 10l2 2 3-4m2 3h3M7 16h4m3 0h3",
+    "detail": [
+      "Read the old and new row numbers without copying task contents into the report.",
+      "查看前后序号。报告中不重复列出待办正文。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Matches identical task text, preferring unchanged states. An edited task can look removed and newly added. Repeated text is flagged. Checks up to 2,000 items per snapshot and 4,096 characters per item.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。按完全相同的待办内容匹配，优先对应状态未变项。改名可能表现为先删后加，同文条目会标明。每份快照最多 2,000 项，每项最多 4,096 个字符。"
+    ]
+  },
+  {
+    "id": "lx-clause-buoy",
+    "identity": "LXClauseBuoy",
+    "version": "0.2.0",
+    "command": "lxclauses",
+    "title": [
+      "Constraint retention",
+      "压缩约束保真"
+    ],
+    "heading": [
+      "Constraint retention help",
+      "压缩约束保真用法"
+    ],
+    "action": [
+      "Trace phrases",
+      "核对短语"
+    ],
+    "verb": "match",
+    "hint": [
+      "Phrase 1 | Phrase 2",
+      "短语一 | 短语二"
+    ],
+    "intro": [
+      "Trace exact user phrases through successive compaction summaries.",
+      "以用户指定短语核对近期多次摘要及被覆盖的原话，标记字面变化。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "keep units | draft only",
+    "history": true,
+    "tone": "#65428b",
+    "path": "M8 5H5v14h3M16 5h3v14h-3M9 9h6M9 12h4M9 15h2",
+    "detail": [
+      "Enter up to eight phrases separated by |. Follow each number from older to newer summaries.",
+      "输入最多 8 条短语，用 | 分隔。按编号从旧到新查看命中变化。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Each phrase is case sensitive and limited to 160 characters. Compares direct user text and up to six summaries with recorded coverage. Searches at most 2 Mi characters. Reworded constraints can still be valid. It does not restore context.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。每条短语上限 160 个字符，区分大小写。核对用户正文及最多 6 次有覆盖证据的摘要，文本总预算 2 Mi 字符。未逐字命中不表示约束失效，不会恢复上下文。"
+    ]
+  },
+  {
+    "id": "lx-quote-bearing",
+    "identity": "LXQuoteBearing",
+    "version": "0.2.0",
+    "command": "lxquote",
+    "title": [
+      "Quotation locator",
+      "原话回查定位"
+    ],
+    "heading": [
+      "Quotation locator help",
+      "原话回查定位用法"
+    ],
+    "action": [
+      "Locate",
+      "定位"
+    ],
+    "verb": "find",
+    "hint": [
+      "Exact phrase to locate",
+      "要定位的原话"
+    ],
+    "intro": [
+      "Locate a quote by turn, event, text block, line and column in the active conversation.",
+      "查找当前会话的用户和助手正文，按轮次列出事件、行列及空白差异。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "soil density",
+    "history": true,
+    "tone": "#82432b",
+    "path": "M3 5h5v5H4l2 3m5-8h5v5h-4l2 3M19 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-1 3 3 2",
+    "detail": [
+      "Enter a phrase. Matches that differ only in spaces or line breaks get their own label.",
+      "输入要查找的原话。空格或换行不同的命中会单独标记。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Searches direct user and assistant text only. Case sensitive, up to 256 characters per query and 2 Mi characters total. Non-overlapping hits, 16 locations shown. Columns count Unicode code points, not visual width or grapheme clusters.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。仅查用户与助手正文，区分大小写。短语最多 256 个字符，正文总预算 2 Mi 字符。按不重叠命中计数，展示 16 处位置。列按 Unicode 码点计算，不代表显示宽度或字形簇。"
+    ]
+  },
+  {
+    "id": "lx-delivery-trail",
+    "identity": "LXDeliveryTrail",
+    "version": "0.2.0",
+    "command": "lxsent",
+    "title": [
+      "Presented file history",
+      "交付文件回溯"
+    ],
+    "heading": [
+      "Presented file history help",
+      "交付文件回溯用法"
+    ],
+    "action": [
+      "List deliveries",
+      "查看交付"
+    ],
+    "verb": "list",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Group recorded file deliveries and flag repeated and same-name paths.",
+      "按宿主交付事件整理最近文件、重复交付次数和同名异路径提示。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#176154",
+    "path": "M5 3h9l5 5v5M14 3v5h5M5 3v17h7M8 12h5m-5 4h3M15 18h7m-3-3 3 3-3 3",
+    "detail": [
+      "See the last recorded turn for each path. Only the filename appears in the result.",
+      "查看每条路径最近的交付回合，报告中只显示文件名。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Uses presented-file events, up to 5,000 entries. Compares recorded paths after normalizing slashes, without opening them. It cannot prove a download, a current file version or actual file identity. Long labels may be shortened.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。读取文件呈交事件，最多 5,000 项。统一斜杠后按记录路径归并，不打开文件。不能证明下载成功、文件版本或文件实际身份。过长名称可能缩略。"
+    ]
+  },
+  {
+    "id": "lx-approval-span",
+    "identity": "LXApprovalSpan",
+    "version": "0.2.0",
+    "command": "lxwaits",
+    "title": [
+      "Approval wait time",
+      "审批等待拆解"
+    ],
+    "heading": [
+      "Approval wait time help",
+      "审批等待拆解用法"
+    ],
+    "action": [
+      "Measure waits",
+      "分析等待"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Measure total approval time without double-counting overlapping requests.",
+      "按请求标识配对审批，计算去重等待时间、未配对项和按工具分布。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#34598c",
+    "path": "M8 3h8M12 3v3m6 2 2-2M20 14a8 8 0 1 1-16 0 8 8 0 1 1 16 0M9 14l2 2 5-5",
+    "detail": [
+      "Compare elapsed time with the sum of individual waits and find unmatched events.",
+      "对比去重等待和逐项累计时间，找出缺少配对的记录。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Uses the Host timestamps of matched requests and decisions. Clock changes, missing events and duplicate IDs can affect results. Tool totals may overlap. Does not read approval reasons or issue decisions.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。以配对请求与决定的宿主时间戳为准。时钟调整、缺记录及重复编号会影响统计。各工具的耗时可能重叠。不读取审批理由，不代替审批。"
+    ]
+  },
+  {
+    "id": "lx-team-relay-ledger",
+    "identity": "LXTeamRelayLedger",
+    "version": "0.2.0",
+    "command": "lxrelay",
+    "title": [
+      "Team delivery receipts",
+      "团队消息送达核对"
+    ],
+    "heading": [
+      "Team delivery receipts help",
+      "团队消息送达核对用法"
+    ],
+    "action": [
+      "Match receipts",
+      "核对回执"
+    ],
+    "verb": "audit",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Check team delivery receipts against queued messages and their intended targets.",
+      "按团队消息和目标匹配送达记录，区分已记送达、尚无回执和孤立回执。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#85435c",
+    "path": "M3 5h18v11H3zM3 6l9 6 9-6M10 19l2 2 3-3m1 1 2 2 3-3",
+    "detail": [
+      "See unpaired and repeated receipts by event number without opening the message body.",
+      "按事件序号查看未配对和重复回执，不展开消息正文。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Uses version 2 team records in this session only. Receipt evidence does not prove that a person read a message. An absent receipt is inconclusive. It never resends a message.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。只使用当前会话可见的第二版团队事件。已记送达不代表已读，缺回执也不能断定投递失败。不会重新发送消息。"
+    ]
+  },
+  {
+    "id": "lx-team-block-map",
+    "identity": "LXTeamBlockMap",
+    "version": "0.2.0",
+    "command": "lxblocks",
+    "title": [
+      "Team task dependencies",
+      "任务依赖排查"
+    ],
+    "heading": [
+      "Team task dependencies help",
+      "任务依赖排查用法"
+    ],
+    "action": [
+      "Trace blockers",
+      "查依赖"
+    ],
+    "verb": "trace",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Check team task prerequisites for open chains, missing tasks and cycles.",
+      "从最新团队任务快照提取依赖，列出可启动项、阻塞链、缺失引用与循环。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#475634",
+    "path": "M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4",
+    "detail": [
+      "Read the latest visible revision for each task and use @ to locate the event.",
+      "按任务核对最新可见修订，利用 @ 后的序号定位事件。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Version 2 team task records only. At most 1,000 tasks, 16,000 listed links and two million traversal steps. Readiness describes recorded dependencies only. Removed or unseen tasks need review. No scheduling, task changes or write-scope checks.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。只检查第二版团队事件。上限为 1,000 个任务、16,000 条依赖和 200 万次遍历步骤。可开始只表示可见依赖满足，已删除或未见的前置任务需另查。不会调度或改动任务，不判断写入范围。"
+    ]
+  },
+  {
+    "id": "lx-retry-intervals",
+    "identity": "LXRetryIntervals",
+    "version": "0.2.0",
+    "command": "lxretries",
+    "title": [
+      "Model retry intervals",
+      "模型重试时间账"
+    ],
+    "heading": [
+      "Model retry intervals help",
+      "模型重试时间账用法"
+    ],
+    "action": [
+      "Measure retries",
+      "核对重试"
+    ],
+    "verb": "measure",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Compare planned model retry delays with observed starts, matched by retry ID.",
+      "配对模型重试计划与实际开始事件，分开统计计划延迟、实测间隔和无起点重试。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#165e60",
+    "path": "M5 6a9 9 0 1 1-1 10M5 2v5h5M12 8v5l3 2",
+    "detail": [
+      "S is the model step. Each row compares the recorded delay with elapsed time.",
+      "S 代表模型步骤。逐行核对重试计划与实际开始时间。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Pairs must agree on retry ID, turn, step and attempt. Skips missing and conflicting records. Durations come from the session clock and may include sleep or scheduling delays. Does not retry the request.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。按重试标识、回合、步骤和次数精确配对。缺项或冲突不计入时长。时间戳可能包含休眠与调度延迟，不会重试请求。"
+    ]
+  },
+  {
+    "id": "lx-compact-yield",
+    "identity": "LXCompactYield",
+    "version": "0.2.0",
+    "command": "lxcompacts",
+    "title": [
+      "Compaction results",
+      "上下文压缩复盘"
+    ],
+    "heading": [
+      "Compaction results help",
+      "上下文压缩复盘用法"
+    ],
+    "action": [
+      "Review compactions",
+      "复盘压缩"
+    ],
+    "verb": "audit",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Review completed, failed and unfinished compactions and compare their exact coverage.",
+      "配对压缩起止、摘要和报错，核对反复覆盖区间、耗时和估算的覆盖量。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#225383",
+    "path": "M3 4h18M3 20h18M7 8l5 4 5-4M7 16l5-4 5 4",
+    "detail": [
+      "Repeated coverage is counted by event number, even if the displayed range is not contiguous.",
+      "按事件编号核对重复覆盖，即使范围不连续也能区分。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Checks up to 150,000 recorded coverage entries. A repeated event can be expected. Covered token estimates do not measure money, output length or net space saved. Does not run compaction.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。最多检查 150,000 条覆盖记录。重复覆盖可能正常。覆盖 token 的估计值不能代替费用、输出长度或净节省量。不会触发压缩。"
+    ]
+  },
+  {
+    "id": "lx-usage-sources",
+    "identity": "LXUsageSources",
+    "version": "0.2.0",
+    "command": "lxusageparts",
+    "title": [
+      "Usage by source",
+      "用量来源对账"
+    ],
+    "heading": [
+      "Usage by source help",
+      "用量来源对账用法"
+    ],
+    "action": [
+      "Reconcile",
+      "核对用量"
+    ],
+    "verb": "sum",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Reconcile known input and output counts across replies, summaries and other recorded requests.",
+      "按当前日志的回复、压缩和其他有记录来源分列已上报用量，标出缺失记录。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#65428b",
+    "path": "M5 3h14v18l-3-2-4 2-4-2-3 2zM9 8h6M9 12h2m3 0h1M9 16h6",
+    "detail": [
+      "See which records have both counts and which cannot be added safely.",
+      "查看哪些记录同时报告输入和输出，哪些不能可靠计入。"
+    ],
+    "limits": [
+      "Only the last 2,048 own events. DSH reports fresh input, cache reads and cache writes separately. Input uses the reported total less output or the sum of available buckets. A partial sum is labeled. Missing calls, child sessions and pricing are outside the total.",
+      "仅核对本会话最近 2,048 条自身事件。DSH 分列未缓存输入、缓存读与写。优先用已报总量减输出，否则合计已知分项，缺项会标注下限。不推算未报调用、子会话或费用。"
+    ],
+    "shared": [
+      "usage"
+    ]
+  },
+  {
+    "id": "lx-output-margin",
+    "identity": "LXOutputMargin",
+    "version": "0.2.0",
+    "command": "lxroom",
+    "title": [
+      "Output headroom",
+      "回复长度余量"
+    ],
+    "heading": [
+      "Output headroom help",
+      "回复长度余量用法"
+    ],
+    "action": [
+      "Estimate",
+      "估算余量"
+    ],
+    "verb": "plan",
+    "hint": [
+      "Target | window | cap",
+      "目标 | 窗口 | 上限"
+    ],
+    "intro": [
+      "Estimate whether a planned reply fits the remaining context and an output cap.",
+      "按当前估计占用、上下文窗口、模型上限和目标长度计算回复余量与所需腾空量。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "4096 | 32000 | 8192",
+    "tone": "#82432b",
+    "path": "M4 5v14M20 5v14M5 12h14M9 8l-4 4 4 4m6-8 4 4-4 4",
+    "detail": [
+      "Enter a token target. Optionally add the window and output cap separated by |.",
+      "输入目标 token 数。可在后面用 | 分隔，补充窗口大小和单次输出上限。"
+    ],
+    "limits": [
+      "Enter 1–999,999,999 for each value. Manual values take priority. Otherwise uses the last matching route metadata and request cap. The DSH meter is an estimate. Later tools, reasoning and adapter defaults may reduce the space available. No route changes.",
+      "每项取 1 至 999,999,999。优先使用手填值，缺项时参考与当前路由一致的最近记录。DSH 计量为估算，后续工具、推理和适配器默认设置都可能影响可用空间。不改变路由。"
+    ]
+  },
+  {
+    "id": "lx-item-pressure",
+    "identity": "LXItemPressure",
+    "version": "0.2.0",
+    "command": "lxitems",
+    "title": [
+      "Request item budget",
+      "请求条目预算"
+    ],
+    "heading": [
+      "Request item budget help",
+      "请求条目预算用法"
+    ],
+    "action": [
+      "Count items",
+      "统计条目"
+    ],
+    "verb": "count",
+    "hint": [
+      "Item limit, e.g. 1000",
+      "条目上限，如 1000"
+    ],
+    "intro": [
+      "Count active messages and content blocks separately against a chosen item limit.",
+      "按当前可见请求消息及内容块分别计数，对照自定条目预算标出贡献最大的类型。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "1000",
+    "tone": "#176154",
+    "path": "M4 5h4v4H4zM4 15h4v4H4zM12 6h8m-8 3h5m-5 7h8m-8 3h5",
+    "detail": [
+      "Use an item count, not a token count. Review which message roles and blocks contribute most.",
+      "填写条目上限，单位不是 token。查看主要消息角色和内容块类型。"
+    ],
+    "limits": [
+      "Counts the current DSH message projection, up to 50,000 messages or 250,000 blocks. An adapter can merge, expand or omit items. Use this as an early estimate only, independent of token budgets.",
+      "只统计 DSH 当前消息投影，最多 50,000 条消息或 250,000 个内容块。上游适配器可能合并、展开或省略条目。仅作预估，与 token 预算独立。"
+    ]
+  },
+  {
+    "id": "lx-cache-turnpoints",
+    "identity": "LXCacheTurnpoints",
+    "version": "0.2.0",
+    "command": "lxcacheturn",
+    "title": [
+      "Cache hit drops",
+      "缓存命中突降定位"
+    ],
+    "heading": [
+      "Cache hit drops help",
+      "缓存命中突降定位用法"
+    ],
+    "action": [
+      "Find drops",
+      "定位下降"
+    ],
+    "verb": "locate",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Locate the steepest cache-read ratio drop between adjacent replies on the same model route.",
+      "对相同模型相邻的有效输入用量记录计算缓存比例变化，标出最大降幅及发生轮次。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#34598c",
+    "path": "M3 4v16h18M6 8l4-3 4 9 6 3m-5 1 5-1-1-5",
+    "detail": [
+      "Read the turn and event of each before-and-after pair. The change is in percentage points.",
+      "对照变化前后的回合与事件编号。差值单位为百分点。"
+    ],
+    "limits": [
+      "Only the last 2,048 own events. Divide cache reads by total input including fresh input and cache writes. A reported total minus output can supply the denominator. Incomplete data or different routes break a pair. A drop does not identify its cause.",
+      "仅核对本会话最近 2,048 条自身事件。分母为未缓存输入、缓存读写合计，也可由已报总量减输出得到。缺少可靠计数或切换路由时中止比较。下降不代表已知原因。"
+    ],
+    "shared": [
+      "usage"
+    ]
+  },
+  {
+    "id": "lx-image-eviction",
+    "identity": "LXImageEviction",
+    "version": "0.2.0",
+    "command": "lxoffload",
+    "title": [
+      "Offloaded image locator",
+      "历史图片卸载定位"
+    ],
+    "heading": [
+      "Offloaded image locator help",
+      "历史图片卸载定位用法"
+    ],
+    "action": [
+      "Trace images",
+      "定位图片"
+    ],
+    "verb": "locate",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Trace recorded image offloads to the original event, turn and image index.",
+      "关联图片卸载事件与原消息序号，按轮次和图片序号给出需复核的位置。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#85435c",
+    "path": "M20 10V4H4v16h8M5 17l6-6 4 4M8 8h1m9 5v8m-3-3 3 3 3-3",
+    "detail": [
+      "Read the one-based image number before deciding which image to attach again.",
+      "按从 1 开始的图片序号核对，再决定是否需要重新附图。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Checks up to 30,000 image references. An event outside the sample has an unknown turn. No image bytes are opened or restored. This is a history report, not a live check of provider access.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。核对最多 30,000 条图片引用。范围之外的事件标为回合未知。不打开或恢复图片字节，不能据历史记录断言服务商当前可见性。"
+    ]
+  },
+  {
+    "id": "lx-call-refrain",
+    "identity": "LXCallRefrain",
+    "version": "0.2.0",
+    "command": "lxcycles",
+    "title": [
+      "Repeated tool sequences",
+      "重复工具序列定位"
+    ],
+    "heading": [
+      "Repeated tool sequences help",
+      "重复工具序列定位用法"
+    ],
+    "action": [
+      "Find repeats",
+      "查重复"
+    ],
+    "verb": "find",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Find repeated tool-name sequences within a single turn and count failed or missing results.",
+      "在同一回合识别连续重复的工具名称序列，列出周期、重复轮数和失败数。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "history": true,
+    "tone": "#475634",
+    "path": "M4 11V8a3 3 0 0 1 3-3h11l-3-3m3 3-3 3M20 13v3a3 3 0 0 1-3 3H6l3 3m-3-3 3-3M8 12h2m4 0h2",
+    "detail": [
+      "Inspect the shortest repeating pattern and follow its first event. Arguments remain private.",
+      "查看最短重复序列及起始事件，不展示工具参数。"
+    ],
+    "limits": [
+      "Only the last 2,048 events in this session, excluding an inherited prefix. Looks for three or more consecutive repetitions of one to twelve names in a turn. Chooses the shortest pattern and skips overlapping runs. Different arguments can explain the same pattern. It never blocks a tool or infers a deadlock.",
+      "限本会话最近 2,048 条事件，排除分支继承记录。在同一回合寻找由 1 到 12 个工具名组成且连续出现至少三轮的序列。优先最短周期，跳过重叠段。参数不同可能造成正常重复。不阻止调用，不认定死循环。"
+    ]
+  },
+  {
+    "id": "lx-slash-prompt-lens",
+    "identity": "LXSlashPromptLens",
+    "version": "0.2.0",
+    "command": "lxtriggers",
+    "title": [
+      "Accidental skill triggers",
+      "技能误触预览"
+    ],
+    "heading": [
+      "Accidental skill triggers help",
+      "技能误触预览用法"
+    ],
+    "action": [
+      "Preview triggers",
+      "核对触发词"
+    ],
+    "verb": "scan",
+    "hint": [
+      "One line of draft text",
+      "待核对的一行草稿"
+    ],
+    "intro": [
+      "Preview stand-alone slash tokens in a draft against visible skill names.",
+      "把待发送文本与当前可见的技能名交叉核对，标出斜杠触发词及所处位置。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "Example: /mapdata and /unknown",
+    "tone": "#165e60",
+    "path": "M12 3 2 20h20L12 3Zm-2 13 4-7m-3 9h2",
+    "detail": [
+      "Paste one line here. A slash word in a quoted example may still act as a trigger.",
+      "粘贴一行草稿。引用或示例中由空白分隔的斜杠词也可能触发。"
+    ],
+    "limits": [
+      "Preview only for the bundled 0.3.0-rc.5 gesture syntax. Uses local skill metadata, up to 5,000 entries, and one line of at most 4,096 characters. Locations count Unicode code points. A manual preview does not intercept or send the draft. DSH may retain command data.",
+      "按 0.3.0-rc.5 的手势语法预览。仅查本地目录元数据，限 5,000 项和 4,096 字符的单行草稿。列按 Unicode 码点计。不会拦截或代发草稿，宿主可能留存命令数据。"
+    ],
+    "requires": [
+      "skills",
+      "workingDirectory"
+    ],
+    "shared": [
+      "skill-catalog"
+    ]
+  },
+  {
+    "id": "lx-skill-cue-shelf",
+    "identity": "LXSkillCueShelf",
+    "version": "0.2.0",
+    "command": "lxfindskill",
+    "title": [
+      "Skill finder by task",
+      "按用途找技能"
+    ],
+    "heading": [
+      "Skill finder by task help",
+      "按用途找技能用法"
+    ],
+    "action": [
+      "Find skills",
+      "找技能"
+    ],
+    "verb": "find",
+    "hint": [
+      "Task words | user or model",
+      "任务词 | user 或 model"
+    ],
+    "intro": [
+      "Find registered skills by task words and separate user and model entry points.",
+      "匹配技能名称、说明与适用情形，支持按模型或用户入口过滤。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "table",
+    "tone": "#225383",
+    "path": "M4 4v15h5M7 5v9m4-9v6m4-6v4M20 16a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-1 3 3 3",
+    "detail": [
+      "Search by name or purpose. Add | user or | model to filter who can invoke it.",
+      "输入名称或用途。加上 | user 或 | model 可按调用入口筛选。"
+    ],
+    "limits": [
+      "Up to 5,000 visible local summaries. All terms must match a name or the first 2,048 characters of a description or use case. At most six words and 128 characters. Single-edit spelling hints are limited to names. No body is opened by this plugin.",
+      "最多 5,000 条本地可见摘要。各词都需匹配名称、说明或适用情形。说明和适用情形各截取前 2,048 字符。查询最多 6 词、128 字符。近似拼写只查名称。本插件不读取技能正文。"
+    ],
+    "requires": [
+      "skills",
+      "workingDirectory"
+    ],
+    "shared": [
+      "skill-catalog",
+      "spelling"
+    ]
+  },
+  {
+    "id": "lx-tool-spelling",
+    "identity": "LXToolSpelling",
+    "version": "0.2.0",
+    "command": "lxspell",
+    "title": [
+      "Tool spelling suggestions",
+      "工具名纠错建议"
+    ],
+    "heading": [
+      "Tool spelling suggestions help",
+      "工具名纠错建议用法"
+    ],
+    "action": [
+      "Find suggestions",
+      "查拼写"
+    ],
+    "verb": "suggest",
+    "hint": [
+      "Tool name, e.g. raed",
+      "工具名，如 raed"
+    ],
+    "intro": [
+      "Suggest close spellings for a tool name using only the current direct tool list.",
+      "与当前会话可见工具做近似拼写匹配，展示替代名称与编辑距离，不执行调用。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "raed",
+    "tone": "#65428b",
+    "path": "M3 16l11-11 5 5L8 21H3v-5ZM14 5l2-2a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3l-2 2M13 18l3 3 5-6",
+    "detail": [
+      "Enter just the name. A distance of zero also covers differences in case or separators.",
+      "仅输入工具名。距离 0 也可能表示只有大小写或分隔符差异。"
+    ],
+    "limits": [
+      "Ranks up to six names from at most 5,000 direct entries. Adjacent swaps count as one edit. Results are spelling hints, not a permission or availability test for indirect SDK calls. Up to 128 characters. No calls are made.",
+      "从最多 5,000 个直接入口中列出前 6 项。相邻字母换位计一次编辑。只提供拼写线索，不核对间接 SDK 调用的权限。工具名最多 128 个字符，不发起调用。"
+    ],
+    "requires": [
+      "tools"
+    ],
+    "shared": [
+      "spelling"
+    ]
+  },
+  {
+    "id": "lx-bundle-envelope",
+    "identity": "LXBundleEnvelope",
+    "version": "0.2.0",
+    "command": "lxarchive",
+    "title": [
+      "Plugin archive inspection",
+      "插件归档预检"
+    ],
+    "heading": [
+      "Plugin archive inspection help",
+      "插件归档预检用法"
+    ],
+    "action": [
+      "Inspect archive",
+      "检查归档"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "Project-relative .tgz file",
+      "项目内 .tgz 路径"
+    ],
+    "intro": [
+      "Inspect a local plugin archive for missing DSH entries and declared build or install scripts.",
+      "不解包到磁盘，核对本地 tgz 的清单、补丁、客户端入口及构建脚本声明。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "extension.tgz",
+    "files": true,
+    "tool": "lx_bundle_envelope",
+    "tone": "#82432b",
+    "path": "M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7 5l9 5m-2 6 2 2 3-4",
+    "detail": [
+      "Use a local copy. The check inspects headers and package.json without extracting files to disk.",
+      "请使用项目内副本。只查归档头和 package.json，不把被检包解压到磁盘。"
+    ],
+    "limits": [
+      "For standard npm USTAR archives up to 8 MiB compressed and 24 MiB expanded. Up to 2,400 entries and a 256 KiB manifest. Rejects links, special headers, unsafe or duplicate paths. Checks simple exports and the declared patch only. It cannot assess dependency behavior, the patch contents, signatures or compatibility.",
+      "支持标准 npm USTAR 包，压缩后最多 8 MiB，展开最多 24 MiB、2,400 项，清单最大 256 KiB。拒绝链接、特殊头、越界及重复路径。核对常用导出与声明补丁，不检查依赖行为、补丁语义、签名或兼容性。"
+    ]
+  },
+  {
+    "id": "lx-exemption-shelf",
+    "identity": "LXExemptionShelf",
+    "version": "0.2.0",
+    "command": "lxexemptions",
+    "title": [
+      "Version exemption inventory",
+      "插件版本豁免清点"
+    ],
+    "heading": [
+      "Version exemption inventory help",
+      "插件版本豁免清点用法"
+    ],
+    "action": [
+      "List exemptions",
+      "清点豁免"
+    ],
+    "verb": "list",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Compare saved plugin version exemptions with the versions found in the current DSH profile.",
+      "只读比对当前配置的版本豁免与已安装包，标明精确匹配、版本已变和未见安装。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "allowEmpty": true,
+    "tone": "#176154",
+    "path": "M12 2l8 3v7c0 4-3 7-8 10-5-3-8-6-8-10V5l8-3zM8 9h8m-8 4h4m3 0h1",
+    "detail": [
+      "Review package and DSH version pairs. Nothing is granted, revoked or updated.",
+      "按包版本和宿主版本逐对核对。不会授予、撤销豁免或更新插件。"
+    ],
+    "limits": [
+      "Shows up to 16 version pairs reported by the plugin manager. Hidden or unavailable records are not inferred. Matching versions say nothing about compatibility or security. Warning details and installation URLs are not shown.",
+      "从插件管理服务返回的数据中最多展示 16 对版本。不可见记录不推断。命中包版本不代表兼容或安全，不展示告警正文和安装地址。"
+    ],
+    "requires": [
+      "pluginManager"
+    ]
+  },
+  {
+    "id": "lx-profile-roster",
+    "identity": "LXProfileRoster",
+    "version": "0.2.0",
+    "command": "lxprofile",
+    "title": [
+      "Profile selection audit",
+      "配置启用清单核对"
+    ],
+    "heading": [
+      "Profile selection audit help",
+      "配置启用清单核对用法"
+    ],
+    "action": [
+      "Compare profiles",
+      "核对清单"
+    ],
+    "verb": "compare",
+    "hint": [
+      "Previous.json | Current.json",
+      "旧清单.json | 新清单.json"
+    ],
+    "intro": [
+      "Compare plugin selections, duplicate entries and relative order in sanitized profile copies.",
+      "离线读取脱敏 profile 清单副本，核对启用项和依赖、重复选择及两版顺序变化。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "profile-before.json | profile-now.json",
+    "files": true,
+    "tool": "lx_profile_roster",
+    "tone": "#34598c",
+    "path": "M4 4h7v16H4zM14 4h6v6h-6zM14 14h6v6h-6zM6 8h3m-3 4h3m-3 4h2",
+    "detail": [
+      "Enter one or two package.json copies from a profile. Separate two paths with |.",
+      "输入一份或两份已脱敏的配置清单路径。两份路径用 | 分隔。"
+    ],
+    "limits": [
+      "At most 1 MiB of UTF-8 JSON per file, 3,000 selections and 5,000 dependency names. Compare relative order of common names. A missing dependency can be normal for built-in bundles. This does not inspect the live DSH configuration.",
+      "每份 UTF-8 JSON 最多 1 MiB、3,000 个选择和 5,000 个依赖名。按共同项比较相对顺序。内置包未列依赖也可能正常。本插件不读取运行中的 DSH 配置。"
+    ],
+    "guide": [
+      [
+        "Keep only package names and the selected order. Remove real sources and secrets. Example file.",
+        "",
+        "```json",
+        "{\"dependencies\":{\"lx-sample\":\"*\"},\"dsh\":{\"profile\":{\"bundles\":[\"lx-sample\"]}}}",
+        "```"
+      ],
+      [
+        "只保留包名和选择顺序。把实际依赖来源替换为 `*` 并移除其他内容。上方示例可以直接另存为 `profile-before.json`，复制一份再改变顺序做比较。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-schedule-gaps",
+    "identity": "LXScheduleGaps",
+    "version": "0.2.0",
+    "command": "lxgaps",
+    "title": [
+      "Scheduled delivery gaps",
+      "定时投递缺口核对"
+    ],
+    "heading": [
+      "Scheduled delivery gaps help",
+      "定时投递缺口核对用法"
+    ],
+    "action": [
+      "Match times",
+      "核对投递"
+    ],
+    "verb": "match",
+    "hint": [
+      "Schedule.json | seconds",
+      "清单.json | 容差秒数"
+    ],
+    "intro": [
+      "Match expected and recorded delivery times once each to locate missed and extra events.",
+      "对照计划和实到时间清单，在容差内一对一配对，列出漏记、延迟和额外投递。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "schedule.json | 300",
+    "files": true,
+    "tool": "lx_schedule_gaps",
+    "tone": "#85435c",
+    "path": "M3 5h18v15H3zM7 3v5m10-5v5M3 10h18M7 15h2m3 0h1m3 0h1",
+    "detail": [
+      "Use JSON with planned and received arrays. Add | and a tolerance in seconds, default 300.",
+      "使用含 planned 和 received 两组时间的 JSON，| 后可填容差秒数，默认 300。"
+    ],
+    "limits": [
+      "Up to 1 MiB and 5,000 ISO 8601 timestamps on each side. Seconds and a zone are required. Rows are numbered from 1. Each sorted plan takes the earliest eligible unused receipt in a symmetric 0–86,400 second window. This maximizes chronological matches, not nearest-time accuracy. Duplicate rows count separately. No scheduling or replay.",
+      "文件不超过 1 MiB，每侧最多 5,000 个带秒与时区的 ISO 时间。行号从 1 起算。按时间排序，在前后 0–86,400 秒容差内取最早可用回执，以配对数为先，不保证时间距离最小。重复行分别计数。不创建或补跑任务。"
+    ],
+    "guide": [
+      [
+        "Save a local log excerpt as `schedule.json`. The two timestamps below differ by 35 seconds.",
+        "",
+        "```json",
+        "{\"planned\":[\"2026-06-01T09:00:00+08:00\"],\"received\":[\"2026-06-01T01:00:35Z\"]}",
+        "```"
+      ],
+      [
+        "将日志摘录另存为 `schedule.json`。上方两个时间换算后相差 35 秒。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-root-nest-lens",
+    "identity": "LXRootNestLens",
+    "version": "0.2.0",
+    "command": "lxfolders",
+    "title": [
+      "Workspace folder preview",
+      "多根工作区导入预览"
+    ],
+    "heading": [
+      "Workspace folder preview help",
+      "多根工作区导入预览用法"
+    ],
+    "action": [
+      "Preview roots",
+      "预览目录"
+    ],
+    "verb": "preview",
+    "hint": [
+      "A .code-workspace file",
+      "工作区文件路径"
+    ],
+    "intro": [
+      "Preview duplicate, nested, variable and remote roots in a local VS Code workspace file.",
+      "读取 .code-workspace，解析相对目录和路径风格，区分重复、嵌套、未展开变量与远程项。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "research.code-workspace",
+    "files": true,
+    "tool": "lx_root_nest_lens",
+    "tone": "#475634",
+    "path": "M3 8V4h7l3 3h8v8M3 8h8v6H3zM7 14v5h6m0-3h8v6h-8z",
+    "detail": [
+      "Enter a .code-workspace file. The report points to rows in the folders list.",
+      "输入 .code-workspace 路径。报告中的编号对应 folders 中的顺序。"
+    ],
+    "limits": [
+      "Up to 512 KiB and 500 folders in UTF-8 JSON with comments and trailing commas. Drive paths ignore case. Relative paths, POSIX roots and Windows drives are separate groups. Compares names only. No disk existence, link resolution or variable expansion. No folders are opened.",
+      "支持 512 KiB、500 个文件夹以内的 UTF-8 JSONC，允许注释和尾逗号。盘符路径忽略大小写，相对、POSIX 和盘符路径分组核对。不检查存在性、链接或变量实际值，不打开目标目录。"
+    ]
+  },
+  {
+    "id": "lx-hunk-landings",
+    "identity": "LXHunkLandings",
+    "version": "0.2.0",
+    "command": "lxhunks",
+    "title": [
+      "Patch position check",
+      "补丁落点核对"
+    ],
+    "heading": [
+      "Patch position check help",
+      "补丁落点核对用法"
+    ],
+    "action": [
+      "Match hunks",
+      "核对落点"
+    ],
+    "verb": "match",
+    "hint": [
+      "Patch | original file",
+      "补丁 | 目标原文"
+    ],
+    "intro": [
+      "Check where each original patch hunk matches a local file and flag ambiguous or shifted positions.",
+      "将单文件统一差异与目标文本逐段比对，区分原位、唯一偏移、多处匹配及不匹配。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "update.diff | source.txt",
+    "files": true,
+    "tool": "lx_hunk_landings",
+    "tone": "#165e60",
+    "path": "M4 4h7m-7 5h4M4 15h5m-5 5h7M12 9h5v7m-3-3 3 3 3-3M13 20h7",
+    "detail": [
+      "Enter a unified patch for one file and the target before applying the patch.",
+      "输入单文件统一差异和应用前的目标文件。"
+    ],
+    "limits": [
+      "UTF-8 patch up to 1 MiB and target up to 2 MiB. Exact independent matches of old lines, including final newline status. Up to 500 hunks and 150,000 lines with an 8 million comparison budget. No patch application or overlap simulation.",
+      "UTF-8 补丁限 1 MiB，原文限 2 MiB。逐段独立精确匹配旧行，核对文件末尾换行。最多 500 段、15 万行，核对规模限两者乘积 800 万。不应用补丁，不模拟片段间重叠。"
+    ],
+    "shared": [
+      "diff",
+      "git-names"
+    ],
+    "guide": [
+      [
+        "To prepare the snapshot yourself in PowerShell 7, run this from your repository root. Replace existing output names with unused paths.",
+        "",
+        "```powershell",
+        "git --no-optional-locks diff --no-ext-diff --no-textconv -- source.txt | Set-Content -Encoding utf8 update.diff",
+        "```",
+        "",
+        "Keep the patch and supply a separate unmodified target, for example a file in a clean checkout."
+      ],
+      [
+        "如需手工导出，可在仓库根目录用 PowerShell 7 运行上方命令。请先将输出名换成未占用的路径。保留补丁，另备未应用补丁的目标文件，例如干净检出中的文件。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-stage-edges",
+    "identity": "LXStageEdges",
+    "version": "0.2.0",
+    "command": "lxstage",
+    "title": [
+      "Staging boundary review",
+      "提交遗漏核对"
+    ],
+    "heading": [
+      "Staging boundary review help",
+      "提交遗漏核对用法"
+    ],
+    "action": [
+      "Review staging",
+      "核对暂存"
+    ],
+    "verb": "review",
+    "hint": [
+      "Status snapshot",
+      "状态清单"
+    ],
+    "intro": [
+      "Separate partially staged paths, unresolved conflicts and untracked files in a saved Git status list.",
+      "解析 git status --porcelain=v1 的文本快照，标记半暂存、冲突、未跟踪与纯暂存文件。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "status.txt",
+    "files": true,
+    "tool": "lx_stage_edges",
+    "tone": "#225383",
+    "path": "M4 4h6v6H4zM4 15h6v5H4zM14 5l2 2 4-4M14 17h6M3 12h18",
+    "detail": [
+      "Save the porcelain v1 output as UTF-8 text and keep both status columns.",
+      "将 porcelain v1 输出另存为 UTF-8 文本，保留两列状态与行首空格。"
+    ],
+    "limits": [
+      "Up to 1 MiB and 20,000 lines. No NUL separation or v2 records. Only the saved snapshot is checked. Shows up to 20 paths in review order.",
+      "限 1 MiB、2 万行。不支持空字符分隔或 v2。只检查保存的快照，按核对优先级显示 20 个路径。"
+    ],
+    "shared": [
+      "git-names"
+    ],
+    "guide": [
+      [
+        "To prepare the snapshot yourself in PowerShell 7, run this from your repository root. Replace existing output names with unused paths.",
+        "",
+        "```powershell",
+        "$s = git --no-optional-locks -c core.quotepath=false status --porcelain=v1 --untracked-files=all\n$s | Set-Content -Encoding utf8 status.txt",
+        "```"
+      ],
+      [
+        "如需手工导出，可在仓库根目录用 PowerShell 7 运行上方命令。请先将输出名换成未占用的路径。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-conflict-seams",
+    "identity": "LXConflictSeams",
+    "version": "0.2.0",
+    "command": "lxconflicts",
+    "title": [
+      "Merge conflict map",
+      "合并冲突分段"
+    ],
+    "heading": [
+      "Merge conflict map help",
+      "合并冲突分段用法"
+    ],
+    "action": [
+      "Locate blocks",
+      "定位冲突"
+    ],
+    "verb": "locate",
+    "hint": [
+      "File with conflict markers",
+      "含冲突标记的文件"
+    ],
+    "intro": [
+      "Locate both sides and the optional base of Git merge conflicts, including broken markers.",
+      "定位普通与 diff3 冲突块，列出各侧行号、宽度不一致和未闭合的标记。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "merged.txt",
+    "files": true,
+    "tool": "lx_conflict_seams",
+    "tone": "#65428b",
+    "path": "M9 4 3 9l6 5M15 4l6 5-6 5M4 17h16M4 20h16",
+    "detail": [
+      "Enter a merged file. The report points to line ranges without displaying the content.",
+      "输入合并中的文件。报告给出各侧行号，不展示冲突正文。"
+    ],
+    "limits": [
+      "UTF-8 up to 2 MiB and 150,000 lines. Markers start in column one with a run of at least three symbols. Check lookalikes in examples, comments or ordinary text.",
+      "UTF-8 文本限 2 MiB、15 万行。匹配行首连续至少三个相同标记字符。示例、注释与普通文本中相似写法需人工核对。"
+    ],
+    "guide": [
+      [
+        "Open the file containing `<<<<<<<`, `=======` and `>>>>>>>`. The optional `|||||||` line starts the original base."
+      ],
+      [
+        "使用含 `<<<<<<<`、`=======` 和 `>>>>>>>` 的文件。可选的 `|||||||` 标记基线开始。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-snapshot-weight",
+    "identity": "LXSnapshotWeight",
+    "version": "0.2.0",
+    "command": "lxweights",
+    "title": [
+      "Untracked file sizes",
+      "未跟踪文件体积排行"
+    ],
+    "heading": [
+      "Untracked file sizes help",
+      "未跟踪文件体积排行用法"
+    ],
+    "action": [
+      "Rank files",
+      "按体积排序"
+    ],
+    "verb": "rank",
+    "hint": [
+      "Untracked list",
+      "未跟踪清单"
+    ],
+    "intro": [
+      "Rank the sizes of listed untracked files and summarize their shares by top-level folder.",
+      "按给定未跟踪文件清单在项目内逐个核对大小，按目录汇总体积与占比。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "untracked.txt",
+    "files": true,
+    "tool": "lx_snapshot_weight",
+    "tone": "#82432b",
+    "path": "M3 6h7l2 2h9v12H3zM7 16v-2m5 2v-4m5 4v-6",
+    "detail": [
+      "Supply one project-relative path per line. Only metadata is read for listed files.",
+      "清单每行填写一个项目内相对路径。对所列文件仅读取元数据。"
+    ],
+    "limits": [
+      "UTF-8 list up to 256 KiB and 240 paths. Exact repeated paths count once. No directory walk or physical disk accounting. Missing, linked or inaccessible files are excluded.",
+      "清单限 UTF-8、256 KiB、240 个路径。相同路径只计一次。不遍历目录，不计算磁盘实际占用。缺失、经过链接或无法访问的文件不计入。"
+    ],
+    "shared": [
+      "git-names"
+    ],
+    "guide": [
+      [
+        "To prepare the snapshot yourself in PowerShell 7, run this from your repository root. Replace existing output names with unused paths.",
+        "",
+        "```powershell",
+        "$u = git --no-optional-locks -c core.quotepath=false ls-files --others --exclude-standard\n$u | Set-Content -Encoding utf8 untracked.txt",
+        "```"
+      ],
+      [
+        "如需手工导出，可在仓库根目录用 PowerShell 7 运行上方命令。请先将输出名换成未占用的路径。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-line-treaty",
+    "identity": "LXLineTreaty",
+    "version": "0.2.0",
+    "command": "lxeolrules",
+    "title": [
+      "Line-ending policy conflicts",
+      "换行规则冲突核对"
+    ],
+    "heading": [
+      "Line-ending policy conflicts help",
+      "换行规则冲突核对用法"
+    ],
+    "action": [
+      "Check endings",
+      "核对换行"
+    ],
+    "verb": "check",
+    "hint": [
+      "Project file",
+      "项目内文件"
+    ],
+    "intro": [
+      "Compare root EditorConfig and Git line-ending rules against the actual line breaks of one UTF-8 file.",
+      "对指定文件匹配根目录 EditorConfig 与 Git 属性中的换行规则，列出来源行和实测差异。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "run.cmd",
+    "files": true,
+    "tool": "lx_line_treaty",
+    "tone": "#176154",
+    "path": "M4 5h16v6H7m4-4-4 4 4 4M4 19h5m4 0h7",
+    "detail": [
+      "Enter a target file. Root .editorconfig and .gitattributes are read alongside it.",
+      "输入待查文件，插件会同时读取项目根目录的 .editorconfig 和 .gitattributes。"
+    ],
+    "limits": [
+      "Target up to 4 MiB. Each root rule file up to 128 KiB and 4,096 lines. Supports simple *, ** and ? patterns plus EditorConfig brace lists. Nested, global, case-folding and platform defaults require separate review.",
+      "目标限 4 MiB。两份根规则各限 128 KiB、4,096 行。支持简单的 *、**、? 和 EditorConfig 花括号枚举。嵌套、全局、大小写折叠和平台默认规则请另查。"
+    ],
+    "guide": [
+      [
+        "Check reported rule lines against the actual repository. For Git, `git check-attr text eol -- run.cmd` shows the effective attributes for that path."
+      ],
+      [
+        "按报告行号核对原配置。可另用 `git check-attr text eol -- run.cmd` 查询 Git 对该路径的实际属性。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-worktree-bearing",
+    "identity": "LXWorktreeBearing",
+    "version": "0.2.0",
+    "command": "lxworktrees",
+    "title": [
+      "Worktree ownership",
+      "工作树归属核对"
+    ],
+    "heading": [
+      "Worktree ownership help",
+      "工作树归属核对用法"
+    ],
+    "action": [
+      "Find worktree",
+      "查归属"
+    ],
+    "verb": "locate",
+    "hint": [
+      "Tree list | absolute target",
+      "工作树清单 | 目标绝对路径"
+    ],
+    "intro": [
+      "Map a path to the deepest matching worktree in a saved listing and identify branch, lock and prune flags.",
+      "将工作树列表快照与目标路径按目录边界核对，列出命中的分支及锁定、游离或可清理状态。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "trees.txt | D:/projects/paper/plot.js",
+    "files": true,
+    "tool": "lx_worktree_bearing",
+    "tone": "#34598c",
+    "path": "M12 3v7M5 15v-5h14v5M3 15h5v5H3zM16 15h5v5h-5zM9 3h6v4H9z",
+    "detail": [
+      "Save git worktree list --porcelain. A target path is used as comparison text only.",
+      "另存 git worktree list --porcelain 的输出。目标路径仅用作比对文本。"
+    ],
+    "limits": [
+      "UTF-8 list up to 1 MiB and 2,048 worktrees. Drive-letter paths ignore case. POSIX paths preserve case. No UNC, symlink or live branch resolution. Use sanitized paths.",
+      "清单限 UTF-8、1 MiB、2,048 个工作树。盘符路径忽略大小写，POSIX 路径区分大小写。不解析 UNC、符号链接或实时分支。请先去除敏感路径。"
+    ],
+    "guide": [
+      [
+        "To prepare the snapshot yourself in PowerShell 7, run this from your repository root. Replace existing output names with unused paths.",
+        "",
+        "```powershell",
+        "git --no-optional-locks worktree list --porcelain | Set-Content -Encoding utf8 trees.txt",
+        "```"
+      ],
+      [
+        "如需手工导出，可在仓库根目录用 PowerShell 7 运行上方命令。请先将输出名换成未占用的路径。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-patch-recross",
+    "identity": "LXPatchRecross",
+    "version": "0.2.0",
+    "command": "lxpatchsets",
+    "title": [
+      "Patch revision review",
+      "两版补丁复核"
+    ],
+    "heading": [
+      "Patch revision review help",
+      "两版补丁复核用法"
+    ],
+    "action": [
+      "Compare patches",
+      "对照补丁"
+    ],
+    "verb": "compare",
+    "hint": [
+      "Earlier patch | later patch",
+      "前版补丁 | 后版补丁"
+    ],
+    "intro": [
+      "Compare two patch revisions by changed lines and separate moved edits from additions and withdrawals.",
+      "按文件和增删内容比较两份统一差异，区分新增、撤回、只变位置与实质变动。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "v1.diff | v2.diff",
+    "files": true,
+    "tool": "lx_patch_recross",
+    "tone": "#85435c",
+    "path": "M3 4h7v16H3zM14 4h7v16h-7zM5 9h3m8 6h3M8 12h8m-2-2 2 2-2 2",
+    "detail": [
+      "Enter two unified diffs in revision order. File names and counts are shown without the patch content.",
+      "按先后顺序输入两份统一差异，仅展示路径与统计，不显示补丁正文。"
+    ],
+    "limits": [
+      "Up to 2 MiB, 500 paths, 500 hunks and 70,000 lines per UTF-8 patch. Compares ordered edits, ignoring unchanged context. Binary and metadata-only entries require manual review. No rename inference.",
+      "两份 UTF-8 补丁各限 2 MiB、500 个路径、500 段和 7 万行。按顺序核对增删内容，忽略未改动上下文。二进制与只有元数据的条目需人工核对。不推测重命名。"
+    ],
+    "shared": [
+      "diff",
+      "git-names"
+    ],
+    "guide": [
+      [
+        "To prepare the snapshot yourself in PowerShell 7, run this from your repository root. Replace existing output names with unused paths.",
+        "",
+        "```powershell",
+        "git --no-optional-locks diff --no-ext-diff --no-textconv | Set-Content -Encoding utf8 v1.diff",
+        "```",
+        "",
+        "After revising your work, capture a second snapshot against the same base as `v2.diff`."
+      ],
+      [
+        "如需手工导出，可在仓库根目录用 PowerShell 7 运行上方命令。请先将输出名换成未占用的路径。在调整后对相同基准再导出一次，另存为 `v2.diff`。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-locale-stitch",
+    "identity": "LXLocaleStitch",
+    "version": "0.2.0",
+    "command": "lxlocales",
+    "title": [
+      "Translation key parity",
+      "双语资源缺项核对"
+    ],
+    "heading": [
+      "Translation key parity help",
+      "双语资源缺项核对用法"
+    ],
+    "action": [
+      "Compare locales",
+      "核对语言包"
+    ],
+    "verb": "compare",
+    "hint": [
+      "Reference JSON | translation JSON",
+      "基准 JSON | 译文 JSON"
+    ],
+    "intro": [
+      "Check two JSON translations for missing keys, type mismatches, blank strings and changed placeholders.",
+      "对照两个 JSON 语言包，定位缺键、值类型、空串及占位符数量差异。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "en.json | zh-CN.json",
+    "files": true,
+    "tool": "lx_locale_stitch",
+    "tone": "#475634",
+    "path": "M3 5h8M7 3v2m2 1c-1 6-3 8-6 9m2-7 5 6M12 20l4-12 5 12m-8-4h7",
+    "detail": [
+      "Enter the reference first. Paths use JSON Pointer escaping and array indices start at zero.",
+      "先填基准文件。路径使用 JSON Pointer 转义，数组下标从零起。"
+    ],
+    "limits": [
+      "Up to 2 MiB per UTF-8 file, 60,000 entries and 64 levels. Checks simple braces, double braces and common printf formats. Repeated JSON keys resolve to the last value. Does not judge wording or full ICU syntax.",
+      "UTF-8 文件各限 2 MiB，共限 6 万项、64 层。核对简单花括号、双花括号与常用 printf 格式。重复键按末值处理。不评价译文质量，不完整解析 ICU。"
+    ],
+    "guide": [
+      [
+        "A `~1` in a path represents `/` and `~0` represents `~`. Names such as `{user}` can move, while `%s %d` keeps the argument order."
+      ],
+      [
+        "路径中 `~1` 表示 `/`，`~0` 表示 `~`。`{user}` 这类命名参数可以换序，`%s %d` 按实参顺序核对。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-page-gutter-lens",
+    "identity": "LXPageGutterLens",
+    "version": "0.2.0",
+    "command": "lxpagesize",
+    "title": [
+      "Word page geometry",
+      "Word 页面尺寸体检"
+    ],
+    "heading": [
+      "Word page geometry help",
+      "Word 页面尺寸体检用法"
+    ],
+    "action": [
+      "Inspect pages",
+      "检查页面"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "DOCX file",
+      "DOCX 文件"
+    ],
+    "intro": [
+      "Check DOCX page geometry by section and find invalid paper sizes, margins and usable regions.",
+      "按节核对 DOCX 显式纸张尺寸、方向和页边距，标出零尺寸、缺失设置及可用区域异常。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "handout.docx",
+    "files": true,
+    "tool": "lx_page_gutter_lens",
+    "tone": "#165e60",
+    "path": "M5 3h14v18H5zM8 3v18M11 7h5m-5 4h5m-5 4h3",
+    "detail": [
+      "Enter a Word document to compare explicit section settings in millimetres.",
+      "输入 Word 文档，逐节核对明确设置的尺寸，单位为毫米。"
+    ],
+    "limits": [
+      "Up to 500 sections. Uses standard twip values, margins and binding. Inherited values are reported as unknown. Rendering and printer limits are outside the check.",
+      "最多 500 节。按标准缇值、页边距和装订线核算，继承设置标为未知。不模拟排版引擎或打印机边界。"
+    ],
+    "shared": [
+      "office-zip",
+      "office-xml",
+      "office-parts"
+    ],
+    "guide": [
+      [
+        "Standard unencrypted files up to 20 MiB with up to 2,500 ZIP members. XML parts up to 4 MiB each, 24 MiB read in total. No extraction. Review each flagged section in Page Setup. A change may be intentional."
+      ],
+      [
+        "仅限 20 MiB 以内、最多 2,500 个归档成员的标准未加密文档。每个 XML 部件最多 4 MiB，累计读取 24 MiB。不解压到磁盘。 请到页面设置中核实所标记的节，有些尺寸变化属于有意排版。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-sheet-epoch-lens",
+    "identity": "LXSheetEpochLens",
+    "version": "0.2.0",
+    "command": "lxdates",
+    "title": [
+      "Spreadsheet date system",
+      "表格日期基准核验"
+    ],
+    "heading": [
+      "Spreadsheet date system help",
+      "表格日期基准核验用法"
+    ],
+    "action": [
+      "Check dates",
+      "核对日期"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "XLSX file",
+      "XLSX 文件"
+    ],
+    "intro": [
+      "Show both Excel date systems side by side for cells with calendar formats in an XLSX workbook.",
+      "识别工作簿 1900 或 1904 日期基准，对显式日期样式的数值列出两套解释。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "lab.xlsx",
+    "files": true,
+    "tool": "lx_sheet_epoch_lens",
+    "tone": "#225383",
+    "path": "M4 5h16v15H4zM8 3v5m8-5v5M4 10h16M8 15h8m-2-2 2 2-2 2",
+    "detail": [
+      "Enter a workbook to see its date base and the alternative interpretation of numeric date cells.",
+      "输入工作簿，对照日期基准和同一序号在另一种基准下的含义。"
+    ],
+    "limits": [
+      "Up to 256 sheets and 400,000 cells. Looks for direct calendar styles and common year or day formats, excluding time-only values. Displays whole seconds. No date conversion is saved.",
+      "最多 256 张表、40 万个单元格。识别直接日期样式与常见年、日格式，排除纯时间。显示到秒，不保存任何日期转换。"
+    ],
+    "shared": [
+      "office-zip",
+      "office-xml",
+      "office-parts",
+      "sheet-cells"
+    ],
+    "guide": [
+      [
+        "Standard unencrypted files up to 20 MiB with up to 2,500 ZIP members. XML parts up to 4 MiB each, 24 MiB read in total. No extraction. S1 is the first sheet in workbook order. Quoted dates, conditional formats and formulas without numeric caches need a separate check."
+      ],
+      [
+        "仅限 20 MiB 以内、最多 2,500 个归档成员的标准未加密文档。每个 XML 部件最多 4 MiB，累计读取 24 MiB。不解压到磁盘。 S1 表示工作簿顺序中的第一张表。文本日期、条件格式及没有数值缓存的公式需另行核对。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-cell-cache-lens",
+    "identity": "LXCellCacheLens",
+    "version": "0.2.0",
+    "command": "lxformulas",
+    "title": [
+      "Spreadsheet formula results",
+      "表格公式缓存核查"
+    ],
+    "heading": [
+      "Spreadsheet formula results help",
+      "表格公式缓存核查用法"
+    ],
+    "action": [
+      "Check results",
+      "检查缓存"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "XLSX file",
+      "XLSX 文件"
+    ],
+    "intro": [
+      "Locate missing, blank and error results for spreadsheet formulas without recalculating the workbook.",
+      "统计 XLSX 公式单元格，定位无缓存、错误值、空结果及手动计算标记。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "results.xlsx",
+    "files": true,
+    "tool": "lx_cell_cache_lens",
+    "tone": "#65428b",
+    "path": "M4 3h16v18H4zM4 9h16M4 15h8M12 9v12M15 15l2 2 3-5",
+    "detail": [
+      "Enter a workbook and look for formula coordinates that need a fresh calculation.",
+      "输入工作簿，查找需要另行复算的公式位置。"
+    ],
+    "limits": [
+      "Up to 256 sheets and 400,000 cells. Checks explicit formulas including shared entries. A cached zero counts as a result. The workbook may still need recalculation.",
+      "最多 256 张表、40 万个单元格。检查显式公式和共享公式项，缓存为零视为有值。缓存存在仍可能需要复算。"
+    ],
+    "shared": [
+      "office-zip",
+      "office-xml",
+      "office-parts",
+      "sheet-cells"
+    ],
+    "guide": [
+      [
+        "Standard unencrypted files up to 20 MiB with up to 2,500 ZIP members. XML parts up to 4 MiB each, 24 MiB read in total. No extraction. S1!B4 means cell B4 in the first sheet. Inspect, recalculate and save a copy in a trusted spreadsheet application before exporting."
+      ],
+      [
+        "仅限 20 MiB 以内、最多 2,500 个归档成员的标准未加密文档。每个 XML 部件最多 4 MiB，累计读取 24 MiB。不解压到磁盘。 S1!B4 表示第一张表的 B4 单元格。可在可信表格软件中核对，在副本中复算并保存后再导出。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-deck-disclosure",
+    "identity": "LXDeckDisclosure",
+    "version": "0.2.0",
+    "command": "lxhidden",
+    "title": [
+      "Hidden slide content",
+      "幻灯片隐藏内容清点"
+    ],
+    "heading": [
+      "Hidden slide content help",
+      "幻灯片隐藏内容清点用法"
+    ],
+    "action": [
+      "Inspect slides",
+      "清点隐藏内容"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "PPTX file",
+      "PPTX 文件"
+    ],
+    "intro": [
+      "Count hidden slides, notes and comments in presentation order without showing their text.",
+      "按幻灯片顺序列出隐藏页、非占位备注与批注计数，不显示文字内容。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "talk.pptx",
+    "files": true,
+    "tool": "lx_deck_disclosure",
+    "tone": "#82432b",
+    "path": "M3 4h18v12H3zM12 16v5m-4 0h8M6 10q6-7 12 0-6 7-12 0M5 18 19 3",
+    "detail": [
+      "Enter a presentation before sharing it. Review hidden pages and note-bearing shapes in slide order.",
+      "分享前输入演示文稿，按演示顺序核对隐藏页和带备注的文本形状。"
+    ],
+    "limits": [
+      "Up to 500 slides. Counts nonblank note shapes and recognized comment records. Excludes common number, date and footer placeholders. Unlinked parts and unsupported relationships require review.",
+      "最多 500 页。统计含内容的备注形状和可识别的批注记录，排除常见页码、日期与页脚占位符。未关联部件及不支持的关系需复核。"
+    ],
+    "shared": [
+      "office-zip",
+      "office-xml",
+      "office-parts"
+    ],
+    "guide": [
+      [
+        "Standard unencrypted files up to 20 MiB with up to 2,500 ZIP members. XML parts up to 4 MiB each, 24 MiB read in total. No extraction. This inventory is limited to slide, notes and comment relationships. Check masters, attachments and metadata separately before sharing."
+      ],
+      [
+        "仅限 20 MiB 以内、最多 2,500 个归档成员的标准未加密文档。每个 XML 部件最多 4 MiB，累计读取 24 MiB。不解压到磁盘。 只清点幻灯片、备注和批注关系。公开前请另行检查母版、附件和元数据。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-office-tethers",
+    "identity": "LXOfficeTethers",
+    "version": "0.2.0",
+    "command": "lxooxml",
+    "title": [
+      "Office link dependencies",
+      "办公文件外链与缺件"
+    ],
+    "heading": [
+      "Office link dependencies help",
+      "办公文件外链与缺件用法"
+    ],
+    "action": [
+      "Inspect links",
+      "检查关系"
+    ],
+    "verb": "inspect",
+    "hint": [
+      "DOCX, XLSX or PPTX",
+      "DOCX、XLSX 或 PPTX"
+    ],
+    "intro": [
+      "Separate missing Office parts, linked media and ordinary hyperlinks without opening any external target.",
+      "检查 DOCX、PPTX、XLSX 内部关系，区分缺失部件、外链媒体及普通超链接。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "report.docx",
+    "files": true,
+    "tool": "lx_office_tethers",
+    "tone": "#176154",
+    "path": "M4 3h10l5 5v3M4 3v18h8M14 3v5h5M9 13h6m-2-2 2 2-2 2M16 16h5v5h-5z",
+    "detail": [
+      "Enter an Office file. Each finding points to the source part and relationship ID.",
+      "输入办公文件。按部件名和关系编号定位问题。"
+    ],
+    "limits": [
+      "Up to 60,000 relationships. Validates relationship targets against the ZIP inventory. External links are counted by type, without resolving URLs or displaying target strings.",
+      "最多 6 万条关系。按归档清单核对内部目标。外链按类型统计，不访问网址，也不输出目标字符串。"
+    ],
+    "shared": [
+      "office-zip",
+      "office-xml",
+      "office-parts"
+    ],
+    "guide": [
+      [
+        "Standard unencrypted files up to 20 MiB with up to 2,500 ZIP members. XML parts up to 4 MiB each, 24 MiB read in total. No extraction. A missing image and an external link have different remedies. Restore the missing part from a known copy, or embed external media before moving the file."
+      ],
+      [
+        "仅限 20 MiB 以内、最多 2,500 个归档成员的标准未加密文档。每个 XML 部件最多 4 MiB，累计读取 24 MiB。不解压到磁盘。 缺件请从可靠副本恢复。若文档需要随处打开，可先用编辑器将外链媒体嵌入副本。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-math-span-audit",
+    "identity": "LXMathSpanAudit",
+    "version": "0.2.0",
+    "command": "lxmath",
+    "title": [
+      "Math delimiter review",
+      "Markdown 公式边界"
+    ],
+    "heading": [
+      "Math delimiter review help",
+      "Markdown 公式边界用法"
+    ],
+    "action": [
+      "Check math",
+      "检查公式"
+    ],
+    "verb": "check",
+    "hint": [
+      "Markdown file",
+      "Markdown 文件"
+    ],
+    "intro": [
+      "Locate likely currency collisions, missing math delimiters and display blocks crossing blank lines in Markdown.",
+      "检查 Markdown 中可疑货币符、数学块开闭和代码围栏冲突，给出行号及修订提示。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "notes.md",
+    "files": true,
+    "tool": "lx_math_span_audit",
+    "tone": "#34598c",
+    "path": "M5 4h12l-3 4m3-4H5l7 8-7 8h12l-3-4M20 7v10",
+    "detail": [
+      "Enter a Markdown file. Review each flagged line and the suggested closing symbols.",
+      "输入 Markdown 文件，逐行核对标记与建议的结束符。"
+    ],
+    "limits": [
+      "UTF-8 up to 2 MiB and 60,000 lines. Skips fenced code, indented code and single-line code spans. Heuristics may flag valid math. Multiline inline spans and nested containers require manual checks.",
+      "UTF-8 限 2 MiB、6 万行。跳过围栏代码、缩进代码和单行代码跨度。启发式提示可能误报。跨行行内代码与复杂嵌套请人工核对。"
+    ],
+    "shared": [
+      "md-lines"
+    ],
+    "guide": [
+      [
+        "Checks `$…$`, `$$…$$`, `\\(…\\)` and `\\[…\\]`. A literal price can be written as `\\$10`. Long lines are limited to 32,768 UTF-16 units."
+      ],
+      [
+        "检查 `$…$`、`$$…$$`、`\\(…\\)` 与 `\\[…\\]`。金额可写成 `\\$10`。单行限 32,768 个 UTF-16 码元。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-image-aliases",
+    "identity": "LXImageAliases",
+    "version": "0.2.0",
+    "command": "lxrefs",
+    "title": [
+      "Reference image migration",
+      "引用式图片迁移"
+    ],
+    "heading": [
+      "Reference image migration help",
+      "引用式图片迁移用法"
+    ],
+    "action": [
+      "Convert references",
+      "转换引用"
+    ],
+    "verb": "convert",
+    "hint": [
+      "Markdown file",
+      "Markdown 文件"
+    ],
+    "intro": [
+      "Turn unambiguous local Markdown image references into copyable inline syntax and flag missing definitions.",
+      "解析 Markdown 的本地引用式图片，生成可复制的行内写法，指出未定义与冲突引用。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "article.md",
+    "files": true,
+    "tool": "lx_image_aliases",
+    "tone": "#85435c",
+    "path": "M3 5h13v14H3zM4 16l4-5 4 4 3-2M18 8h3v8h-3M7 8h1",
+    "detail": [
+      "Enter a Markdown file. Copy suggested inline replacements without editing the original.",
+      "输入 Markdown 文件，复制建议的行内写法，原文件保持不变。"
+    ],
+    "limits": [
+      "UTF-8 up to 2 MiB, 60,000 lines and 4,000 references. Simple one-line definitions only. External and ambiguous references are skipped. File existence is not checked. A result can contain alt text, local paths and titles.",
+      "UTF-8 限 2 MiB、6 万行、4,000 项引用。仅处理简单单行定义。跳过外链和歧义项，不检查图片存在性。结果可能包含替代文字、本地路径与标题。"
+    ],
+    "shared": [
+      "md-lines"
+    ],
+    "guide": [
+      [
+        "For example, `![Map][site]` and `[site]: plot.png` become `![Map](plot.png)`. Use each suggested replacement in its original document directory."
+      ],
+      [
+        "例如 `![Map][site]` 配合 `[site]: plot.png` 可改写为 `![Map](plot.png)`。请在原文档所在目录使用建议写法。"
+      ]
+    ]
+  },
+  {
+    "id": "lx-copy-frontier",
+    "identity": "LXCopyFrontier",
+    "version": "0.2.0",
+    "command": "lxcopied",
+    "title": [
+      "Copied text boundary",
+      "长文件复制断点定位"
+    ],
+    "heading": [
+      "Copied text boundary help",
+      "长文件复制断点定位用法"
+    ],
+    "action": [
+      "Find boundary",
+      "定位断点"
+    ],
+    "verb": "compare",
+    "hint": [
+      "Original | pasted copy",
+      "原文 | 粘贴副本"
+    ],
+    "intro": [
+      "Compare a saved paste with its source and find the first missing UTF-8 byte, line and column.",
+      "比较源文本与保存的粘贴副本，识别完整、仅换行变化、前缀截断与中间改动，给出续接位置。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "source.txt | pasted.txt",
+    "files": true,
+    "tool": "lx_copy_frontier",
+    "tone": "#475634",
+    "path": "M9 4h11v13h-3M4 8h11v13H4zM4 15h3m3 0h2m3 0h4M8 11h3",
+    "detail": [
+      "Save the pasted text in a separate project file. Enter the source first. Clipboard access is unnecessary.",
+      "先将粘贴内容保存为项目内的独立文件。原文填在前面，无需访问剪贴板。"
+    ],
+    "limits": [
+      "Two UTF-8 files up to 12 MiB each. Compares Unicode code points and folds CR, LF and CRLF. Byte offsets include a leading byte-order mark. Does not display the text itself.",
+      "两个 UTF-8 文件各限 12 MiB。按 Unicode 码点比较，统一处理 CR、LF 与 CRLF。字节偏移包含开头的字节顺序标记。不显示文件正文。"
+    ],
+    "guide": [
+      [
+        "If the result says “Prefix truncated”, resume at the indicated original byte offset. For a divergence, review the differing position before appending anything."
+      ],
+      [
+        "若显示「前缀截断」，可从标注的原文字节偏移继续。若显示「中途不同」，请先核对差异位置，再决定是否拼接。"
+      ]
+    ]
   }
 ]

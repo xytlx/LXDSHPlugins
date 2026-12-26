@@ -1,0 +1,68 @@
+{
+  "name": "lx-math-span-audit",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "Locate likely currency collisions, missing math delimiters and display blocks crossing blank lines in Markdown.",
+  "author": "xytlx",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "lxmath"
+  ],
+  "engines": {
+    "dsh": "0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./icon": "./assets/icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "src/index.js",
+    "src/feature.js",
+    "src/profile.js",
+    "src/client.js",
+    "src/user-command.js",
+    "src/kit.js",
+    "src/workspace.js",
+    "src/file-tool.js",
+    "src/md-lines.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "assets/icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5",
+    "zod": "^4.0.0",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.5"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-storage-domain": {
+      "optional": true
+    },
+    "zod": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  }
+}

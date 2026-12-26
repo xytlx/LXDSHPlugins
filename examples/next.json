@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "lx-note": "*",
+    "lx-chart": "*"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "lx-chart",
+        "lx-note"
+      ]
+    }
+  }
+}

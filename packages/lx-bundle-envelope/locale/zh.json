@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBundleEnvelope · 插件归档预检",
+    "description": "不解包到磁盘，核对本地 tgz 的清单、补丁、客户端入口及构建脚本声明。 输入 /lxarchive help 查看用法。"
+  }
+}

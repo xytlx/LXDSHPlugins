@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXOfficeTethers · 办公文件外链与缺件",
+    "description": "检查 DOCX、PPTX、XLSX 内部关系，区分缺失部件、外链媒体及普通超链接。 输入 /lxooxml help 查看用法。"
+  }
+}

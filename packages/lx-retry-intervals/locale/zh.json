@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRetryIntervals · 模型重试时间账",
+    "description": "配对模型重试计划与实际开始事件，分开统计计划延迟、实测间隔和无起点重试。 输入 /lxretries help 查看用法。"
+  }
+}

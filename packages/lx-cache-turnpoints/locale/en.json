@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCacheTurnpoints · Cache hit drops",
+    "description": "Locate the steepest cache-read ratio drop between adjacent replies on the same model route. Use /lxcacheturn help."
+  }
+}

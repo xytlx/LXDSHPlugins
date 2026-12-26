@@ -5,14 +5,19 @@ const pic = async (path, type = 'svg+xml') =>
   'data:image/' + type + ';base64,' + (await readFile(file(path))).toString('base64')
 const panels = JSON.parse(await str('tooling/panels.json'))
 const scenes = JSON.parse(await str('tooling/scenes.json'))
-const categories = [0, 1, 2, 2, 2, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 2, 3, 2, 3, 1]
+const categories = [
+  0, 1, 2, 2, 3, 0, 0, 0, 0, 1, 3, 3, 5, 6, 6, 5, 4, 3, 4, 1, 4, 4, 4, 4, 1, 5, 5, 5, 6, 4, 6, 6, 6,
+  6, 4, 6, 3, 3, 3, 2, 2, 2, 5, 2, 7, 7, 7, 7, 7, 7, 7, 7, 1, 1, 1, 1, 1, 0, 0, 0,
+]
 const data = []
-const downloads = 'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.1.0/'
+const downloads = 'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/'
 const code = (s) => '\x60' + s + '\x60'
-if (panels.length !== 20 || scenes.length !== panels.length) throw Error('Invalid library')
+if (panels.length !== 60 || categories.length !== panels.length || scenes.length !== panels.length)
+  throw Error('Invalid library')
 for (const [i, p] of panels.entries()) {
   const id = p.id
-  const name = id + '-0.1.0.tgz'
+  const version = p.version || '0.1.0'
+  const name = id + '-' + version + '.tgz'
   const base = 'docs/screenshots/' + id + '/'
   const load = (prefix) =>
     Promise.all(['en', 'zh-CN'].map((tag) => pic(base + prefix + tag + '.png', 'png')))
@@ -23,12 +28,15 @@ for (const [i, p] of panels.entries()) {
   const prefix = String(i + 1).padStart(2, '0')
   const card = {
     no: prefix,
+    version,
+    name,
     id,
     command: p.command,
     identity: p.identity,
     title: p.title,
     intro: p.intro,
     detail: p.detail,
+    guide: p.guide,
     scene: scenes[i],
     category: categories[i],
     example,
@@ -62,7 +70,9 @@ for (const [i, p] of panels.entries()) {
     '',
     p.intro[0] + ' ' + p.detail[0],
     '',
-    'Send ' + code(command + ' help') + ' in a local session. Replace example inputs with your own.',
+    'Send ' +
+      code(command + ' help') +
+      ' in a local session. Replace example inputs with your own.',
     '',
     '\x60\x60\x60text',
     example,
@@ -81,7 +91,9 @@ for (const [i, p] of panels.entries()) {
     '',
     p.intro[1] + p.detail[1],
     '',
-    '在本地会话输入 ' + code(command + ' help') + '，点击「简体中文」。请将示例参数替换为自己的输入。',
+    '在本地会话输入 ' +
+      code(command + ' help') +
+      '，点击「简体中文」。请将示例参数替换为自己的输入。',
     '',
     '\x60\x60\x60text',
     example,

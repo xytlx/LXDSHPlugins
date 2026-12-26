@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCacheTurnpoints · 缓存命中突降定位",
+    "description": "对相同模型相邻的有效输入用量记录计算缓存比例变化，标出最大降幅及发生轮次。 输入 /lxcacheturn help 查看用法。"
+  }
+}

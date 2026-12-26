@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXImageAliases · Reference image migration",
+    "description": "Turn unambiguous local Markdown image references into copyable inline syntax and flag missing definitions. Use /lxrefs help."
+  }
+}

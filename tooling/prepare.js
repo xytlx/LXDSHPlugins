@@ -16,13 +16,28 @@ export async function make(panel) {
     await mkdir(repo(dest + folder + '/'), { recursive: true })
   await put('src/client.js', artifact(panel))
   if (panel.reader) return
-  const modules = ['host', 'user-command', 'kit', ...(panel.files ? ['workspace', 'file-tool'] : [])]
+  const modules = [
+    'host',
+    'user-command',
+    'kit',
+    ...(panel.files ? ['workspace', 'file-tool'] : []),
+    ...(panel.history ? ['history'] : []),
+    ...(panel.shared || []),
+  ]
+  if (modules.some((m) => !/^[a-z][a-z0-9-]*$/u.test(m))) throw Error('Invalid module')
   for (const mod of modules)
     await put(
       'src/' + (mod === 'host' ? 'index' : mod) + '.js',
-      await read('tooling/runtime/' + mod + '.js'),
+      await read(
+        'tooling/runtime/' +
+          (panel.version && mod === 'user-command' ? 'user-command-v2' : mod) +
+          '.js',
+      ),
     )
-  await put('src/profile.js', '// Generated from tooling/panels.json\nexport default ' + json(panel))
+  await put(
+    'src/profile.js',
+    '// Generated from tooling/panels.json\nexport default ' + json(panel),
+  )
   await put('LICENSE', await read('LICENSE'))
   await put('cordis.patch.yml', '- insert:\n    - id: ' + id + '\n      name: ' + id + '\n')
   const peers = { '@deepseek-ai/dsh-storage-domain': version, zod: '^4.0.0' }
@@ -30,7 +45,7 @@ export async function make(panel) {
   if (panel.timeUtility) peers['@deepseek-ai/dsh-util-time'] = version
   const meta = {
     name: id,
-    version: '0.1.0',
+    version: panel.version || '0.1.0',
     type: 'module',
     description: panel.intro[0],
     author: 'xytlx',
@@ -66,7 +81,9 @@ export async function make(panel) {
       bundle: { patch: './cordis.patch.yml' },
     },
     peerDependencies: peers,
-    peerDependenciesMeta: Object.fromEntries(Object.keys(peers).map((k) => [k, { optional: true }])),
+    peerDependenciesMeta: Object.fromEntries(
+      Object.keys(peers).map((k) => [k, { optional: true }]),
+    ),
   }
   await put('package.json', json(meta))
   const tone = panel.tone || '#204b69'
@@ -109,7 +126,9 @@ function manual(p) {
     '',
     '1. On Windows with DSH **0.3.0-rc.5**, keep the downloaded \x60' +
       p.id +
-      '-0.1.0.tgz\x60 intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.',
+      '-' +
+      (p.version || '0.1.0') +
+      '.tgz\x60 intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.',
     '2. In a local project, send \x60' +
       c +
       ' help\x60. The result panel opens above the composer. ' +
@@ -122,7 +141,8 @@ function manual(p) {
       c +
       ' zh-CN\x60. The first run uses English. If the preference cannot be saved it lasts until reload.',
     '',
-    'Example command. ' + (p.noInput ? 'No input needed.' : 'Replace the sample with your own input.'),
+    'Example command. ' +
+      (p.noInput ? 'No input needed.' : 'Replace the sample with your own input.'),
     '',
     '\x60\x60\x60text',
     c + ' ' + p.verb + (!p.noInput && p.example ? ' ' + p.example : ''),
@@ -131,6 +151,13 @@ function manual(p) {
     ...acts(0),
     '',
     p.limits[0],
+    ...(p.version
+      ? [
+          '',
+          'Copy report writes only the displayed report to your clipboard when you choose it. Use Help and Back to result without rerunning the check. Use the sample only with suitable local inputs.',
+        ]
+      : []),
+    ...(p.guide ? ['', ...p.guide[0]] : []),
     '',
     ...(p.files
       ? [
@@ -155,7 +182,9 @@ function manual(p) {
     '',
     '1. 适用于 Windows 的 DSH Web **0.3.0-rc.5**。保留原始 \x60' +
       p.id +
-      '-0.1.0.tgz\x60。在插件页用绝对路径安装第三方插件并启用，按提示重启。',
+      '-' +
+      (p.version || '0.1.0') +
+      '.tgz\x60。在插件页用绝对路径安装第三方插件并启用，按提示重启。',
     '2. 打开本地项目，发送 \x60' +
       c +
       ' help\x60。输入框上方会显示面板。' +
@@ -178,6 +207,13 @@ function manual(p) {
     ...acts(1),
     '',
     p.limits[1],
+    ...(p.version
+      ? [
+          '',
+          '点「复制报告」才会将当前报告写入剪贴板。「帮助」和「返回结果」不会重复执行。示例需要相应本地数据。',
+        ]
+      : []),
+    ...(p.guide ? ['', ...p.guide[1]] : []),
     '',
     ...(p.files
       ? [

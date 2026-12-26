@@ -1,6 +1,6 @@
 # LXByteSelvedge · Long text reader / 超长文本续读
 
-[Guide and commands / 安装与命令](../packages/lx-byte-selvedge/README.md) · [Sample / 合成样例](../examples/long-line.json)
+[Download / 下载 .tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-byte-selvedge-0.1.0.tgz) · [Guide and commands / 安装与命令](../packages/lx-byte-selvedge/README.md) · [Sample / 合成样例](../examples/long-line.json)
 
 Keep the first and last character of a long line. Start with `/lxread help` in a local workspace. Enter the file's relative path and click **Open**. An incomplete UTF-8 character stays on the next page. In the example, the first segment stops at byte 4095. The next one begins with 🧭 and reaches byte 4132.
 

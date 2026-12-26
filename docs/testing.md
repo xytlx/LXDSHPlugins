@@ -1,41 +1,46 @@
-# Test notes · v0.1.0
+# Test notes · v0.2.0
 
-## Environment
+[简体中文](#简体中文) · [Sample files and commands](../examples/README.md) · [Download guide](../README.md)
 
-The installation target was **DeepSeek Harness 0.3.0-rc.5**, using the CLI bundled with the Windows desktop build and a temporary Web profile. Browser checks drove Chrome 158 against the local DSH Web service. The separate offline catalog was checked in Chrome 158 and Edge 159. Packaging used Node 24 and pnpm 11.28.5.
+We tested 60 individual archives with **DeepSeek Harness 0.3.0-rc.5**. Tests used the CLI bundled with the Windows desktop release and disposable Web profiles. The browser was Chrome 158 on Windows. The separate offline catalog was also tested in Edge 159. Builds used Node.js 24 and pnpm 11.28.5.
 
-## Checks
+| Check | What we exercised | Result |
+| --- | --- | --- |
+| Source | File parsing, error recovery, language storage and fallback, package boundaries, Web panels, public samples and docs | 207 tests passed |
+| One plugin per Web profile | Composer command, help, English and Simplified Chinese, actual results, keyboard close | 836 checks across 60 archives |
+| 60 installed together | First run, restart, disable, re-enable, uninstall, command and tool availability | 1,428 checks with the default setup |
+| 60 with synthetic activity | Same sequence, plus background job ownership across sessions and an unknown exit state | 1,431 checks |
+| Web with all 60 | Commands, rendered results and help, language changes and retention of input, error recovery where applicable | 840 checks |
+| Upgrade and rollback | 20 original packages → 60 → 20 → none | 755 checks |
+| Offline gallery | Search, category filters, new plugins, copy, zoom, keyboard, dark mode and both languages | 60 entries and 240 image renders per browser |
 
-- `node --test` runs the source-level tests without installing DSH. They cover the reader, business rules, package boundaries, language persistence and fallback, file access checks, the Web panel and public documentation. All 88 tests passed.
-- Each plugin was packed and installed separately using the matching Host. The package contents were compared with their source files. Each command was exercised from the Web composer and the result inspected in English and Simplified Chinese. The screenshots use synthetic local data.
-- The same 20 archives were installed together in a disposable profile. The lifecycle check exercised startup, restart, disabling, re-enabling and removal. It also checked for duplicate names, language persistence and a return to the original package and bundle selection after removal.
-- In the populated test, two separate sessions were used to check job ownership. The Host token meter was exercised with one synthetic user message and two tool results. The manual receipt was checked independently from an agent call, including a same-size file replacement. Enabling, disabling and reading status in these checks affected only temporary profiles.
-- The reader reconstructed a single-line 32,104-byte UTF-8 file in 17 segments during integration testing. Agent file tools were checked in native and programmatic sessions, including denial by a Host guard. The slide comparison used two local two-slide PPTX fixtures with identical text and an altered position and font size. The time preview was checked against the Host's time library at a daylight-saving gap and overlap.
-- Web scenarios used a local test provider. No paid model was required. A development test with a synthetic background job exercised DSH's own completion wake-up path. The test harness blocked the model request and isolated the test job. The final installation and browser checks made no model requests.
+The counts include individual assertions in distinct runs. Each original 0.1.0 package was compared byte for byte with its first public download, so its single-install results still apply. All 40 additions were tested on their own. Combined runs used the full set of release archives.
+
+- The 31 Host file tools were exercised in native and programmatic sessions, with a Host denial and a path through a Windows junction. The built-in reader remained available. The first reader also reconstructed a 32,104-byte single-line file in 17 segments.
+- The upgrade check installed the original downloads, selected Chinese and saved the version baseline. The comparison then showed 40 additions. The original preferences persisted, new plugins started in English, and removing the additions restored the baseline. We ran the 15 [walkthroughs](../examples/README.md) in that expanded profile.
+- The catalog and the two language variants of each panel underwent automated accessibility checks. Automated checks cannot establish full accessibility. The screenshots show real panels with synthetic input, including session events from a test fixture. No live user documents were used.
+- The final checks used a local test provider and recorded no model calls. During earlier development, a synthetic job completion had triggered a host wake-up. The test harness blocked the request and isolated the job.
 
 ## Reproduce a basic check
 
-1. Build from a clean source checkout with `node tooling/build.js`, `node --test` and `node tooling/catalog.js`. Pack a single package from its own folder using `pnpm pack --pack-destination ../../dist`.
-2. Use an isolated DSH Web profile and a non-sensitive local workspace. Check that the archive name matches the plugin you chose. Install the intact archive following its package README.
-3. Send the help command from the [index](../README.md), switch languages, use a small input and compare with the screenshots. Check an invalid input, then a corrected input. Restart the profile and check the selected language.
-4. For a file tool, verify that a path outside the workspace and a disabled tool cannot yield file contents. Disable and remove the plugin and restart when requested. Confirm its command is gone.
+1. From the source root run `node tooling/build.js`, `node --test` and `node tooling/catalog.js`. Run `pnpm pack --pack-destination ../../dist` from the chosen package folder. To try the release without building, download its individual archive and verify it against the published checksums.
+2. In an isolated DSH Web profile, open the source folder as a local project. Install the intact archive as described in its README. Keep the archive in place.
+3. Use the [index](../README.md) to send the help command, switch languages and try a [sample](../examples/README.md). Check an invalid input and correct it. Restart the profile and verify its language.
+4. Disable and remove the plugin. Restart if prompted and check the command is gone. Historical messages and stored preferences may remain.
 
-The repository contains the source tests. The Host integration runs used an external local test harness and are not repeated by `node --test`. No user profile, credential, application runtime or third-party test document is distributed.
-
-## Limits
-
-The Windows Web profile was exercised. Other DSH versions, macOS, Linux, the packaged native shell UI, remote workspaces, different provider services and arbitrary third-party combinations were not verified. Host policy can still deny tool access. The panel screenshots establish the behavior of these examples, not the integrity of every possible input. This is the first public release, with no previous public version for upgrade or rollback testing.
+The source tests run without installing DSH. Host integration and browser tests used a separate local harness. Results cover Windows DSH Web on the specified version. We did not test other DSH versions, the native desktop shell, macOS, Linux, remote workspaces, commercial models or arbitrary combinations with third-party plugins. Use non-sensitive files you have permission to process.
 
 ## 简体中文
 
-本次在 Windows 桌面版自带的 DSH **0.3.0-rc.5** 命令行与隔离 Web 配置中实装。插件界面用 Chrome 158 操作，离线目录另在 Chrome 158、Edge 159 断网验证。
+测试使用 Windows 桌面版自带的 DSH **0.3.0-rc.5** 命令行与隔离 Web 配置。插件界面用 Chrome 158 操作。离线目录另用 Edge 159 核对。构建使用 Node.js 24 和 pnpm 11.28.5。
 
-- 源码自动化测试共 88 项，覆盖业务规则、访问边界、语言回退、界面交互、跨包一致性及公开文档。逐个核对归档成员、许可、版本与源码。
-- 分别把 20 款安装到临时配置。实际操作中英文界面，使用合成样例截图。随后将 20 个安装包共装，检查首次启动、重启、停用、恢复和卸载。卸载后核对基础依赖与启用列表恢复。
-- 续读测试把 32,104 字节的单行文本分为 17 段，拼接后与原始字节一致。文件工具覆盖原生、程序化会话和宿主拒绝场景。手动交付清单与助手查询隔离，验证同大小文件替换。
-- 作业测试使用两个独立会话。上下文测试包含一条合成用户消息和两条工具结果。幻灯片样例有两页，第二页文字不变，位置和字号改变。时间预演核对了夏令时跳时和重复时刻。
-- 开发中主动结束合成作业时，DSH 的作业完成通知曾触发唤醒，测试程序在发出请求前拦截，随后隔离测试作业。最终安装与浏览器验收没有发起模型请求。
+- 207 项源码测试通过。覆盖解析、异常处理、双语偏好和回退、归档边界、面板、公开样例和说明文档。
+- 逐款实装的网页检查合计 836 项。首批 20 款与首次公开下载的包逐字节相同，沿用相应单装记录。新增 40 款各自单装。随后用本次全部 60 个包共装，默认配置和含合成后台作业的配置分别通过 1,428 和 1,431 项检查。每组均覆盖首次加载、重启、停用、重新启用和卸载。
+- 60 款共装的网页操作通过 840 项检查。使用实际命令和合成数据，验证英文首启、简体中文切换、输入保留、结果及键盘关闭。目录与面板另有自动化无障碍检查，不能保证覆盖所有使用情形。离线目录在两款浏览器中各核对 60 个入口、240 次图片显示。
+- 31 个宿主文件工具均覆盖原生和程序化会话、宿主权限拒绝及 Windows 目录联接测试。内置读取工具仍然可用。首款插件还把 32,104 字节的单行文本分成 17 段，拼接结果与原文逐字节相同。
+- 升级和回退检查共 755 项。先安装首发 20 款，切换中文并保存版本基线，再添加 40 款。原有偏好保留，新增项首次为英文。版本对比准确列出 40 项新增。此时执行了 [15 个示例](../examples/README.md)。移除新增项后组合与原基线一致，最后卸载其余 20 款。
+- 开发时合成作业结束曾触发宿主唤醒，测试程序拦截请求并隔离作业。终验未记录模型调用。所有截图来自插件实际面板，演示数据和会话事件均为合成样例。
 
-复测时先在源码根目录运行 `node tooling/build.js`、`node --test`、`node tooling/catalog.js`，再进入所需插件目录执行 `pnpm pack --pack-destination ../../dist`。按单款说明在隔离环境安装，通过[命令索引](../README.md)打开面板，检查双语、异常恢复与重启记忆。卸载后确认命令已消失。仓库内的单元测试不包含单独运行的本地宿主验收环境。
+复测时先按[中文上手指南](../README.zh-CN.md)核对校验值，用隔离配置安装单款包并打开本仓库源码目录。发送帮助命令，切换语言，运行示例，检查错误恢复和重启记忆。停用、卸载后确认命令消失。会话历史和语言设置可能保留。开发者可在仓库根目录依次执行 `node tooling/build.js`、`node --test`、`node tooling/catalog.js`，再到单款目录执行 `pnpm pack --pack-destination ../../dist`。
 
-未验证其他 DSH 版本、macOS、Linux、原生桌面外壳、远程工作区、商业模型及任意第三方组合。首发没有旧公开版本可实测升级回退。截图只反映所列样例。请优先使用非敏感的本地副本试用。
+源码测试不含独立的宿主与浏览器验收环境。未实测其他 DSH 版本、原生桌面外壳、macOS、Linux、远程工作区、商业模型和任意第三方插件组合。请优先使用有权处理的非敏感副本。

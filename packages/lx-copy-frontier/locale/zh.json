@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCopyFrontier · 长文件复制断点定位",
+    "description": "比较源文本与保存的粘贴副本，识别完整、仅换行变化、前缀截断与中间改动，给出续接位置。 输入 /lxcopied help 查看用法。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXLineTreaty · Line-ending policy conflicts",
+    "description": "Compare root EditorConfig and Git line-ending rules against the actual line breaks of one UTF-8 file. Use /lxeolrules help."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXWorktreeBearing · Worktree ownership",
+    "description": "Map a path to the deepest matching worktree in a saved listing and identify branch, lock and prune flags. Use /lxworktrees help."
+  }
+}

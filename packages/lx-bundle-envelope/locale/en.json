@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBundleEnvelope · Plugin archive inspection",
+    "description": "Inspect a local plugin archive for missing DSH entries and declared build or install scripts. Use /lxarchive help."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXClauseBuoy · 压缩约束保真",
+    "description": "以用户指定短语核对近期多次摘要及被覆盖的原话，标记字面变化。 输入 /lxclauses help 查看用法。"
+  }
+}

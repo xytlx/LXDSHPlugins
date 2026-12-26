@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXImageEviction · Offloaded image locator",
+    "description": "Trace recorded image offloads to the original event, turn and image index. Use /lxoffload help."
+  }
+}

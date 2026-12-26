@@ -1,0 +1,14 @@
+[
+  {
+    "server": "lab",
+    "tools": [
+      "data__get"
+    ]
+  },
+  {
+    "server": "lab__data",
+    "tools": [
+      "get"
+    ]
+  }
+]

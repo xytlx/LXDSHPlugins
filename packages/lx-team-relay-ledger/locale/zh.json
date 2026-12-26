@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTeamRelayLedger · 团队消息送达核对",
+    "description": "按团队消息和目标匹配送达记录，区分已记送达、尚无回执和孤立回执。 输入 /lxrelay help 查看用法。"
+  }
+}

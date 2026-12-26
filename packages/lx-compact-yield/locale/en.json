@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCompactYield · Compaction results",
+    "description": "Review completed, failed and unfinished compactions and compare their exact coverage. Use /lxcompacts help."
+  }
+}

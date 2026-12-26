@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXApprovalSpan · 审批等待拆解",
+    "description": "按请求标识配对审批，计算去重等待时间、未配对项和按工具分布。 输入 /lxwaits help 查看用法。"
+  }
+}

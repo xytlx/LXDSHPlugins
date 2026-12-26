@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXToolSpelling · Tool spelling suggestions",
+    "description": "Suggest close spellings for a tool name using only the current direct tool list. Use /lxspell help."
+  }
+}

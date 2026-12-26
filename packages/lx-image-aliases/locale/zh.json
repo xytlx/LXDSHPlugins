@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXImageAliases · 引用式图片迁移",
+    "description": "解析 Markdown 的本地引用式图片，生成可复制的行内写法，指出未定义与冲突引用。 输入 /lxrefs help 查看用法。"
+  }
+}

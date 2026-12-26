@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXLocaleStitch · Translation key parity",
+    "description": "Check two JSON translations for missing keys, type mismatches, blank strings and changed placeholders. Use /lxlocales help."
+  }
+}

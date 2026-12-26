@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXOutputMargin · Output headroom",
+    "description": "Estimate whether a planned reply fits the remaining context and an output cap. Use /lxroom help."
+  }
+}

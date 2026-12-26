@@ -1,0 +1,8 @@
+worktree /demo/book
+HEAD 4123ad8bcc
+branch refs/heads/main
+
+worktree /demo/book/art
+HEAD 1c918bbfa1
+branch refs/heads/artwork
+locked

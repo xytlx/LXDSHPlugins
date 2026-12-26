@@ -1,0 +1,4 @@
+examples/report.txt
+examples/pasted.txt
+examples/pasted.txt
+examples/absent.txt

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSlashPromptLens · 技能误触预览",
+    "description": "把待发送文本与当前可见的技能名交叉核对，标出斜杠触发词及所处位置。 输入 /lxtriggers help 查看用法。"
+  }
+}

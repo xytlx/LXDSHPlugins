@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXStageEdges · Staging boundary review",
+    "description": "Separate partially staged paths, unresolved conflicts and untracked files in a saved Git status list. Use /lxstage help."
+  }
+}

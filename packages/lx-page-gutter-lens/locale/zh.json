@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPageGutterLens · Word 页面尺寸体检",
+    "description": "按节核对 DOCX 显式纸张尺寸、方向和页边距，标出零尺寸、缺失设置及可用区域异常。 输入 /lxpagesize help 查看用法。"
+  }
+}

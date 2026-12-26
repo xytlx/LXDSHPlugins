@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXApprovalSpan · Approval wait time",
+    "description": "Measure total approval time without double-counting overlapping requests. Use /lxwaits help."
+  }
+}

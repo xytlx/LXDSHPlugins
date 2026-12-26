@@ -2,7 +2,7 @@ const list = JSON.parse(document.getElementById('data').textContent)
 const $ = (s) => document.querySelector(s)
 const key = 'LXDSHPlugins.catalog.language'
 const root = 'https://github.com/xytlx/LXDSHPlugins'
-const base = root + '/releases/download/v0.1.0/'
+const base = root + '/releases/download/v0.2.0/'
 let lang = 0
 try {
   lang = localStorage.getItem(key) === 'zh-CN' ? 1 : 0
@@ -12,7 +12,24 @@ let full = false
 const findHash = () => list.findIndex((p) => '#' + p.id === location.hash)
 let selected = Math.max(0, findHash()),
   shown = []
-const input = $('#find')
+const input = $('#find'),
+  filter = $('#category'),
+  recent = $('#new-only')
+const topics = [
+  ['Text & data', '文本与数据'],
+  ['Delivery & Office', '交付与办公文档'],
+  ['Installation & profiles', '安装与配置'],
+  ['Skills & tools', '技能与工具'],
+  ['Sessions & context', '会话与上下文'],
+  ['Jobs & collaboration', '任务与协作'],
+  ['Usage & performance', '用量与性能'],
+  ['Git & translation', 'Git 与双语交付'],
+]
+const resetFilters = () => {
+  input.value = ''
+  filter.value = 'all'
+  recent.checked = false
+}
 function link(node, url) {
   node.href = url
   node.target = '_blank'
@@ -46,20 +63,18 @@ function renderList() {
   const words = input.value.trim().toLowerCase().split(/\s+/u)
   const nav = $('#panels')
   nav.replaceChildren()
-  const groups = [
-    t('Documents & data', '文本与数据'),
-    t('Delivery', '交付核对'),
-    t('Configuration', '配置和安装'),
-    t('Sessions & tools', '会话与工具'),
-  ]
+  const groups = topics.map((g) => g[lang])
   shown = []
   for (let group = 0; group < groups.length; group++) {
+    if (filter.value !== 'all' && filter.value !== String(group)) continue
     let groupShown = false
     list.forEach((p, i) => {
       const txt = [
         p.identity,
         p.id,
         p.command,
+        p.version,
+        ...topics[p.category],
         '/' + p.command,
         p.no,
         ...p.title,
@@ -68,7 +83,12 @@ function renderList() {
       ]
         .join(' ')
         .toLowerCase()
-      if (p.category !== group || !words.every((w) => txt.includes(w))) return
+      if (
+        (recent.checked && p.version !== '0.2.0') ||
+        p.category !== group ||
+        !words.every((w) => txt.includes(w))
+      )
+        return
       shown.push(i)
       if (!groupShown) {
         const heading = document.createElement('div')
@@ -85,14 +105,19 @@ function renderList() {
       icon.height = 30
       b.className = 'item'
       b.dataset.index = i
-      b.append(icon, document.createTextNode(p.title[lang]))
+      const num = document.createElement('span')
+      num.className = 'number'
+      num.textContent = p.no
+      num.setAttribute('aria-hidden', 'true')
+      b.append(icon, document.createTextNode(p.title[lang]), num)
       b.title = p.identity
       b.onclick = () => go(i)
       nav.append(b)
     })
   }
   $('#count').textContent = shown.length + ' / ' + list.length
-  $('#reset').hidden = !input.value
+  $('#jump').hidden = shown.length === 0
+  $('#reset').hidden = !input.value && filter.value === 'all' && !recent.checked
   const empty = shown.length === 0
   $('#empty').hidden = !empty
   $('article').hidden = empty
@@ -118,17 +143,38 @@ function render() {
   const p = list[selected],
     i = shown.indexOf(selected)
   $('#status').textContent = ''
-  $('#index').textContent = p.no + '   /   ' + p.identity
+  $('#index').textContent = p.no + '  /  ' + p.identity + '  ·  v' + p.version
   $('h1').textContent = p.title[lang]
   $('#intro').textContent = p.intro[lang]
+  $('#enlarge').setAttribute('aria-label', t('Enlarge screenshot', '放大截图'))
+  $('#zoom-tip').textContent = t('Enlarge', '放大')
+  const guide = $('#prep')
+  guide.hidden = !p.guide
+  guide.replaceChildren()
+  if (p.guide) {
+    const sample = p.guide[0].join('\n').match(/\x60{3}[^\n]*\n([\s\S]+?)\n\x60{3}/u)?.[1]
+    const text = p.guide[lang]
+      .join('\n')
+      .replace(/\x60{3}[^\n]*\n[\s\S]+?\n\x60{3}/gu, '')
+      .replaceAll('\x60', '')
+      .trim()
+    const note = document.createElement('p')
+    note.textContent = text
+    guide.append(note)
+    if (sample) {
+      const code = document.createElement('pre')
+      code.textContent = sample
+      guide.append(code)
+    }
+  }
   $('#back').disabled = i === 0
   $('#next').disabled = i === shown.length - 1
   $('#back').setAttribute('aria-label', t('Previous plugin', '上一款'))
   $('#next').setAttribute('aria-label', t('Next plugin', '下一款'))
   $('#download').textContent = t('Download .tgz', '下载 .tgz')
-  link($('#download'), base + p.id + '-0.1.0.tgz')
+  link($('#download'), base + p.name)
   $('#manual').textContent = t('Full guide ↗', '完整说明 ↗')
-  link($('#manual'), root + '/blob/v0.1.0/packages/' + p.id + '/README.md')
+  link($('#manual'), root + '/blob/v0.2.0/packages/' + p.id + '/README.md')
   $('code').textContent = '/' + p.command + ' help'
   $('#copy').textContent = t('Copy command', '复制命令')
   capture()
@@ -136,10 +182,8 @@ function render() {
   $('#steps').replaceChildren()
   for (const s of [
     t(
-      'Download ' +
-        p.id +
-        '-0.1.0.tgz from GitHub to the computer running DSH. Keep the archive intact.',
-      '将 ' + p.id + '-0.1.0.tgz 从 GitHub 下载到运行 DSH 的电脑。请保留原包，无需解压。',
+      'Download ' + p.name + ' from GitHub to the computer running DSH. Keep the archive intact.',
+      '将 ' + p.name + ' 从 GitHub 下载到运行 DSH 的电脑。请保留原包，无需解压。',
     ),
     t(
       'In Plugins, choose third-party installation, enter the absolute path, enable the plugin and restart if requested.',
@@ -186,13 +230,23 @@ function draw() {
   $('#zh').setAttribute('aria-pressed', String(!!lang))
   $('#label').textContent = t('Plugin library', '插件目录')
   input.placeholder = t('Name, task or /command', '搜索名称、用途或命令')
-  $('#reset').textContent = t('Clear search', '清空搜索')
+  $('#reset').textContent = t('Reset filters', '清空筛选')
   $('#empty').textContent = t(
     'No match. Try a command or a shorter search.',
     '未找到插件。请改用命令或较短的关键词。',
   )
+  $('#jump').textContent = t('Go to plugin details', '跳至插件详情')
+  $('#added').textContent = t('New 40', '新增 40')
+  filter.setAttribute('aria-label', t('Category', '分类'))
+  const selectedGroup = filter.value || 'all'
+  filter.replaceChildren(
+    new Option(t('All categories', '全部分类'), 'all'),
+    ...topics.map((g, i) => new Option(g[lang], String(i))),
+  )
+  filter.value = selectedGroup
   renderList()
   render()
+  $('[aria-current=true]')?.scrollIntoView({ block: 'nearest' })
 }
 function change(code) {
   lang = code
@@ -210,8 +264,13 @@ input.oninput = () => {
   render()
   $('#workspace').scrollTop = 0
 }
+filter.onchange = recent.onchange = input.oninput
+$('#jump').onclick = () => {
+  if (shown.length) $('#download').focus()
+  else input.focus()
+}
 $('#reset').onclick = () => {
-  input.value = ''
+  resetFilters()
   input.focus()
   input.oninput()
 }
@@ -239,10 +298,24 @@ $('#copy').onclick = async () => {
 window.addEventListener('hashchange', () => {
   const i = findHash()
   if (i !== -1) {
-    input.value = ''
+    resetFilters()
     renderList()
     go(i)
   }
 })
 draw()
 $('[aria-current=true]')?.scrollIntoView({ block: 'nearest' })
+
+function showLarge() {
+  const src = $('#preview'),
+    box = $('#lightbox'),
+    img = $('#large')
+  img.src = src.src
+  img.alt = src.alt
+  $('#shot-name').textContent = list[selected].title[lang]
+  $('#close-shot').textContent = t('Close', '关闭')
+  box.showModal()
+}
+$('#enlarge').onclick = showLarge
+$('#close-shot').onclick = () => $('#lightbox').close()
+$('#lightbox').addEventListener('close', () => $('#large').removeAttribute('src'))

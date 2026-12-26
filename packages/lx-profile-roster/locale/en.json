@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXProfileRoster · Profile selection audit",
+    "description": "Compare plugin selections, duplicate entries and relative order in sanitized profile copies. Use /lxprofile help."
+  }
+}

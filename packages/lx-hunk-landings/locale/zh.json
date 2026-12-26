@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXHunkLandings · 补丁落点核对",
+    "description": "将单文件统一差异与目标文本逐段比对，区分原位、唯一偏移、多处匹配及不匹配。 输入 /lxhunks help 查看用法。"
+  }
+}

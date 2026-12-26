@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCallRefrain · Repeated tool sequences",
+    "description": "Find repeated tool-name sequences within a single turn and count failed or missing results. Use /lxcycles help."
+  }
+}

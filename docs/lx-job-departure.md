@@ -1,6 +1,6 @@
 # LXJobDeparture · Background job check / 后台任务离场检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.1.0/lx-job-departure-0.1.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-job-departure/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-job-departure-0.1.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-job-departure/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTeamRelayLedger · Team delivery receipts",
+    "description": "Check team delivery receipts against queued messages and their intended targets. Use /lxrelay help."
+  }
+}

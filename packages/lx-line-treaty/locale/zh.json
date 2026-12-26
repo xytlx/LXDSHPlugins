@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXLineTreaty · 换行规则冲突核对",
+    "description": "对指定文件匹配根目录 EditorConfig 与 Git 属性中的换行规则，列出来源行和实测差异。 输入 /lxeolrules help 查看用法。"
+  }
+}

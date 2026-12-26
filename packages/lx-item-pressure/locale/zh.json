@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXItemPressure · 请求条目预算",
+    "description": "按当前可见请求消息及内容块分别计数，对照自定条目预算标出贡献最大的类型。 输入 /lxitems help 查看用法。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDeckDisclosure · 幻灯片隐藏内容清点",
+    "description": "按幻灯片顺序列出隐藏页、非占位备注与批注计数，不显示文字内容。 输入 /lxhidden help 查看用法。"
+  }
+}

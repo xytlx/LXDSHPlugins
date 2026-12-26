@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXToolSpelling · 工具名纠错建议",
+    "description": "与当前会话可见工具做近似拼写匹配，展示替代名称与编辑距离，不执行调用。 输入 /lxspell help 查看用法。"
+  }
+}

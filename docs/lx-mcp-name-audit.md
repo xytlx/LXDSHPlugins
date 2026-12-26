@@ -1,6 +1,6 @@
 # LXMcpNameAudit · MCP name check / MCP 工具重名检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.1.0/lx-mcp-name-audit-0.1.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-mcp-name-audit/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-mcp-name-audit-0.1.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-mcp-name-audit/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

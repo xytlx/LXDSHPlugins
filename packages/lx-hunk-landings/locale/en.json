@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXHunkLandings · Patch position check",
+    "description": "Check where each original patch hunk matches a local file and flag ambiguous or shifted positions. Use /lxhunks help."
+  }
+}

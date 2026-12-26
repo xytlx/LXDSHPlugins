@@ -7,7 +7,7 @@ import { artifact } from '../tooling/web-dock.js'
 const file = (p) => new URL('../' + p, import.meta.url)
 const read = async (p) => readFile(file(p), 'utf8')
 test('one command and one independently installable package per catalog entry', async () => {
-  assert.equal(panels.length, 20)
+  assert.equal(panels.length, 60)
   const ids = panels.map((d) => d.id)
   assert.deepEqual((await readdir(file('packages/'))).sort(), ids.sort())
   for (const field of ['command', 'id', 'identity', 'path', 'tool']) {
@@ -18,7 +18,8 @@ test('one command and one independently installable package per catalog entry', 
     const base = 'packages/' + d.id + '/'
     const pkg = JSON.parse(await read(base + 'package.json'))
     assert.equal(pkg.name, d.id)
-    assert.equal(pkg.version, '0.1.0')
+    assert.equal(pkg.version, panels.indexOf(d) < 20 ? '0.1.0' : '0.2.0')
+    assert.equal(pkg.version, d.version || '0.1.0')
     assert.equal(pkg.engines.dsh, '0.3.0-rc.5')
     assert.equal(pkg.license, 'MIT')
     assert.equal(pkg.dependencies, undefined)
@@ -37,9 +38,16 @@ test('one command and one independently installable package per catalog entry', 
 })
 test('the public guide, release links and screenshots cover all packages', async () => {
   const index = await read('README.md')
+  const cn = await read('README.zh-CN.md')
   for (const d of panels) {
-    const link = 'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.1.0/' + d.id + '-0.1.0.tgz'
+    const link =
+      'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/' +
+      d.id +
+      '-' +
+      (d.version || '0.1.0') +
+      '.tgz'
     assert.ok(index.includes(link) && index.includes('/' + d.command + ' help'))
+    assert.ok(cn.includes(link) && cn.includes('/' + d.command + ' help'))
     const text = await read('docs/' + d.id + '.md')
     for (const name of ['en', 'zh-CN', 'help-en', 'help-zh-CN']) {
       const image = await readFile(file('docs/screenshots/' + d.id + '/' + name + '.png'))
@@ -48,4 +56,41 @@ test('the public guide, release links and screenshots cover all packages', async
     }
     assert.ok(text.includes('/' + d.command + ' help') && text.includes(d.identity))
   }
+})
+
+test('each plugin declares working local storefront images outside its install payload', async () => {
+  const icons = new Set()
+  for (const d of panels) {
+    const base = 'packages/' + d.id + '/'
+    const pkg = JSON.parse(await read(base + 'package.json'))
+    const names = JSON.parse(await read(base + 'screenshots.json'))
+    assert.deepEqual(names, [
+      'preview/zh-CN.png',
+      'preview/en.png',
+      'preview/help-zh-CN.png',
+      'preview/help-en.png',
+    ])
+    for (const path of names) {
+      const source = 'docs/screenshots/' + d.id + '/' + path.split('/').at(-1)
+      assert.ok((await readFile(file(source))).equals(await readFile(file(base + path))))
+      assert.ok(!pkg.files.includes(path))
+    }
+    const png = await readFile(file(base + 'assets/market.png'))
+    assert.ok(png.equals(await readFile(file('docs/icons/' + d.id + '.png'))))
+    assert.equal(png.readUInt32BE(16), 180)
+    assert.equal(png.readUInt32BE(20), 180)
+    assert.ok(!pkg.files.includes('assets/market.png'))
+    icons.add(png.toString('base64'))
+  }
+  assert.equal(icons.size, 60)
+})
+
+test('offline guide offers a native dialog for natural-size screenshots and illustrated input help', async () => {
+  const html = await read('tooling/gallery.html')
+  const js = await read('tooling/gallery.js')
+  assert.match(html, /<dialog /)
+  assert.match(html, /id="prep"/)
+  assert.match(js, /showModal\(\)/)
+  assert.match(js, /\.close\(\)/)
+  assert.doesNotMatch(js, /innerHTML|eval\(|\.readText\(/)
 })

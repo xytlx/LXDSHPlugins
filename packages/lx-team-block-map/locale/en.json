@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTeamBlockMap · Team task dependencies",
+    "description": "Check team task prerequisites for open chains, missing tasks and cycles. Use /lxblocks help."
+  }
+}

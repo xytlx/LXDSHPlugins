@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXConflictSeams · 合并冲突分段",
+    "description": "定位普通与 diff3 冲突块，列出各侧行号、宽度不一致和未闭合的标记。 输入 /lxconflicts help 查看用法。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTodoReprise · 待办断点比对",
+    "description": "比较最近两次待办快照，定位消失、重开、停滞和重复的任务序号。 输入 /lxtodos help 查看用法。"
+  }
+}

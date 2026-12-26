@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSlashPromptLens · Accidental skill triggers",
+    "description": "Preview stand-alone slash tokens in a draft against visible skill names. Use /lxtriggers help."
+  }
+}

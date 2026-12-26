@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillCueShelf · Skill finder by task",
+    "description": "Find registered skills by task words and separate user and model entry points. Use /lxfindskill help."
+  }
+}

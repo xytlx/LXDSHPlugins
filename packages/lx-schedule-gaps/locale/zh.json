@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScheduleGaps · 定时投递缺口核对",
+    "description": "对照计划和实到时间清单，在容差内一对一配对，列出漏记、延迟和额外投递。 输入 /lxgaps help 查看用法。"
+  }
+}

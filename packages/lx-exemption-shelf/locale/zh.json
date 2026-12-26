@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXExemptionShelf · 插件版本豁免清点",
+    "description": "只读比对当前配置的版本豁免与已安装包，标明精确匹配、版本已变和未见安装。 输入 /lxexemptions help 查看用法。"
+  }
+}

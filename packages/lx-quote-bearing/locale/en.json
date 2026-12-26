@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXQuoteBearing · Quotation locator",
+    "description": "Locate a quote by turn, event, text block, line and column in the active conversation. Use /lxquote help."
+  }
+}

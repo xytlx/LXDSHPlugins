@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPatchRecross · 两版补丁复核",
+    "description": "按文件和增删内容比较两份统一差异，区分新增、撤回、只变位置与实质变动。 输入 /lxpatchsets help 查看用法。"
+  }
+}

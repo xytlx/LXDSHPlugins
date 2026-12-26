@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMathSpanAudit · Math delimiter review",
+    "description": "Locate likely currency collisions, missing math delimiters and display blocks crossing blank lines in Markdown. Use /lxmath help."
+  }
+}

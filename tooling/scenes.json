@@ -78,5 +78,165 @@
   [
     "Slide 2 contains the same text, but the shape moved and its font size changed from 18 to 24 pt.",
     "第 2 页文字未变，形状位置改变，字号从 18 pt 改为 24 pt。"
+  ],
+  [
+    "One reply ended normally. A second turn stopped before any visible answer appeared.",
+    "一个回合正常结束，另一个在给出可见回复前中断。"
+  ],
+  [
+    "A completed task reopens, one disappears and one is still in progress.",
+    "一项已完成任务重新打开，一项消失，另一项仍在进行。"
+  ],
+  [
+    "Two phrases appear in the original request. Only the first survives word for word.",
+    "原文中有两条短语，摘要只逐字保留了第一条。"
+  ],
+  [
+    "The same phrase appears in a single line and across a line break.",
+    "同一短语一处在同一行，另一处跨行，报告分别标明。"
+  ],
+  [
+    "Two folders contain a report with the same name. One path was presented twice.",
+    "两个文件夹里有同名报告，其中一条路径被呈交了两次。"
+  ],
+  [
+    "Two requests overlap. The elapsed wait is shorter than the sum of both waits.",
+    "两次审批的等待有重叠，去重后总时长小于简单相加。"
+  ],
+  [
+    "One message has a matching receipt. A second has none in the observed window.",
+    "一条消息有匹配回执，另一条在当前范围内未见回执。"
+  ],
+  [
+    "One prerequisite is satisfied, one is missing, and a pair of tasks depend on each other.",
+    "一项任务前置已满足，一项缺前置，还有两个任务互相依赖。"
+  ],
+  [
+    "The first retry started after a short delay. The second plan has no start record.",
+    "第一条重试延迟后开始，第二条计划未见开始记录。"
+  ],
+  [
+    "A summary was recorded and a later compaction failed. The report separates both outcomes.",
+    "一次压缩写入了摘要，后一次压缩失败，两类结果分开统计。"
+  ],
+  [
+    "Reply and summary usage are added, with missing counts listed separately.",
+    "分别列出回复与压缩摘要用量，缺失计数单列。"
+  ],
+  [
+    "A 4,096-token reply is checked against a 32,000-token window and an 8,192-token cap.",
+    "按 32,000 的窗口和 8,192 的单次上限核对 4,096 个 token 的回复目标。"
+  ],
+  [
+    "The message and block counts in a short conversation are compared with a 1,000-item limit.",
+    "用一个短会话分别核对消息数、内容块数与 1,000 项阈值的关系。"
+  ],
+  [
+    "Input stays constant while cache reads fall from 80% to 10%.",
+    "输入量不变，缓存读取比例从 80% 降至 10%。"
+  ],
+  [
+    "The offload points back to the first image in a specific message.",
+    "卸载事件指向某条原始消息的第 1 张图。"
+  ],
+  [
+    "A pair of tool names repeats three times in one turn. One result is an error.",
+    "两个工具名在同一回合交替出现三轮，其中一次返回错误。"
+  ],
+  [
+    "A slash word in a sentence matches an available skill. Another one is unknown.",
+    "句中一个斜杠词匹配到可见技能，另一个未注册。"
+  ],
+  [
+    "The query finds different skills by name, description and stated purpose.",
+    "按任务词找到多个技能，并标出命中名称、说明还是适用情形。"
+  ],
+  [
+    "An adjacent letter swap leads back to a visible tool name.",
+    "交换相邻字母后匹配到会话中可见的工具名。"
+  ],
+  [
+    "An actual package has a patch, a Host module and a Web client entry.",
+    "被检的实际插件包中，补丁、宿主模块和 Web 入口均存在。"
+  ],
+  [
+    "Three sample records for an earlier Host version show one matching package version, one version change and one missing package.",
+    "三条旧版宿主的合成记录分别对应包版本吻合、版本变化和未见安装。"
+  ],
+  [
+    "The same bundle appears twice in the old list, and the common entries changed order.",
+    "旧清单中一个包重复出现，两份清单里共同项的顺序也变了。"
+  ],
+  [
+    "Two deliveries match their plans across time zones. One is missing and one arrived outside the window.",
+    "两条投递跨时区匹配，另有一个计划缺回执、一条投递在时间窗外。"
+  ],
+  [
+    "A repeated path and a nested root appear next to one remote target and one unresolved variable.",
+    "一组重复路径和一项嵌套与远程目标、未展开变量分别标出。"
+  ],
+  [
+    "Inserted context shifts the first hunk, while repeated lines leave the second ambiguous.",
+    "前文新增一行导致第一段偏移，第二段出现多个可能位置。"
+  ],
+  [
+    "One file has further edits after staging, one is unresolved and two are untracked.",
+    "一个文件暂存后又被修改，另有一处冲突和两个未跟踪文件。"
+  ],
+  [
+    "A diff3 block has a common base. A second conflict is still open.",
+    "第一处三方冲突含共同基线，第二处缺少结束标记。"
+  ],
+  [
+    "An output folder dominates the list. Missing and repeated paths are counted separately.",
+    "输出目录占用最多，另列重复项与不可用项。"
+  ],
+  [
+    "A batch file has both LF and CRLF while the two root policies disagree.",
+    "批处理文件混用两种换行，两份根规则也不一致。"
+  ],
+  [
+    "A nested worktree is a closer match than its parent. Its branch is locked.",
+    "路径命中两级目录，更深的工作树已锁定。"
+  ],
+  [
+    "The second patch moves one change, edits a second file and drops a third.",
+    "第二版中一处改动仅移位，一处内容变化，另有文件撤回。"
+  ],
+  [
+    "The translation loses a repeated placeholder and changes one value type, while a named reorder is allowed.",
+    "译文丢失一次重复占位符，并改变一项类型。允许命名占位符换序。"
+  ],
+  [
+    "An A4 document changes from portrait to landscape, changing the usable text area.",
+    "A4 文档由纵向切换为横向，正文可用区域随之变化。"
+  ],
+  [
+    "The same stored number represents June 2025 in this workbook but May 2021 under the other date system.",
+    "同一个值在本工作簿中指向 2025 年 6 月，切换基准解读则落在 2021 年 5 月。"
+  ],
+  [
+    "In manual mode, four formulas have a zero, an error, a missing result and an empty string.",
+    "工作簿采用手动计算，四个公式分别为零值、错误、无缓存和空字符串。"
+  ],
+  [
+    "Slide 2 is hidden and contains notes. Slide 3 is visible but also contains notes.",
+    "第 2 页隐藏且有备注，第 3 页可见但也含备注。"
+  ],
+  [
+    "One Word image is missing, another is linked externally and a third relationship is a normal hyperlink.",
+    "Word 文档缺一张内部图片，另有一张外链图片和一条普通超链接。"
+  ],
+  [
+    "Two prices look like math and a display formula crosses a blank line without closing.",
+    "两处金额容易被误作公式，另一个公式块跨过空行且未闭合。"
+  ],
+  [
+    "Two references expand to inline image syntax, while an undefined label and a web URL remain untouched.",
+    "两处引用展开为行内图片，未定义的标签和网络地址保留待查。"
+  ],
+  [
+    "A pasted copy stops after 5,000 lines. The report identifies the next original byte despite different line endings.",
+    "粘贴副本在第 5,000 行后中断。即使换行不同，仍能定位原文续接字节。"
   ]
 ]

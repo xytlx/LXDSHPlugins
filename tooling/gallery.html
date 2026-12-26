@@ -13,7 +13,9 @@
  <div class="lookup">
  <div class="bar"><label id="label" for="find"></label><span id="count" aria-live="polite"></span></div>
  <input type="search" id="find" autocomplete="off" maxlength="140">
+<div class="filters"><select id="category"></select><label class="check"><input id="new-only" type="checkbox"><span id="added"></span></label></div>
  </div>
+ <button id="jump"></button>
  <nav id="panels"></nav>
  <button id="reset" hidden></button>
  <a id="repo" href="https://github.com/xytlx/LXDSHPlugins" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -22,24 +24,25 @@
  <div id="empty" hidden></div>
  <article>
  <div class="bar"><span id="index"></span><span class="pager"><button id="back">←</button><button id="next">→</button></span></div>
- <h1></h1>
+ <h1 aria-live="polite"></h1>
  <p id="intro"></p>
  <section id="actions"><a id="download"></a><a id="manual"></a></section>
  <div id="code"><code></code><button id="copy"></button></div>
  <div role="status" id="status"></div>
  <figure>
    <figcaption class="bar"><span id="caption"></span><button id="flip"></button></figcaption>
-   <div class="stage"><img id="preview" alt=""></div>
+   <div class="stage"><button type="button" aria-haspopup="dialog" id="enlarge"><img id="preview" alt=""><span id="zoom-tip"></span></button></div>
    <p id="scene"></p>
  </figure>
  <h2 id="try"></h2><ol id="steps"></ol>
  <h2 id="example"></h2>
- <pre id="command"></pre><p id="detail"></p>
+ <pre id="command"></pre><p id="detail"></p><div id="prep" hidden></div>
  <details><summary id="limits"></summary><p id="scope"></p><p id="privacy"></p></details>
- <footer><a id="sums"></a><span>v0.1.0 · MIT · xytlx</span></footer>
+ <footer><a id="sums"></a><span>v0.2.0 · MIT · xytlx</span></footer>
  </article>
 </main>
 </div>
+<dialog id="lightbox" aria-labelledby="shot-name"><div class="bar"><h2 id="shot-name"></h2><button id="close-shot" autofocus></button></div><div id="wide"><img id="large" alt=""></div></dialog>
 <script type="application/json" id="data">@@DATA@@</script>
 <script>@@SCRIPT@@</script>
 </body></html>

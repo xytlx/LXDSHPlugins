@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTeamBlockMap · 任务依赖排查",
+    "description": "从最新团队任务快照提取依赖，列出可启动项、阻塞链、缺失引用与循环。 输入 /lxblocks help 查看用法。"
+  }
+}
