@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXHostBearing · 执行主机与目录核对",
+    "description": "显示会话声明目录、有效工作目录和执行主机是否一致。 输入 /lxwhere help 查看用法。"
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>LXDSHPlugins</title><link rel="icon" href="@@ICON@@">
+<style>@@STYLE@@</style></head>
+<body><header>
+ <div class="brand"><img src="@@ICON@@" alt="" width="42" height="42"><div><strong>LXDSHPlugins</strong><span id="subtitle"></span></div></div>
+ <nav id="language"><button id="en" lang="en">English</button><button id="zh" lang="zh-CN">简体中文</button></nav>
+</header>
+<div class="layout">
+<aside>
+ <div class="lookup">
+ <div class="bar"><label id="label" for="find"></label><span id="count" aria-live="polite"></span></div>
+ <input type="search" id="find" autocomplete="off" maxlength="140">
+ </div>
+ <nav id="panels"></nav>
+ <button id="reset" hidden></button>
+ <a id="repo" href="https://github.com/xytlx/LXDSHPlugins" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+</aside>
+<main id="workspace" tabindex="-1">
+ <div id="empty" hidden></div>
+ <article>
+ <div class="bar"><span id="index"></span><span class="pager"><button id="back">←</button><button id="next">→</button></span></div>
+ <h1></h1>
+ <p id="intro"></p>
+ <section id="actions"><a id="download"></a><a id="manual"></a></section>
+ <div id="code"><code></code><button id="copy"></button></div>
+ <div role="status" id="status"></div>
+ <figure>
+   <figcaption class="bar"><span id="caption"></span><button id="flip"></button></figcaption>
+   <div class="stage"><img id="preview" alt=""></div>
+   <p id="scene"></p>
+ </figure>
+ <h2 id="try"></h2><ol id="steps"></ol>
+ <h2 id="example"></h2>
+ <pre id="command"></pre><p id="detail"></p>
+ <details><summary id="limits"></summary><p id="scope"></p><p id="privacy"></p></details>
+ <footer><a id="sums"></a><span>v0.1.0 · MIT · xytlx</span></footer>
+ </article>
+</main>
+</div>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body></html>

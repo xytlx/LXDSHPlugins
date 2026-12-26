@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDeliverableStamp · File change receipt",
+    "description": "Compare selected deliverables against a file receipt saved only for this session. Use /lxreceipt help."
+  }
+}

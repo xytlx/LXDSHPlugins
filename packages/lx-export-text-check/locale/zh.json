@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXExportTextCheck · 导出文本保真核对",
+    "description": "比较原文与从导出件提取的两份 UTF-8 文本，区分空白变化和实质差异。 输入 /lxfidelity help 查看用法。"
+  }
+}

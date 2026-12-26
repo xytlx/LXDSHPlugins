@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTableIntake · Table intake check",
+    "description": "Find malformed CSV and TSV records, header issues and formula-like cells before importing. Use /lxtable help."
+  }
+}

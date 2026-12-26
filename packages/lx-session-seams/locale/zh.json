@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSessionSeams · 会话日志连续性检查",
+    "description": "检查用户指定的未压缩 JSONL 副本，给出坏行、序号和结构提示。 输入 /lxlog help 查看用法。"
+  }
+}

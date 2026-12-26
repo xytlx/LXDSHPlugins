@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCronRehearsal · Schedule preview",
+    "description": "Preview the next five scheduled times in a chosen time zone and UTC. Use /lxcron help."
+  }
+}

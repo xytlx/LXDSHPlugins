@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSessionSeams · Session log check",
+    "description": "Check a copy of an uncompressed DSH session log for broken lines, sequence gaps and a partial tail. Use /lxlog help."
+  }
+}

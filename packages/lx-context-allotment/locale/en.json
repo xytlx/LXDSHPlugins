@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXContextAllotment · Context breakdown",
+    "description": "Break down the Host estimate of current context pressure by message and tool category. Use /lxcontext help."
+  }
+}

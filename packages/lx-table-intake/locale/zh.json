@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTableIntake · 表格导入体检",
+    "description": "检查 CSV、TSV 的表头、引号、坏行、空值和高风险公式单元格。 输入 /lxtable help 查看用法。"
+  }
+}

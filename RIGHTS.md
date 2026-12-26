@@ -1,14 +1,16 @@
 # Rights and dependencies
 
-Original source, writing, fixtures and vector artwork in this repository are distributed under the [MIT license](LICENSE).
+This repository distributes original source, writing, fixtures, screenshots and vector artwork under the [MIT license](LICENSE). Screenshots are captures of the plugin panels using synthetic examples. The offline guide embeds those panels and the project's icons. No third-party plugin, launcher, font, application logo or model weights are included.
 
-- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/tree/dsh-v0.3.0-rc.5) is the target Host. Its [license](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.5/LICENSE) is MIT. The Host provides `@deepseek-ai/dsh-tools` and the optional `@deepseek-ai/dsh-storage-domain` interface. The plugin does not ship the Host or its assets.
-- The optional preference facility uses [Zod](https://github.com/colinhacks/zod) supplied by the Host under its MIT license. No copy of that library is included.
-- Node and pnpm run tests and prepare archives. Executables and dependency trees are excluded. The test suite creates synthetic data.
-- Product names identify compatibility. The project does not claim affiliation or endorsement. Users remain responsible for permission to share their own files, logs and test cases.
-
-- The optional Web view uses the Host's React runtime. It bundles no copy of React. Screenshots show the plugin's own live panel and synthetic samples. The view uses native text controls and original line icons.
+- [DeepSeek Harness, dsh-v0.3.0-rc.5](https://github.com/deepseek-ai/deepseek-harness/tree/dsh-v0.3.0-rc.5) is the compatible Host. Its [source license](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.5/LICENSE) is MIT. The plugins use Host services and Web extension points. Depending on the plugin, the Host supplies `@deepseek-ai/dsh-tools`, `@deepseek-ai/dsh-storage-domain`, `@deepseek-ai/dsh-util-time` and the conversation and command UI modules.
+- The Web view uses the Host's [React](https://github.com/react/react/blob/main/LICENSE) runtime. The optional preference store uses [Zod](https://github.com/colinhacks/zod/blob/main/LICENSE). Both libraries use the MIT license. No copies are bundled.
+- The archive files contain the code of the selected plugin and its own metadata, documentation, icon, translations and license. Node.js, pnpm and development test utilities are excluded. Source builds use built-in Node modules. Runtime dependencies are supplied by the Host.
+- Product names identify compatibility. The project is independently maintained and does not claim endorsement. Use only files you have permission to process or share. When reporting problems, prefer synthetic data and avoid sending private documents, logs, provider addresses or credentials.
 
 ## 权利与依赖
 
-本项目原创代码、说明、合成样例和矢量图标采用 MIT 许可。插件通过宿主接口工作，不分发 DSH、Zod、Node、pnpm、第三方插件或商标图案。项目名与产品名只用于说明兼容关系。反馈时请使用合成输入，避免上传真实文件、会话和凭据。
+本仓库原创源码、文案、合成样例、界面截图及矢量图标采用 [MIT 许可](LICENSE)。截图来自使用合成输入的本项目插件面板。离线目录内嵌这些截图和原创图标。
+
+本项目使用 DSH 宿主提供的工具、存储、时间与界面接口。依插件功能使用宿主已有的 React 和 Zod，不随包分发相应库。安装包包含对应插件自身的运行代码、元数据、说明、图标、语言文件和许可，不分发 DSH、其他插件、字体、第三方产品图标、运行时或构建工具。
+
+产品名仅用于识别兼容环境。请只处理有权使用的资料，反馈问题时优先使用合成样例，避免提交私人文档、日志、服务地址或凭据。

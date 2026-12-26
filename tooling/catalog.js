@@ -1,0 +1,116 @@
+import { readFile, writeFile, mkdir } from 'node:fs/promises'
+const file = (p) => new URL('../' + p, import.meta.url)
+const str = (path) => readFile(file(path), 'utf8')
+const pic = async (path, type = 'svg+xml') =>
+  'data:image/' + type + ';base64,' + (await readFile(file(path))).toString('base64')
+const panels = JSON.parse(await str('tooling/panels.json'))
+const scenes = JSON.parse(await str('tooling/scenes.json'))
+const categories = [0, 1, 2, 2, 2, 0, 0, 0, 1, 1, 3, 3, 3, 3, 3, 2, 3, 2, 3, 1]
+const data = []
+const downloads = 'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.1.0/'
+const code = (s) => '\x60' + s + '\x60'
+if (panels.length !== 20 || scenes.length !== panels.length) throw Error('Invalid library')
+for (const [i, p] of panels.entries()) {
+  const id = p.id
+  const name = id + '-0.1.0.tgz'
+  const base = 'docs/screenshots/' + id + '/'
+  const load = (prefix) =>
+    Promise.all(['en', 'zh-CN'].map((tag) => pic(base + prefix + tag + '.png', 'png')))
+  const command = '/' + p.command
+  const example = p.reader
+    ? '/lxread open examples/long-line.json\n/lxread next'
+    : command + ' ' + p.verb + (p.example ? ' ' + p.example : '')
+  const prefix = String(i + 1).padStart(2, '0')
+  const card = {
+    no: prefix,
+    id,
+    command: p.command,
+    identity: p.identity,
+    title: p.title,
+    intro: p.intro,
+    detail: p.detail,
+    scene: scenes[i],
+    category: categories[i],
+    example,
+    retain: p.retain || [
+      'The reading position expires after ten minutes. Stop clears the current position.',
+      '阅读位置 10 分钟后失效，停止可清除当前进度。',
+    ],
+    limits: p.limits || [
+      'Use local UTF-8 text files. Close the panel to hide it, or stop to forget the position. Reopen a file that has changed.',
+      '适用本地 UTF-8 文本。关闭面板可隐藏，停止会清除进度。文件变化后请重新打开。',
+    ],
+    icon: await pic('packages/' + id + '/assets/icon.svg'),
+    results: await load(''),
+    help: await load('help-'),
+  }
+  data.push(card)
+  if (p.reader) continue
+  const sections = [
+    '# ' + p.identity + ' · ' + p.title.join(' / '),
+    '',
+    '[Download / 下载 ' +
+      code('.tgz') +
+      '](' +
+      downloads +
+      name +
+      ') · [Full instructions / 安装与卸载](../packages/' +
+      id +
+      '/README.md) · [All plugins / 全部插件](../README.md)',
+    '',
+    '## English',
+    '',
+    p.intro[0] + ' ' + p.detail[0],
+    '',
+    'Send ' + code(command + ' help') + ' in a local session. Replace example inputs with your own.',
+    '',
+    '\x60\x60\x60text',
+    example,
+    ...(p.extra || []).map((x) => command + ' ' + x[0] + '    # ' + x[1]),
+    '\x60\x60\x60',
+    '',
+    '![Instructions in DSH Web](screenshots/' + id + '/help-en.png)',
+    '',
+    scenes[i][0],
+    '',
+    '![' + p.title[0] + ' in DSH Web](screenshots/' + id + '/en.png)',
+    '',
+    p.limits[0] + ' ' + p.retain[0],
+    '',
+    '## 简体中文',
+    '',
+    p.intro[1] + p.detail[1],
+    '',
+    '在本地会话输入 ' + code(command + ' help') + '，点击「简体中文」。请将示例参数替换为自己的输入。',
+    '',
+    '\x60\x60\x60text',
+    example,
+    ...(p.extra || []).map((x) => command + ' ' + x[0] + '    # ' + x[2]),
+    '\x60\x60\x60',
+    '',
+    '![插件用法](screenshots/' + id + '/help-zh-CN.png)',
+    '',
+    scenes[i][1],
+    '',
+    '![' + p.title[1] + '实装效果](screenshots/' + id + '/zh-CN.png)',
+    '',
+    p.limits[1] + p.retain[1],
+    '',
+    'Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例',
+    '',
+  ]
+  await writeFile(file('docs/' + id + '.md'), sections.join('\n'))
+}
+const substitutions = {
+  ICON: await pic('icon.svg'),
+  STYLE: await str('tooling/gallery.css'),
+  SCRIPT: await str('tooling/gallery.js'),
+  DATA: JSON.stringify(data).replaceAll('<', '\\u003c'),
+}
+const html = (await str('tooling/gallery.html')).replace(
+  /@@(ICON|STYLE|SCRIPT|DATA)@@/gu,
+  (_, key) => substitutions[key],
+)
+await mkdir(file('dist/'), { recursive: true })
+await writeFile(file('dist/LXDSHPlugins.html'), html)
+console.log('Built ' + data.length + ' guides and the offline gallery.')

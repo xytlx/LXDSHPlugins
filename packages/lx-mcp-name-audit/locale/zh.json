@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMcpNameAudit · MCP 工具重名检查",
+    "description": "在简化清单中推导名称并列出重复、歧义和不合法项。 输入 /lxmcp help 查看用法。"
+  }
+}

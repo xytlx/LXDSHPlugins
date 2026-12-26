@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMcpNameAudit · MCP name check",
+    "description": "Find duplicate MCP tool names across a names-only JSON inventory before connecting servers. Use /lxmcp help."
+  }
+}

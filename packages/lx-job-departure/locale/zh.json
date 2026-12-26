@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXJobDeparture · 后台任务离场检查",
+    "description": "按会话检查运行中和已结束作业、持续时间与未知状态。 输入 /lxjobs help 查看用法。"
+  }
+}

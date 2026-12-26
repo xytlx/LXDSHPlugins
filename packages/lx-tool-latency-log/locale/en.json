@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXToolLatencyLog · Tool timings",
+    "description": "Rank completed tool calls by cumulative time and count failures in the current session. Use /lxtiming help."
+  }
+}

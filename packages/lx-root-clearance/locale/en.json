@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRootClearance · Install folder check",
+    "description": "Check whether the project or DSH data folder sits inside an installation directory. Use /lxroots help."
+  }
+}

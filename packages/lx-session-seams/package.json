@@ -1,0 +1,67 @@
+{
+  "name": "lx-session-seams",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Check a copy of an uncompressed DSH session log for broken lines, sequence gaps and a partial tail.",
+  "author": "xytlx",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "lxlog"
+  ],
+  "engines": {
+    "dsh": "0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./icon": "./assets/icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "src/index.js",
+    "src/feature.js",
+    "src/profile.js",
+    "src/client.js",
+    "src/user-command.js",
+    "src/kit.js",
+    "src/workspace.js",
+    "src/file-tool.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "assets/icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5",
+    "zod": "^4.0.0",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.5"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-storage-domain": {
+      "optional": true
+    },
+    "zod": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  }
+}

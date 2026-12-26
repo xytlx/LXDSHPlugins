@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXContextAllotment · 上下文占用拆解",
+    "description": "按宿主暴露的估算字段拆分当前压力，标出主要来源和未归类量。 输入 /lxcontext help 查看用法。"
+  }
+}

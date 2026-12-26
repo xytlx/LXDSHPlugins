@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXModelRoutePair · Model route check",
+    "description": "Compare the active session model and provider with the current DSH defaults. Use /lxroute help."
+  }
+}

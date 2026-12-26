@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDeliverableStamp · 交付文件变化核验",
+    "description": "为明确指定的一批文件建立会话内内容摘要，复查缺件和变动。 输入 /lxreceipt help 查看用法。"
+  }
+}

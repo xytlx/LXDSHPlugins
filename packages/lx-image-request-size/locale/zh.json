@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXImageRequestSize · 图片请求体积预算",
+    "description": "对选中的本地图片识别格式和尺寸，计算逐图 Base64 净载荷和合计。 输入 /lximages help 查看用法。"
+  }
+}

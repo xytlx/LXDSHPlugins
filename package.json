@@ -9,6 +9,8 @@
   },
   "scripts": {
     "test": "node --test",
-    "check": "node --check packages/lx-byte-selvedge/src/index.js && node --test"
+    "build": "node tooling/build.js",
+    "catalog": "node tooling/catalog.js",
+    "check": "node tooling/build.js && node --test && node tooling/catalog.js"
   }
 }

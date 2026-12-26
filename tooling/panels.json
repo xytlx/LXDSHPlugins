@@ -30,5 +30,879 @@
       "Up to 4,096 bytes per segment. Open the file again if it changes. Avoid sensitive data in chat history.",
       "每段最多 4,096 字节。文件变动后请重新打开。正文会进入会话记录，请避开敏感内容。"
     ]
+  },
+  {
+    "id": "lx-link-caliper",
+    "identity": "LXLinkCaliper",
+    "command": "lxlinks",
+    "title": [
+      "Delivery link check",
+      "交付链接体检"
+    ],
+    "heading": [
+      "Delivery link check help",
+      "交付链接体检用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "Markdown file, e.g. notes/handout.md",
+      "Markdown 路径，如 说明/交付.md"
+    ],
+    "intro": [
+      "Check local Markdown links and line numbers before sharing your work.",
+      "检查 Markdown 里的相对路径、盘符、缺件、编码空格和行号。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "report.md",
+    "files": true,
+    "path": "M8 15l8-8m-5-1 2-2a4.3 4.3 0 0 1 6 6l-2 2m-4 5-2 2a4.3 4.3 0 0 1-6-6l2-2m8 1 2 2 4-4",
+    "tone": "#155d5a",
+    "detail": [
+      "Use a project-relative Markdown file. Web links and code examples are skipped.",
+      "输入项目内 Markdown 文件路径。跳过网络链接和代码示例。"
+    ],
+    "limits": [
+      "Up to 1 MiB of UTF-8 Markdown and 80 inline local links. Line references use #L12 or #L12-L20 and read targets up to 2 MiB. Unreadable, unsafe and oversized targets require review. This is a focused scanner for common inline links, not a complete Markdown parser. It does not open links or verify how another application navigates them.",
+      "最多检查 1 MiB 的 UTF-8 Markdown 和 80 个行内本地链接。行号格式为 #L12 或 #L12-L20，目标文件上限 2 MiB。不可读、不安全和超限目标需复核。面向常用行内链接，不覆盖所有 Markdown 语法。不会打开链接，也不验证其他应用的实际跳转。"
+    ],
+    "tool": "lx_links_check"
+  },
+  {
+    "id": "lx-bundle-ruler",
+    "identity": "LXBundleRuler",
+    "command": "lxbundles",
+    "title": [
+      "Plugin change report",
+      "插件升级前后核对"
+    ],
+    "heading": [
+      "Plugin change report help",
+      "插件升级前后核对用法"
+    ],
+    "action": [
+      "Compare",
+      "核对"
+    ],
+    "verb": "check",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Compare installed plugin versions and enabled states with a baseline you save.",
+      "保存当前插件名、版本和启用状态，经明确操作与现况比对。"
+    ],
+    "retain": [
+      "A saved baseline contains only package names, versions and enabled flags. Clear it before uninstalling if you do not wish to keep it.",
+      "基线只含包名、版本和启用状态。如不需保留，请先清除再卸载。"
+    ],
+    "example": "",
+    "path": "M4 5h11v10H4zM8 19h12V9m-9-1v4m-2-2h4",
+    "tone": "#344c7c",
+    "noInput": true,
+    "extra": [
+      [
+        "save",
+        "Save current versions",
+        "保存当前版本"
+      ],
+      [
+        "clear",
+        "Clear baseline",
+        "清除基线"
+      ]
+    ],
+    "detail": [
+      "Save the current list before an upgrade. Compare afterwards to find unexpected changes.",
+      "升级前保存当前版本，升级后核对新增、移除、降级和启用变化。"
+    ],
+    "limits": [
+      "Save replaces the previous baseline for this DSH profile. Clear deletes the baseline. This plugin neither installs nor rolls back other plugins. Non-semantic versions are marked changed without guessing a direction.",
+      "保存会替换当前配置的旧基线，清除会删除基线。不会安装、更新或回滚其他插件。非标准版本只报告变化，不猜测升降方向。"
+    ],
+    "allowEmpty": true,
+    "requires": [
+      "pluginManager"
+    ]
+  },
+  {
+    "id": "lx-root-clearance",
+    "identity": "LXRootClearance",
+    "command": "lxroots",
+    "title": [
+      "Install folder check",
+      "安装目录重叠预警"
+    ],
+    "heading": [
+      "Install folder check help",
+      "安装目录重叠预警用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "Optional absolute install folder",
+      "安装目录绝对路径，可留空自动判断"
+    ],
+    "intro": [
+      "Check whether the project or DSH data folder sits inside an installation directory.",
+      "检查工作区和数据目录与安装目录的层级关系。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "\"D:/Apps/Harness\"",
+    "path": "M3 6h7l2 2h9v12H3zM12 10v4m0 3v.1",
+    "tone": "#7a4b26",
+    "requires": [
+      "workingDirectory"
+    ],
+    "paths": true,
+    "allowEmpty": true,
+    "detail": [
+      "Leave blank for the desktop Host or enter an absolute install folder. No files are moved.",
+      "桌面宿主可留空，或输入完整安装目录。仅核对位置，不移动文件。"
+    ],
+    "limits": [
+      "Compares normalized path components. Desktop executable location is a suggestion. Explicit DSH_HOME is checked when available. Junctions, filesystem aliases and updater behavior cannot be determined from paths alone.",
+      "按规范化的路径层级核对。桌面程序位置仅为推断。可用时核对显式 DSH_HOME。路径比较无法识别所有联接、别名和实际更新行为。"
+    ]
+  },
+  {
+    "id": "lx-skill-packing-list",
+    "identity": "LXSkillPackingList",
+    "command": "lxskill",
+    "title": [
+      "Skill package check",
+      "技能包完整性检查"
+    ],
+    "heading": [
+      "Skill package check help",
+      "技能包完整性检查用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "Skill file, e.g. skills/review/SKILL.md",
+      "技能文件，如 skills/review/SKILL.md"
+    ],
+    "intro": [
+      "Check a SKILL.md file for missing metadata and local resources before installation.",
+      "对指定 SKILL.md 检查常见头部错误、相对引用和缺失脚本。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "skill/SKILL.md",
+    "files": true,
+    "path": "M5 3h10l4 4v14H5zM15 3v5h4M8 12l2 2 5-5M8 18h7",
+    "tone": "#4c4878",
+    "detail": [
+      "Select the skill in your local project. References are checked without executing scripts.",
+      "指定项目中的 SKILL.md。只检查所引用的文件是否存在，不执行脚本。"
+    ],
+    "limits": [
+      "Checks UTF-8 SKILL.md files up to 512 KiB, common name and description fields, and up to 80 literal local script or reference paths. Dynamic references and complete YAML semantics require separate review.",
+      "适用于不超过 512 KiB 的 UTF-8 SKILL.md。检查常用名称和描述字段以及最多 80 个明确列出的脚本或资料路径。动态引用和完整 YAML 语义需要另行核对。"
+    ],
+    "tool": "lx_skill_check"
+  },
+  {
+    "id": "lx-image-request-size",
+    "identity": "LXImageRequestSize",
+    "command": "lximages",
+    "title": [
+      "Image request budget",
+      "图片请求体积预算"
+    ],
+    "heading": [
+      "Image request budget help",
+      "图片请求体积预算用法"
+    ],
+    "action": [
+      "Estimate",
+      "估算"
+    ],
+    "verb": "check",
+    "hint": [
+      "1 MiB | plot.png | chart.jpg",
+      "1 MiB | 图表.png | 照片.jpg"
+    ],
+    "intro": [
+      "Estimate the Base64 payload of local images before attaching them.",
+      "对选中的本地图片识别格式和尺寸，计算逐图 Base64 净载荷和合计。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "1 MiB | plot.png | chart.jpg",
+    "files": true,
+    "path": "M3 4h18v14H3zM4 15l5-5 4 4 3-3 4 4M16 7h1m-9 14h8m-4-2v2",
+    "tone": "#194f6b",
+    "detail": [
+      "Enter up to 12 images separated by |. An optional limit comes first. Default 4 MiB.",
+      "用 | 分隔最多 12 张图。可将预算放在首项，默认 4 MiB。"
+    ],
+    "limits": [
+      "Reads up to 64 KiB of each PNG, GIF, JPEG or WebP header. Headers cannot establish image integrity. Base64 size is calculated independently for each file. Excludes JSON, URLs, other fields and server processing. Set a positive whole number of B, KiB or MiB.",
+      "读取每个 PNG、GIF、JPEG 或 WebP 文件前 64 KiB 的格式与尺寸，不保证图片完整。按每张图单独计算 Base64，未计入 JSON、网址、其他字段和服务端处理。预算支持正整数 B、KiB 或 MiB。"
+    ],
+    "tool": "lx_images_check"
+  },
+  {
+    "id": "lx-table-intake",
+    "identity": "LXTableIntake",
+    "command": "lxtable",
+    "title": [
+      "Table intake check",
+      "表格导入体检"
+    ],
+    "heading": [
+      "Table intake check help",
+      "表格导入体检用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "Export file, e.g. data.csv",
+      "表格路径，如 数据.csv"
+    ],
+    "intro": [
+      "Find malformed CSV and TSV records, header issues and formula-like cells before importing.",
+      "检查 CSV、TSV 的表头、引号、坏行、空值和高风险公式单元格。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "observations.csv",
+    "files": true,
+    "path": "M3 4h18v16H3zM3 9h18M8 4v16m6-11v11M3 14h18",
+    "tone": "#295745",
+    "detail": [
+      "Use a UTF-8 CSV or TSV file. Reported line numbers include quoted line breaks.",
+      "输入 UTF-8 的 CSV 或 TSV 路径。按原文件行号定位，计入引号内换行。"
+    ],
+    "limits": [
+      "Up to 2 MiB and 100,000 records. Delimiter is inferred from the first record, with .tsv as a hint. Assumes a header, double quotes and doubled quotes for escapes. Counts possible formulas for manual review, excludes signed decimal numbers and never evaluates content. Only locations and counts are shown.",
+      "最多 2 MiB、10 万条记录。按首条记录推测逗号、制表符或分号，参考 .tsv 后缀。首行为表头，双引号包裹字段，连续两个双引号表示转义。疑似公式供人工核查，排除带符号的常规十进制数，不执行内容。仅展示位置与计数。"
+    ],
+    "tool": "lx_table_check"
+  },
+  {
+    "id": "lx-encoding-scout",
+    "identity": "LXEncodingScout",
+    "command": "lxencoding",
+    "title": [
+      "Encoding and line endings",
+      "文本编码与换行诊断"
+    ],
+    "heading": [
+      "Encoding and line endings help",
+      "文本编码与换行诊断用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "Text file, e.g. records.txt",
+      "文本路径，如 记录.txt"
+    ],
+    "intro": [
+      "Detect invalid byte sequences, mixed line endings and replacement characters before text import.",
+      "识别 UTF-8、BOM、异常字节、混合换行和替换字符。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "measurements.txt",
+    "files": true,
+    "path": "M8 5 3 11l5 6m8-12 5 6-5 6M14 3 10 20m3 1h6",
+    "tone": "#435780",
+    "detail": [
+      "Check a local file before choosing an encoding. Byte offsets start at zero.",
+      "选择编码前先检查本地文件。字节位置从 0 起算。"
+    ],
+    "limits": [
+      "Up to 4 MiB. Tests UTF-8 and BOM-marked UTF-16. A first invalid sequence is reported by starting byte offset. A UTF-32 BOM is identified without decoding. Valid bytes alone cannot prove the original encoding. No conversion or file writes.",
+      "上限 4 MiB。严格检查 UTF-8 和有 BOM 的 UTF-16。无效序列标注首个异常序列起始字节。UTF-32 仅识别 BOM。字节有效不能证明原始编码，不转码、不覆盖文件。"
+    ],
+    "tool": "lx_encoding_check"
+  },
+  {
+    "id": "lx-export-text-check",
+    "identity": "LXExportTextCheck",
+    "command": "lxfidelity",
+    "title": [
+      "Text fidelity check",
+      "导出文本保真核对"
+    ],
+    "heading": [
+      "Text fidelity check help",
+      "导出文本保真核对用法"
+    ],
+    "action": [
+      "Compare",
+      "核对"
+    ],
+    "verb": "check",
+    "hint": [
+      "before.txt | after.txt",
+      "原文.txt | 导出提取.txt"
+    ],
+    "intro": [
+      "Compare original text with an extracted export and locate the first meaningful change.",
+      "比较原文与从导出件提取的两份 UTF-8 文本，区分空白变化和实质差异。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "before.txt | after.txt",
+    "files": true,
+    "path": "M3 4h7v16H3zM14 4h7v16h-7zM5 8h3m8 0h3M5 12h3m8 2h3M10 16h4",
+    "tone": "#6b4a89",
+    "detail": [
+      "Enter two UTF-8 text files separated by |, with the original on the left.",
+      "用 | 分隔两个 UTF-8 文本，原文在左，导出件提取文本在右。"
+    ],
+    "limits": [
+      "Up to 2 MiB per file. Reports byte-order-mark, line-ending, whitespace-only and content differences. Positions count Unicode code points from 1 after normalizing line breaks. For content comparisons the first differing non-whitespace code points are located separately. Whitespace changes may still matter. Extract the text first. Layout, images, PDFs and OCR are outside this check.",
+      "每份最多 2 MiB。区分 BOM、换行、空白和内容变化。统一换行后按 Unicode 码点从 1 计数，内容差异分别定位两边首个不同的非空白字符。空白变化也可能影响含义。请先提取文本，不核验版面、图片、PDF 本体或 OCR 准确性。"
+    ],
+    "tool": "lx_fidelity_check"
+  },
+  {
+    "id": "lx-deliverable-stamp",
+    "identity": "LXDeliverableStamp",
+    "command": "lxreceipt",
+    "title": [
+      "File change receipt",
+      "交付文件变化核验"
+    ],
+    "heading": [
+      "File change receipt help",
+      "交付文件变化核验用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "report.md | chart.png",
+      "报告.md | 图表.png"
+    ],
+    "intro": [
+      "Compare selected deliverables against a file receipt saved only for this session.",
+      "为明确指定的一批文件建立会话内内容摘要，复查缺件和变动。"
+    ],
+    "retain": [
+      "Only the language preference persists. Full SHA-256 hashes and paths stay in memory for the current session. Clear the receipt when done. A displayed or logged report may remain in DSH.",
+      "仅持久保存语言偏好。完整 SHA-256 与文件路径仅在本会话内存中保留，用毕可清除。DSH 中已展示或记录的报告可能保留。"
+    ],
+    "example": "report.md | plot.png",
+    "files": true,
+    "path": "M5 3h14v18l-3-2-4 2-4-2-3 2zM8 7h8m-8 4h4m-3 4 2 2 5-5",
+    "tone": "#735034",
+    "detail": [
+      "Check a list separated by |, then save it. Check the same list again to compare.",
+      "用 | 分隔文件。先检查并保存本次清单，交付时再检查同一组文件。"
+    ],
+    "extra": [
+      [
+        "save",
+        "Save checked files",
+        "保存本次清单"
+      ],
+      [
+        "clear",
+        "Clear receipt",
+        "清除清单"
+      ]
+    ],
+    "localOps": [
+      "save",
+      "clear"
+    ],
+    "limits": [
+      "Up to 12 files, 8 MiB each and 48 MiB combined. Save replaces the baseline with the last complete manual check. Compare only the files explicitly listed. A file omitted from the list is unchecked. Missing files, denied access and size limits all require review. Agent calls can check explicitly named files but cannot inspect or change a manual receipt. Hashes detect differences without establishing authenticity.",
+      "最多 12 份，每份 8 MiB，总量 48 MiB。保存会用最近一次完整的手动检查覆盖基线。只复查明确列出的路径，未列出的旧文件标为未检查。文件缺失、权限不足、超限均需复核。助手调用只核验指定文件，不能查看或改动手动清单。摘要只判断是否变化，不证明文件来源。"
+    ],
+    "tool": "lx_receipt_check"
+  },
+  {
+    "id": "lx-host-bearing",
+    "identity": "LXHostBearing",
+    "command": "lxwhere",
+    "title": [
+      "Host and folder check",
+      "执行主机与目录核对"
+    ],
+    "heading": [
+      "Host and folder check help",
+      "执行主机与目录核对用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Check whether this session still points to the original project and identify the execution host.",
+      "显示会话声明目录、有效工作目录和执行主机是否一致。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "requires": [
+      "workingDirectory"
+    ],
+    "path": "M3 6h8l2 2h8v11H3zM3 10h18m-9 2v5m-2-2 2 2 2-2",
+    "tone": "#24566b",
+    "detail": [
+      "Compare the recorded project with the active folder and execution target before running tools.",
+      "运行工具前，先核对会话起始目录、当前工作区和实际执行目标。"
+    ],
+    "limits": [
+      "Reads the DSH session and working directory service. Compares path spelling with normalized separators on Windows. Only final folder names are displayed. The comparison cannot prove that a remote path maps to a local one or that a directory exists. No networking, listing or command execution.",
+      "读取会话与工作目录服务，Windows 路径统一分隔符后按文本比较。仅显示目录末级名称，不判断远端挂载映射或目录是否真实存在。不联网、不扫描、不执行命令。"
+    ],
+    "allowEmpty": true
+  },
+  {
+    "id": "lx-tool-presence-check",
+    "identity": "LXToolPresenceCheck",
+    "command": "lxwhich",
+    "title": [
+      "Session tool lookup",
+      "当前会话工具诊断"
+    ],
+    "heading": [
+      "Session tool lookup help",
+      "当前会话工具诊断用法"
+    ],
+    "action": [
+      "Look up",
+      "查询"
+    ],
+    "verb": "check",
+    "hint": [
+      "One tool name, e.g. read",
+      "单个工具名，如 read"
+    ],
+    "intro": [
+      "Check the tool entries exposed to the current agent without invoking a tool.",
+      "在当前 Agent 的工具目录中确认原生入口、程序化入口与不可见状态。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "read",
+    "requires": [
+      "tools"
+    ],
+    "path": "M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14Zm5 12 6 6M7 10l2 2 4-5",
+    "tone": "#3d5289",
+    "detail": [
+      "Enter a tool name exactly. Check whether the session exposes it directly or offers run_code.",
+      "输入准确工具名，查看本会话是否直接提供该工具或提供 run_code 入口。"
+    ],
+    "limits": [
+      "Inspects names in the current agent’s root tool catalog only. For a program-only session, verify specific bindings in the active SDK. A visible entry can still be blocked by policy or missing configuration. No test execution or global catalog scan.",
+      "仅检查当前 Agent 的根工具目录。程序化会话的具体绑定须核对生效中的 SDK。入口可见仍可能受权限或配置影响。不会试执行或扫描全局目录。"
+    ]
+  },
+  {
+    "id": "lx-job-departure",
+    "identity": "LXJobDeparture",
+    "command": "lxjobs",
+    "title": [
+      "Background job check",
+      "后台任务离场检查"
+    ],
+    "heading": [
+      "Background job check help",
+      "后台任务离场检查用法"
+    ],
+    "action": [
+      "Refresh",
+      "刷新"
+    ],
+    "verb": "check",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Review background jobs owned by this session before you leave.",
+      "按会话检查运行中和已结束作业、持续时间与未知状态。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "requires": [
+      "jobs"
+    ],
+    "path": "M12 4a8 8 0 1 0 8 8M12 8v5l4 2M16 3h5v5m-5 0 5-5",
+    "tone": "#834825",
+    "detail": [
+      "Review running, stopping and ended jobs. Verify unknown exit codes before leaving.",
+      "核对运行中、停止中与已结束的作业。离开前请复核未知退出码。"
+    ],
+    "limits": [
+      "Uses only the live jobs registered to this session. Excludes unowned jobs, other sessions, system processes and removed records. Lists up to 24 with active jobs first. No command labels, progress, output or process control. A finished job may lack an exit code.",
+      "仅查询本会话登记且仍在保留的作业。排除无归属作业、其他会话、系统进程及已清除记录。最多列出 24 项，活动作业优先。不读取命令、进度与输出，不控制进程。已结束不代表退出码已知。"
+    ],
+    "allowEmpty": true
+  },
+  {
+    "id": "lx-tool-latency-log",
+    "identity": "LXToolLatencyLog",
+    "command": "lxtiming",
+    "title": [
+      "Tool timings",
+      "工具耗时与失败统计"
+    ],
+    "heading": [
+      "Tool timings help",
+      "工具耗时与失败统计用法"
+    ],
+    "action": [
+      "Refresh",
+      "刷新"
+    ],
+    "verb": "check",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Rank completed tool calls by cumulative time and count failures in the current session.",
+      "按当前会话记录工具耗时、调用与失败次数，可清空。"
+    ],
+    "retain": [
+      "Session counters are held in memory and disappear on reload. No arguments, return content, call identifiers or messages are retained. Only the language setting persists.",
+      "按会话在内存中计数，重启即消失。不保留参数、输出、调用标识或消息正文。仅持久保存语言。"
+    ],
+    "example": "",
+    "noInput": true,
+    "requires": [
+      "tools"
+    ],
+    "path": "M4 4v16h16M8 16v-5m5 5V6m5 10V9",
+    "tone": "#286059",
+    "extra": [
+      [
+        "clear",
+        "Reset counters",
+        "清空统计"
+      ]
+    ],
+    "detail": [
+      "Use a tool in this session, then refresh. The totals include observed nested calls.",
+      "在本会话使用工具后刷新。累计时长包含观察到的嵌套调用。"
+    ],
+    "limits": [
+      "Measures completed tools/execute callbacks since activation or reset. Calls stopped earlier by policy may be absent. Durations can overlap or nest. The sum is not elapsed session time. Reports the busiest 20 names, with a cap on distinct entries. Clearing also excludes calls already in flight.",
+      "统计启用或重置后完成的 tools/execute 回调。更早被权限拦下的调用可能不在内。并发和嵌套耗时会重叠，合计不能视为会话实际用时。展示累计耗时前 20 名，限制工具名总量。清空时排除尚未结束的旧调用。"
+    ],
+    "allowEmpty": true
+  },
+  {
+    "id": "lx-model-route-pair",
+    "identity": "LXModelRoutePair",
+    "command": "lxroute",
+    "title": [
+      "Model route check",
+      "当前与默认模型核对"
+    ],
+    "heading": [
+      "Model route check help",
+      "当前与默认模型核对用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Compare the active session model and provider with the current DSH defaults.",
+      "并列比对当前与默认的提供方、模型及差异。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "requires": [
+      "agentDefaultModel"
+    ],
+    "path": "M4 5h7l4 4 5-5m-5 0h5v5M4 19h7l4-4 5 5m-5 0h5v-5M4 12h5",
+    "tone": "#584481",
+    "detail": [
+      "Check whether a model switch reached this session. Only the model and provider identifiers are compared.",
+      "检查切换模型后本会话是否跟随。仅比较模型与提供方标识。"
+    ],
+    "limits": [
+      "Reads the selected provider and model identifiers from the session and DSH defaults. Conceals URLs and suspicious identifiers. Names can still be private. No API call, credential inspection, model switch, connectivity check or verification of the upstream backend.",
+      "从会话和 DSH 默认配置读取提供方与模型名，隐藏网址和可疑标识。自定义名称也可能涉及隐私。不发请求、不读凭证、不切换模型，不验证网络连通性或实际后端。"
+    ],
+    "allowEmpty": true
+  },
+  {
+    "id": "lx-cron-rehearsal",
+    "identity": "LXCronRehearsal",
+    "command": "lxcron",
+    "title": [
+      "Schedule preview",
+      "定时规则时区预演"
+    ],
+    "heading": [
+      "Schedule preview help",
+      "定时规则时区预演用法"
+    ],
+    "action": [
+      "Preview",
+      "预演"
+    ],
+    "verb": "check",
+    "hint": [
+      "0 9 * * 1-5 | Asia/Shanghai",
+      "0 9 * * 1-5 | Asia/Shanghai"
+    ],
+    "intro": [
+      "Preview the next five scheduled times in a chosen time zone and UTC.",
+      "输入五段 Cron 和 IANA 时区，计算未来触发点并列出 UTC。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "0 9 * * 1-5 | Asia/Shanghai",
+    "path": "M3 6h18v15H3zM3 10h18M7 3v5m10-5v5m-5 5v3l3 1",
+    "tone": "#384b83",
+    "detail": [
+      "Enter five numeric Cron fields, then | and an IANA time zone. Times start after now.",
+      "输入五段数字 Cron 表达式，以 | 分隔 IANA 时区。从当前时刻向后预演。"
+    ],
+    "limits": [
+      "Uses the installed DSH time library. Supports the Host’s numeric five-field Cron syntax and UTC or Area/Location zones. The Host skips missing local times and uses the earlier occurrence for an overlap. Checks calendar matches only. It does not create tasks or predict delivery delays, quotas or missed runs.",
+      "调用本机 DSH 时间库，支持宿主的五段数字 Cron 与 UTC 或地区/城市时区。遇夏令时跳过不存在的时间，重复时刻取较早的一次。只预演日历匹配，不创建任务、不预测实际延迟、配额和漏跑。"
+    ],
+    "timeUtility": true
+  },
+  {
+    "id": "lx-session-seams",
+    "identity": "LXSessionSeams",
+    "command": "lxlog",
+    "title": [
+      "Session log check",
+      "会话日志连续性检查"
+    ],
+    "heading": [
+      "Session log check help",
+      "会话日志连续性检查用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "session-copy.jsonl",
+      "会话副本.jsonl"
+    ],
+    "intro": [
+      "Check a copy of an uncompressed DSH session log for broken lines, sequence gaps and a partial tail.",
+      "检查用户指定的未压缩 JSONL 副本，给出坏行、序号和结构提示。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "copy.jsonl",
+    "files": true,
+    "path": "M5 3h14v18H5zM8 7h8M8 11h3m3 0h2M8 15h8m-4-6v4",
+    "tone": "#305563",
+    "detail": [
+      "Use an offline UTF-8 .jsonl copy, never the live log. No event text is printed.",
+      "使用离线 UTF-8 的 .jsonl 副本，请勿使用运行中的日志。不显示消息正文。"
+    ],
+    "limits": [
+      "Up to 8 MiB or 100,000 physical lines. Checks the common DSH format 4 header, event envelope, dense sequence numbers from zero and final LF. Does not validate event payloads, recovery semantics, migrations or compressed logs. A clean result does not guarantee the log can be restored.",
+      "上限 8 MiB 或 10 万个物理行。核对 DSH 格式 4 的常用头字段、事件外层结构、从 0 连续的序号和行末 LF。不检验事件正文、恢复语义、格式迁移和压缩日志。未发现异常不保证可恢复。"
+    ],
+    "tool": "lx_log_check"
+  },
+  {
+    "id": "lx-mcp-name-audit",
+    "identity": "LXMcpNameAudit",
+    "command": "lxmcp",
+    "title": [
+      "MCP name check",
+      "MCP 工具重名检查"
+    ],
+    "heading": [
+      "MCP name check help",
+      "MCP 工具重名检查用法"
+    ],
+    "action": [
+      "Check",
+      "检查"
+    ],
+    "verb": "check",
+    "hint": [
+      "tools.json",
+      "工具清单.json"
+    ],
+    "intro": [
+      "Find duplicate MCP tool names across a names-only JSON inventory before connecting servers.",
+      "在简化清单中推导名称并列出重复、歧义和不合法项。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "tools.json",
+    "files": true,
+    "path": "M3 5h6l6 14h6M3 19h6L15 5h6M18 2l3 3-3 3m0 8 3 3-3 3",
+    "tone": "#514488",
+    "detail": [
+      "Use a names-only array such as [{\"server\":\"demo\",\"tools\":[\"read\"]}]. Do not use a real server config.",
+      "输入仅含名称的 JSON 数组文件，如 [{\"server\":\"demo\",\"tools\":[\"read\"]}]。不要提供真实配置。"
+    ],
+    "limits": [
+      "Up to 512 KiB, 200 server rows and 2,000 tool names. Only server and tools fields are accepted. Output uses 1-based server.tool positions. Simulates the DSH 0.3.0-rc.5 naming convention, including a 12-digit hexadecimal suffix for lossy normalization. No secrets, discovery, calls or comparisons with live registrations. Server IDs require 1–32 ASCII letters, digits, underscores or hyphens.",
+      "上限 512 KiB、200 行服务和 2000 个工具名。只接受 server 和 tools 两个字段。来源编号为从 1 开始的「服务序号.工具序号」。按 DSH 0.3.0-rc.5 规则推导名称，需规范化时附加 12 位十六进制后缀。不需要凭据，不连接、调用或查询已有注册。服务名限 1 至 32 位英文字母、数字、下划线或连字符。"
+    ],
+    "tool": "lx_mcp_check"
+  },
+  {
+    "id": "lx-context-allotment",
+    "identity": "LXContextAllotment",
+    "command": "lxcontext",
+    "title": [
+      "Context breakdown",
+      "上下文占用拆解"
+    ],
+    "heading": [
+      "Context breakdown help",
+      "上下文占用拆解用法"
+    ],
+    "action": [
+      "Measure",
+      "测量"
+    ],
+    "verb": "check",
+    "hint": [
+      "No input",
+      "无需参数"
+    ],
+    "intro": [
+      "Break down the Host estimate of current context pressure by message and tool category.",
+      "按宿主暴露的估算字段拆分当前压力，标出主要来源和未归类量。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "",
+    "noInput": true,
+    "path": "M11 3a9 9 0 1 0 10 10H11zM14 3v7h7a8 8 0 0 0-7-7Z",
+    "tone": "#23605c",
+    "detail": [
+      "Measure the current session and review which parts contribute most. No messages are removed.",
+      "测量当前会话，查看哪些部分占用较多。不会删除消息。"
+    ],
+    "limits": [
+      "Reads DSH token-meter prices and event categories only. The uncategorized remainder can include tool declarations or differences from a prior usage baseline. The estimate can change with route or context edits. It is neither remaining capacity nor a cost calculation. If DSH has no measurement, the plugin reports that limitation.",
+      "只使用 DSH tokenMeter 的计量值和事件类别。未归类量可能包括工具声明和上次用量基线的差额。切换路由或改动上下文可能改变估算。不能用于计算剩余额度或费用。宿主无法测量时明示限制。"
+    ],
+    "allowEmpty": true
+  },
+  {
+    "id": "lx-slide-concordance",
+    "identity": "LXSlideConcordance",
+    "command": "lxslides",
+    "title": [
+      "Slide layout comparison",
+      "幻灯片版式差异核查"
+    ],
+    "heading": [
+      "Slide layout comparison help",
+      "幻灯片版式差异核查用法"
+    ],
+    "action": [
+      "Compare",
+      "对照"
+    ],
+    "verb": "check",
+    "hint": [
+      "reference.pptx | draft.pptx",
+      "基准.pptx | 草稿.pptx"
+    ],
+    "intro": [
+      "Compare explicit shape positions, sizes and text styles between two PowerPoint files.",
+      "对照两份演示文稿的可读版式属性，按页和形状报告变化。"
+    ],
+    "retain": [
+      "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
+      "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
+    ],
+    "example": "reference.pptx | draft.pptx",
+    "files": true,
+    "path": "M3 4h18v13H3zM7 8h5v5H7zM15 8h3m-3 4h3M12 17v4m-4 0h8",
+    "tone": "#884636",
+    "detail": [
+      "Enter two .pptx paths separated by |. Compare slides by display order and shapes by ID.",
+      "用 | 分隔两份 .pptx。按演示顺序对齐页码，按形状 ID 核对变化。"
+    ],
+    "limits": [
+      "Up to 20 MiB, 2,500 ZIP entries, 120 slides and 24 MiB of selected XML per file. Local ZIP parts only. Compares explicit transforms, font sizes, faces and color references in conventional OOXML slides. Recreated IDs can appear as additions or removals. No rendering, text comparison, theme resolution, animations, external links or embedded object execution. Unsupported packages fail closed.",
+      "每份上限 20 MiB、2500 个 ZIP 条目、120 页和 24 MiB 选定 XML。只读包内指定部件。比较常规 OOXML 页中的显式位置、尺寸、字号、字体和颜色引用。重建形状 ID 可能显示为新增或移除。不渲染、不比较正文、不展开主题、不处理动画或访问外部链接、不执行嵌入对象。不支持的格式会拒绝检查。"
+    ],
+    "modules": [
+      "parts",
+      "markup"
+    ],
+    "tool": "lx_slides_check"
   }
 ]

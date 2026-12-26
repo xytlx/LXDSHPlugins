@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXHostBearing · Host and folder check",
+    "description": "Check whether this session still points to the original project and identify the execution host. Use /lxwhere help."
+  }
+}

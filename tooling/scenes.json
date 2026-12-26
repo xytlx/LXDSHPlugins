@@ -1,0 +1,82 @@
+[
+  [
+    "The first segment ends at byte 4,095. The four-byte symbol starts intact on the next page.",
+    "首段在字节 4095 处结束，下页从完整的四字节符号继续。"
+  ],
+  [
+    "The sample report links to a missing image and a line outside the text file.",
+    "示例报告中有缺失的图片和超出文件长度的行号。"
+  ],
+  [
+    "One plugin was disabled in the test profile after the baseline was saved.",
+    "保存基线后，在测试配置中停用了一款插件。"
+  ],
+  [
+    "An example installation folder is checked without moving any data.",
+    "对示例安装目录进行层级核对，没有移动数据。"
+  ],
+  [
+    "A sample skill refers to an absent script. It also lacks required metadata.",
+    "样例技能引用的脚本缺失，必填字段也不齐全。"
+  ],
+  [
+    "The combined Base64 payload of two local images exceeds a custom 1 KiB budget.",
+    "两张本地图片转为 Base64 后，超出自定的 1 KiB 预算。"
+  ],
+  [
+    "A multi-line field is handled correctly. The file has a repeated header, a possible formula and a short row.",
+    "含跨行字段的样例中，查出重复表头、疑似公式与缺列记录。"
+  ],
+  [
+    "A UTF-8 file has mixed line endings and one replacement character.",
+    "样例 UTF-8 文件含混合换行和一个替换字符。"
+  ],
+  [
+    "The first content change is located in the extracted text, without printing either document.",
+    "定位两份文本首个实质差异，不展示原文。"
+  ],
+  [
+    "The report changed without changing its byte count. The image still matches the saved receipt.",
+    "报告的字节数没变，内容却被替换了。图片与保存清单一致。"
+  ],
+  [
+    "The active host and project are checked with parent folders omitted from the display.",
+    "核对执行主机和项目位置，界面不显示上级路径。"
+  ],
+  [
+    "The standard agent exposes read directly. No test call was needed.",
+    "标准 Agent 直接提供 read 入口，检查时没有执行它。"
+  ],
+  [
+    "A synthetic job is active in this session. The plugin does not read its output.",
+    "当前会话中有一个合成测试作业正在运行，插件没有读取作业输出。"
+  ],
+  [
+    "Three file reads were measured. One failed, and the report retained no arguments.",
+    "记录了三次文件读取，其中一次失败。统计中不保留参数。"
+  ],
+  [
+    "The session and defaults use the same local test provider and model.",
+    "该会话和默认设置使用同一组本地测试提供方与模型名。"
+  ],
+  [
+    "The next five weekday matches at 09:00 in Shanghai are shown alongside UTC.",
+    "预演上海时区工作日 09:00 的未来五次触发点，同时显示 UTC。"
+  ],
+  [
+    "This log copy has a sequence gap on line 3 and a partial final record on line 4.",
+    "日志副本第 3 行跳号，第 4 行记录不完整。"
+  ],
+  [
+    "Two different server and tool pairs produce the same public name.",
+    "两组不同的服务名和工具名拼接出了同一个公开名称。"
+  ],
+  [
+    "Two synthetic tool results and one user message are measured in the same session.",
+    "在同一测试会话中，测量两条工具结果与一条用户消息。"
+  ],
+  [
+    "Slide 2 contains the same text, but the shape moved and its font size changed from 18 to 24 pt.",
+    "第 2 页文字未变，形状位置改变，字号从 18 pt 改为 24 pt。"
+  ]
+]

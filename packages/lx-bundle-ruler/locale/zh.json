@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBundleRuler · 插件升级前后核对",
+    "description": "保存当前插件名、版本和启用状态，经明确操作与现况比对。 输入 /lxbundles help 查看用法。"
+  }
+}

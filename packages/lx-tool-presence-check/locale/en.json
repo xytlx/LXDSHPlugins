@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXToolPresenceCheck · Session tool lookup",
+    "description": "Check the tool entries exposed to the current agent without invoking a tool. Use /lxwhich help."
+  }
+}

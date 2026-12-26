@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXImageRequestSize · Image request budget",
+    "description": "Estimate the Base64 payload of local images before attaching them. Use /lximages help."
+  }
+}

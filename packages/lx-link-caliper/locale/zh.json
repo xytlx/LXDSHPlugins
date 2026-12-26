@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXLinkCaliper · 交付链接体检",
+    "description": "检查 Markdown 里的相对路径、盘符、缺件、编码空格和行号。 输入 /lxlinks help 查看用法。"
+  }
+}

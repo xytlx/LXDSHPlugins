@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillPackingList · 技能包完整性检查",
+    "description": "对指定 SKILL.md 检查常见头部错误、相对引用和缺失脚本。 输入 /lxskill help 查看用法。"
+  }
+}

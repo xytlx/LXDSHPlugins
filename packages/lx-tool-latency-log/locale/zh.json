@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXToolLatencyLog · 工具耗时与失败统计",
+    "description": "按当前会话记录工具耗时、调用与失败次数，可清空。 输入 /lxtiming help 查看用法。"
+  }
+}

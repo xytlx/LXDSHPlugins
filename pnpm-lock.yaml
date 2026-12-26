@@ -8,4 +8,42 @@ importers:
 
   .: {}
 
+  packages/lx-bundle-ruler: {}
+
   packages/lx-byte-selvedge: {}
+
+  packages/lx-context-allotment: {}
+
+  packages/lx-cron-rehearsal: {}
+
+  packages/lx-deliverable-stamp: {}
+
+  packages/lx-encoding-scout: {}
+
+  packages/lx-export-text-check: {}
+
+  packages/lx-host-bearing: {}
+
+  packages/lx-image-request-size: {}
+
+  packages/lx-job-departure: {}
+
+  packages/lx-link-caliper: {}
+
+  packages/lx-mcp-name-audit: {}
+
+  packages/lx-model-route-pair: {}
+
+  packages/lx-root-clearance: {}
+
+  packages/lx-session-seams: {}
+
+  packages/lx-skill-packing-list: {}
+
+  packages/lx-slide-concordance: {}
+
+  packages/lx-table-intake: {}
+
+  packages/lx-tool-latency-log: {}
+
+  packages/lx-tool-presence-check: {}

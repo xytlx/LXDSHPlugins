@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXEncodingScout · 文本编码与换行诊断",
+    "description": "识别 UTF-8、BOM、异常字节、混合换行和替换字符。 输入 /lxencoding help 查看用法。"
+  }
+}

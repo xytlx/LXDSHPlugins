@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBundleRuler · Plugin change report",
+    "description": "Compare installed plugin versions and enabled states with a baseline you save. Use /lxbundles help."
+  }
+}

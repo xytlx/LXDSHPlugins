@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCronRehearsal · 定时规则时区预演",
+    "description": "输入五段 Cron 和 IANA 时区，计算未来触发点并列出 UTC。 输入 /lxcron help 查看用法。"
+  }
+}

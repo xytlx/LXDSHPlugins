@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillPackingList · Skill package check",
+    "description": "Check a SKILL.md file for missing metadata and local resources before installation. Use /lxskill help."
+  }
+}

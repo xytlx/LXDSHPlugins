@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRootClearance · 安装目录重叠预警",
+    "description": "检查工作区和数据目录与安装目录的层级关系。 输入 /lxroots help 查看用法。"
+  }
+}

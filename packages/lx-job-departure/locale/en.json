@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXJobDeparture · Background job check",
+    "description": "Review background jobs owned by this session before you leave. Use /lxjobs help."
+  }
+}

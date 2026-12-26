@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXExportTextCheck · Text fidelity check",
+    "description": "Compare original text with an extracted export and locate the first meaningful change. Use /lxfidelity help."
+  }
+}

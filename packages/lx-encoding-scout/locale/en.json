@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXEncodingScout · Encoding and line endings",
+    "description": "Detect invalid byte sequences, mixed line endings and replacement characters before text import. Use /lxencoding help."
+  }
+}

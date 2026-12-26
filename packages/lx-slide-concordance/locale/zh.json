@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSlideConcordance · 幻灯片版式差异核查",
+    "description": "对照两份演示文稿的可读版式属性，按页和形状报告变化。 输入 /lxslides help 查看用法。"
+  }
+}
