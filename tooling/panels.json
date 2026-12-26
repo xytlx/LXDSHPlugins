@@ -1,0 +1,34 @@
+[
+  {
+    "id": "lx-byte-selvedge",
+    "command": "lxread",
+    "title": [
+      "Long text reader",
+      "超长文本续读"
+    ],
+    "hint": [
+      "Project file, e.g. logs/report.json",
+      "项目内文件，如 日志/记录.json"
+    ],
+    "action": [
+      "Open",
+      "打开"
+    ],
+    "verb": "open",
+    "reader": true,
+    "path": "M4 5h9M4 10h12a4 4 0 0 1 0 8h-4m3-3-3 3 3 3M5 15h3v6l-1.5-1L5 21z",
+    "identity": "LXByteSelvedge",
+    "heading": [
+      "Read long text",
+      "超长文本续读"
+    ],
+    "intro": [
+      "Enter a UTF-8 file path relative to this project. Read one segment at a time, even within a single line.",
+      "输入当前项目中的 UTF-8 文件相对路径。即使整份文件只有一行，也能从上一段结尾接着读。"
+    ],
+    "detail": [
+      "Up to 4,096 bytes per segment. Open the file again if it changes. Avoid sensitive data in chat history.",
+      "每段最多 4,096 字节。文件变动后请重新打开。正文会进入会话记录，请避开敏感内容。"
+    ]
+  }
+]

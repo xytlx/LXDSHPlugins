@@ -1,0 +1,13 @@
+<svg viewBox="0 0 36 36" width="36" height="36" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="lxbs-paper" x1="3" y1="1" x2="31" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#224862"/>
+      <stop offset="1" stop-color="#10243B"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="34" height="34" rx="9" fill="url(#lxbs-paper)"/>
+  <path d="M8 10h12m-12 6h16.5a4 4 0 0 1 0 8H18" stroke="#F1F7FF" stroke-width="2.7" stroke-linecap="round"/>
+  <path d="m20.5 20.5-3.6 3.5 3.6 3.5" stroke="#6EE9C3" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.5 21.4a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v7.2l-2.5-1.8-2.5 1.8z" fill="#6EE9C3"/>
+  <circle cx="25.7" cy="10" r="1.6" fill="#6EE9C3"/>
+</svg>

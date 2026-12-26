@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXByteSelvedge · Long text reader",
+    "description": "Resume within long UTF-8 lines in local workspace files. Use lx_read_text for one segment and /lxread for help. File content may enter chat history."
+  }
+}

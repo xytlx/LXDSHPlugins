@@ -1,0 +1,14 @@
+{
+  "name": "lx-dsh-plugins",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.28.5",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check packages/lx-byte-selvedge/src/index.js && node --test"
+  }
+}

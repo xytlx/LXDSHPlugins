@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXByteSelvedge · 超长文本续读",
+    "description": "在当前本地工作区内分段读取 UTF-8 文件，同一行内也可续读。每次调用 lx_read_text 只返回一段，输入 /lxread 查看用法。内容可能进入会话记录。"
+  }
+}
