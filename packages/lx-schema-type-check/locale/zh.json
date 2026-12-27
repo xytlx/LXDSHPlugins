@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSchemaTypeCheck · 工具参数类型预检",
+    "description": "检查本地 MCP 工具清单中容易触发 PTC 类型丢失的字段，给出工具名、JSON 指针和影响范围。 输入 /lxschema help 查看用法。"
+  }
+}

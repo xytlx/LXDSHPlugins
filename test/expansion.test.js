@@ -7,7 +7,7 @@ import { artifact } from '../tooling/web-dock.js'
 test('the second group retains its original command style with dual-host builds', async () => {
   assert.equal(panels.slice(0, 20).filter((p) => !p.version).length, 20)
   assert.ok(panels.length >= 28)
-  for (const p of panels.slice(20)) {
+  for (const p of panels.slice(20, 60)) {
     const folder = new URL('../packages/' + p.id + '/', import.meta.url)
     const text = (path) => readFile(new URL(path, folder), 'utf8')
     const pack = JSON.parse(await text('package.json'))

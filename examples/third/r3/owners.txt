@@ -1,0 +1,4 @@
+*.md @docs
+/src/ @review
+*.sh @release
+/guide.md

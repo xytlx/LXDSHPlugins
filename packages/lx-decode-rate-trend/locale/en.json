@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDecodeRateTrend · Generation speed trend",
+    "description": "Compare recorded output rates and a time-weighted aggregate across session steps. Use /lxrates help."
+  }
+}

@@ -7,18 +7,20 @@ const panels = JSON.parse(await str('tooling/panels.json'))
 const scenes = JSON.parse(await str('tooling/scenes.json'))
 const categories = [
   0, 1, 2, 2, 3, 0, 0, 0, 0, 1, 3, 3, 5, 6, 6, 5, 4, 3, 4, 1, 4, 4, 4, 4, 1, 5, 5, 5, 6, 4, 6, 6, 6,
-  6, 4, 6, 3, 3, 3, 2, 2, 2, 5, 2, 7, 7, 7, 7, 7, 7, 7, 7, 1, 1, 1, 1, 1, 0, 0, 0,
+  6, 4, 6, 3, 3, 3, 2, 2, 2, 5, 2, 7, 7, 7, 7, 7, 7, 7, 7, 1, 1, 1, 1, 1, 0, 0, 0, 8, 8, 8, 8, 8, 8,
+  8, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10, 10, 11, 11, 11, 11, 11, 11, 12, 12, 12, 12, 12, 12,
+  13, 13, 13, 13, 13, 13, 13,
 ]
 const data = []
 const release = JSON.parse(await str('package.json')).version
 const downloads = 'https://github.com/xytlx/LXDSHPlugins/releases/download/v' + release + '/'
 const code = (s) => '\x60' + s + '\x60'
-if (panels.length !== 60 || categories.length !== panels.length || scenes.length !== panels.length)
+if (panels.length !== 100 || categories.length !== panels.length || scenes.length !== panels.length)
   throw Error('Invalid library')
 for (const [i, p] of panels.entries()) {
   const id = p.id
   const version = JSON.parse(await str('packages/' + id + '/package.json')).version
-  if (version !== release) throw Error('Unexpected version for ' + id)
+  if (version !== (i < 60 ? '0.3.0' : release)) throw Error('Unexpected version for ' + id)
   const name = id + '-' + version + '.tgz'
   const base = 'docs/screenshots/' + id + '/'
   const load = (prefix) =>
@@ -30,7 +32,7 @@ for (const [i, p] of panels.entries()) {
   const prefix = String(i + 1).padStart(2, '0')
   const card = {
     no: prefix,
-    round: p.version ? 2 : 1,
+    round: i >= 60 ? 3 : p.version ? 2 : 1,
     version,
     name,
     id,
@@ -84,6 +86,7 @@ for (const [i, p] of panels.entries()) {
     '',
     '![Instructions in DSH Web](screenshots/' + id + '/help-en.png)',
     '',
+    ...(i < 60 ? [] : [...p.guide[0], '']),
     scenes[i][0],
     '',
     '![' + p.title[0] + ' in DSH Web](screenshots/' + id + '/en.png)',
@@ -105,6 +108,7 @@ for (const [i, p] of panels.entries()) {
     '',
     '![插件用法](screenshots/' + id + '/help-zh-CN.png)',
     '',
+    ...(i < 60 ? [] : [...p.guide[1], '']),
     scenes[i][1],
     '',
     '![' + p.title[1] + '实装效果](screenshots/' + id + '/zh-CN.png)',
@@ -122,7 +126,9 @@ for (const [i, p] of panels.entries()) {
           '',
         ]
       : []),
-    'Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例',
+    'Windows · DSH Web ' +
+      (i < 60 ? '0.3.0-rc.5' : '0.4.0-rc.1') +
+      ' · Synthetic local samples / 合成本地样例',
     '',
   ]
   await writeFile(file('docs/' + id + '.md'), sections.join('\n'))

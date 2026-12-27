@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScheduleStatusBoard · Automation inventory",
+    "description": "See active, paused and ended schedules by status and target without reading prompt text into the report. Use /lxschedules help."
+  }
+}

@@ -1,6 +1,6 @@
 # LXWorktreeBearing · Worktree ownership / 工作树归属核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-worktree-bearing-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-worktree-bearing/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-worktree-bearing-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-worktree-bearing/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScheduleStatusBoard · 自动化任务总览",
+    "description": "显示各类计划的活动、暂停、结束和目标类型分布，按状态筛选近期任务，隐藏提示正文。 输入 /lxschedules help 查看用法。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRunInputGates · Run prerequisite checks",
+    "description": "Check local files and required text markers against a preflight manifest. Use /lxprecheck help."
+  }
+}

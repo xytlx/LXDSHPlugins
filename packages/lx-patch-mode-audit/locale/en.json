@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPatchModeAudit · Non-text patch changes",
+    "description": "Flag mode changes, submodules, symlinks, renames and binary updates outside the textual diff. Use /lxmodes help."
+  }
+}

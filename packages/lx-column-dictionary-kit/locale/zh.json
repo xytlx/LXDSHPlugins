@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXColumnDictionaryKit · 数据字典编制包",
+    "description": "提供数据交接技能，按列归纳空值、类型和前导零，生成可复用的字段规范并定位后续批次的例外行。 输入 /lxcolumns help 查看用法。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXFootnoteSequenceMap · Footnote renumbering",
+    "description": "Renumber Markdown footnotes by first use and preview the revised text. Use /lxfootnotes help."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReasoningShare · 思考用量占比看板",
+    "description": "显示每步已报告的思考与其他输出用量，区分明确为零、未报告和数据矛盾，不查看思考正文。 输入 /lxreasoning help 查看用法。"
+  }
+}

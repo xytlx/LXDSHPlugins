@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "mini": "1.0.0"
+  },
+  "devDependencies": {
+    "parser": "^2"
+  },
+  "scripts": {
+    "verify": "private",
+    "debug": "private"
+  }
+}

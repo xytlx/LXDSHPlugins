@@ -1,3 +1,5 @@
+import { readReport, selectRows, workbench, reportStyles } from './report-view.js'
+
 // The same audited view is emitted into each independently installable bundle.
 // A panel exists only while its result is open in the issuing browser session.
 export function present(def, result) {
@@ -469,7 +471,10 @@ const inspectionStyles=[
 
 export function artifact(def) {
   const modern = def.version === "0.2.0"
-  const functions = [present, subscribeResults, modern ? inspector : client]
+  const current = def.version === "0.4.0"
+  const code = current ? [present, subscribeResults, readReport, selectRows, workbench]
+    : [present, subscribeResults, modern ? inspector : client]
+  const functions = code
     .map((fn) => fn.toString().replaceAll('\r\n', '\n'))
     .join('\n\n')
   return (
@@ -477,13 +482,13 @@ export function artifact(def) {
     JSON.stringify(def.id) +
     ',\n  factory(require) {\n' +
     '    const css = ' +
-    JSON.stringify(modern ? css + "\n" + inspectionStyles : css) +
+    JSON.stringify(current ? [css, inspectionStyles, reportStyles].join("\n") : modern ? css + "\n" + inspectionStyles : css) +
     '\n' +
     functions
       .split('\n')
       .map((s) => (s ? '    ' + s : ''))
       .join('\n') +
-    '\n    return ' + (modern ? "inspector" : "client") + "(require, " +
+    '\n    return ' + (current ? "workbench" : modern ? "inspector" : "client") + "(require, " +
     JSON.stringify(def) +
     ')\n  }\n})\n'
   )

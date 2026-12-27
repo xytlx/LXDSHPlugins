@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScheduleModelTrace · 定时任务模型核对",
+    "description": "以本会话定时消息为起点，比对实际记录的模型与期望模型，区分不一致和没有可核对记录。 输入 /lxscheduledmodel help 查看用法。"
+  }
+}

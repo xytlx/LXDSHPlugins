@@ -1,5 +1,13 @@
 # LXDSHPlugins
 
+## v0.4.0
+
+- Choose from 100 independent plugins. The 40 additions cover tool results and data, document inspection, six skill packs, automation checks, Git review and seven dashboards.
+- [24 local walkthroughs](examples/third/README.md) include synthetic files and the expected first line in each language. Use the **Round 3** filter in the offline gallery to see just the additions.
+- Plugins 01–60 retain the exact 0.3.0 files. There is no reinstall step for those packages. Each new package is version 0.4.0. Both groups target DSH Web 0.3.0-rc.5 and 0.4.0-rc.1 on Windows.
+
+新增 40 款，合计 100 款。涵盖工具与数据、文档核查、6 套技能、自动化检查、Git 评审与 7 款仪表盘。离线目录可单独筛选第三轮。[24 组演练](examples/third/README.md)提供合成输入与双语预期结果。前 60 款沿用 0.3.0 原包，无需重装。新插件版本为 0.4.0，两组均适配上述两版宿主。
+
 ## v0.3.0
 
 - All 60 independent packages support the two tested DSH Web builds on Windows, 0.3.0-rc.5 and 0.4.0-rc.1. Package names, commands and preference keys stay the same.

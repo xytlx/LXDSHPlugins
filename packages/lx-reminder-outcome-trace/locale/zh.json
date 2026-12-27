@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReminderOutcomeTrace · 定时投递后续核对",
+    "description": "追踪本会话收到提醒后的回复、失败与中断，生成待人工核查的补办清单，避免重复执行。 输入 /lxfollowup help 查看用法。"
+  }
+}

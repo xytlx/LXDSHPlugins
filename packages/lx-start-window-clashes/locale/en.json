@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXStartWindowClashes · Schedule overlaps",
+    "description": "Estimate peak concurrency for the next start of each active schedule. Use /lxoverlaps help."
+  }
+}

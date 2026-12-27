@@ -1,0 +1,17 @@
+diff --git a/src/main.js b/src/main.js
+--- a/src/main.js
++++ b/src/main.js
+@@ -5 +5 @@
+-before
++next
+diff --git a/docs/intro.md b/docs/intro.md
+--- a/docs/intro.md
++++ b/docs/intro.md
+@@ -1,0 +2 @@
++new
+diff --git a/src/io.js b/src/io.js
+--- a/src/io.js
++++ b/src/io.js
+@@ -9 +9 @@
+-a
++b

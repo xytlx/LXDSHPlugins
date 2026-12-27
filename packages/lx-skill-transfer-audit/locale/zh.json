@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillTransferAudit · 技能迁移复核包",
+    "description": "提供逐项迁移复核技能，配套比较两份 SKILL.md 的触发设置、章节和本地资源引用变化。 输入 /lxskillmove help 查看用法。"
+  }
+}

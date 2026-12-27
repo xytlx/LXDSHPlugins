@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCellLineView · Multiline spreadsheet cells",
+    "description": "Read individual lines in multiline cells, including empty lines in rich shared strings. Use /lxcelllines help."
+  }
+}

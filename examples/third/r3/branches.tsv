@@ -1,0 +1,5 @@
+*	main	origin/main		test/worktree
+""	export	origin/export	ahead 2	""
+""	chart	origin/chart		test/worktree
+""	revamp	origin/revamp	gone	""
+""	verify	origin/verify		""

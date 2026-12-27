@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMarkupLossCheck · 行内标记误渲染定位",
+    "description": "在 Markdown 正文中定位容易被当作标签、强调或删除线的字符，给出逐行转义建议。 输入 /lxmarkup help 查看用法。"
+  }
+}

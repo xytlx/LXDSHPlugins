@@ -1,6 +1,6 @@
 # LXBundleRuler · Plugin change report / 插件升级前后核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-bundle-ruler-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-bundle-ruler/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-bundle-ruler-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-bundle-ruler/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

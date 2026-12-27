@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXJsonFieldShifts · 接口字段变化对照",
+    "description": "对照两份 JSON 记录的嵌套字段类型、可选性和空值，列出变化位置，不显示原始值。 输入 /lxfields help 查看用法。"
+  }
+}

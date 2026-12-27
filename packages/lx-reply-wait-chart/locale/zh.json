@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReplyWaitChart · 首字等待分布看板",
+    "description": "对照首字等待预算，显示超标时长、连续超标区间与 P95，区分重试和计时缺失。 输入 /lxlatency help 查看用法。"
+  }
+}

@@ -1,6 +1,6 @@
 # LXProfileRoster · Profile selection audit / 配置启用清单核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-profile-roster-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-profile-roster/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-profile-roster-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-profile-roster/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

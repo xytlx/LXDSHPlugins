@@ -1,0 +1,64 @@
+{
+  "name": "lx-reasoning-share",
+  "version": "0.4.0",
+  "type": "module",
+  "description": "Compare reasoning tokens with recorded output and separate zero, missing and inconsistent usage.",
+  "author": "xytlx",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "lxreasoning"
+  ],
+  "engines": {
+    "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./icon": "./assets/icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "src/index.js",
+    "src/feature.js",
+    "src/profile.js",
+    "src/client.js",
+    "src/user-command.js",
+    "src/kit.js",
+    "src/history.js",
+    "src/steps.js",
+    "src/charts.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "assets/icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5 || 0.4.0-rc.1",
+    "zod": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-storage-domain": {
+      "optional": true
+    },
+    "zod": {
+      "optional": true
+    }
+  }
+}

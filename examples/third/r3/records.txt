@@ -1,0 +1,6 @@
+{"id":"中文"}
+{"id":3}
+BAD
+
+{"id":"too many bytes for this small demonstration"}
+{"id":9}

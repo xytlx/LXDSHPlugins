@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReplyWaitChart · First response latency",
+    "description": "Compare first-token waits against a budget and locate slow streaks and the nearest-rank P95. Use /lxlatency help."
+  }
+}

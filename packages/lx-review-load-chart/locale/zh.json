@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReviewLoadChart · 代码评审工作量看板",
+    "description": "按目录和文件显示补丁增删规模与集中度，区分改名和二进制项，可筛选本次评审重点。 输入 /lxchurn help 查看用法。"
+  }
+}

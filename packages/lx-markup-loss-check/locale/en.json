@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMarkupLossCheck · Inline markup hazards",
+    "description": "Locate possible raw tags, hard breaks and emphasis that may render unexpectedly. Use /lxmarkup help."
+  }
+}

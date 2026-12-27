@@ -1,0 +1,68 @@
+{
+  "name": "lx-dependency-delta-check",
+  "version": "0.4.0",
+  "type": "module",
+  "description": "Inspect changed dependency groups, sources and lifecycle scripts without printing commands or URLs.",
+  "author": "xytlx",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "lxmanifest"
+  ],
+  "engines": {
+    "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./icon": "./assets/icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "src/index.js",
+    "src/feature.js",
+    "src/profile.js",
+    "src/client.js",
+    "src/user-command.js",
+    "src/kit.js",
+    "src/workspace.js",
+    "src/file-tool.js",
+    "src/limits.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "assets/icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5 || 0.4.0-rc.1",
+    "zod": "^4.0.0",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.5 || 0.4.0-rc.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-storage-domain": {
+      "optional": true
+    },
+    "zod": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-tools": {
+      "optional": true
+    }
+  }
+}

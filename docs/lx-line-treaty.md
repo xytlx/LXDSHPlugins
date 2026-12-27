@@ -1,6 +1,6 @@
 # LXLineTreaty · Line-ending policy conflicts / 换行规则冲突核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-line-treaty-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-line-treaty/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-line-treaty-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-line-treaty/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

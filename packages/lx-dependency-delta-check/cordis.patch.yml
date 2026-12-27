@@ -1,0 +1,3 @@
+- insert:
+    - id: lx-dependency-delta-check
+      name: lx-dependency-delta-check

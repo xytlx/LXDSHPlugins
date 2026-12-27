@@ -1,0 +1,7 @@
+id	minutes	resource
+Extract	12	io
+Import	6	io
+Preview	8	cpu
+Render	24	gpu
+Verify	5	cpu
+Archive	4	io

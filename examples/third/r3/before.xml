@@ -1,0 +1,1 @@
+<testsuite name="local"><testcase name="parse"></testcase><testcase name="range"><failure message="sample"/></testcase><testcase name="retry"><failure message="sample"/></testcase><testcase name="copy"></testcase><testcase name="cleanup"></testcase><testcase name="focus"></testcase></testsuite>

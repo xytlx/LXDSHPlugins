@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXJoinRowBudget · Join size preview",
+    "description": "Predict inner, left, right and full join sizes before combining two tables. Use /lxjoin help."
+  }
+}

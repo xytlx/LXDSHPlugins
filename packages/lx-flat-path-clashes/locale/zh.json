@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXFlatPathClashes · 文件汇总重名预演",
+    "description": "根据路径清单模拟平铺复制，标出大小写、Unicode 和设备名冲突，生成无覆盖候选名。 输入 /lxflatten help 查看用法。"
+  }
+}

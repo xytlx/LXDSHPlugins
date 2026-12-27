@@ -238,5 +238,165 @@
   [
     "A pasted copy stops after 5,000 lines. The report identifies the next original byte despite different line endings.",
     "粘贴副本在第 5,000 行后中断。即使换行不同，仍能定位原文续接字节。"
+  ],
+  [
+    "A tool list contains a numeric range and a union type. Review the reported fields before connecting the tools.",
+    "清单包含数值范围和联合类型，可在接入前按路径核查。"
+  ],
+  [
+    "Three sample tool results carry a cutoff flag, a next-page cursor or a text hint. Each has a different level of evidence.",
+    "三条样例回执分别带有截断标志、下一页游标与文字提示，按证据类型区分。"
+  ],
+  [
+    "One ID is reused and a finished turn lacks a receipt. Event numbers locate both issues without exposing arguments.",
+    "样例中一个调用标识被复用，结束的轮次还有一条回执缺失。按事件号定位，无需查看参数。"
+  ],
+  [
+    "Between two exports, the identifier changes type, a nested field gains nulls and one new field appears rarely.",
+    "两次导出之间，编号类型改变，嵌套字段出现空值，新列只在少量记录中出现。"
+  ],
+  [
+    "Two order rows match three item rows for the same key. The preview counts the six resulting combinations before a join.",
+    "同一键的两条订单记录对应三条明细，关联前可看到这组会产生六条组合。"
+  ],
+  [
+    "Two folders contain equivalent filenames. A numbered suffix is already taken, so the proposed name skips it.",
+    "两处文件夹有等价文件名，后续序号也已占用，建议名称会跳过预留的序号。"
+  ],
+  [
+    "A short JSON Lines sample includes Chinese text, an invalid row and a blank row. A small byte budget demonstrates the split points.",
+    "样例包含中文、无效行和空行，用较小的分批字节数展示断点。"
+  ],
+  [
+    "The second table includes an escaped pipe, a line break and possible formulas. Copy data keeps the report heading out of the paste.",
+    "第二张表含转义竖线、换行与疑似公式。使用「复制数据」即可去除报告标题。"
+  ],
+  [
+    "References appear in a different order from the definitions. Repeated citations retain the same number in the preview.",
+    "引用顺序与定义行不一致。预览中多次引用同一脚注仍使用相同编号。"
+  ],
+  [
+    "A heading repeats, one link has the wrong case and a second link has no target. The outline includes a Chinese heading.",
+    "标题重复，一处跳转大小写不符，另一处缺少目标。目录中还包含中文标题。"
+  ],
+  [
+    "A literal tag and trailing spaces may change the rendered text. The report gives locations to inspect.",
+    "正文里的字面标签和行尾空格可能改变渲染效果，按行列位置复核。"
+  ],
+  [
+    "The file contains three insertion elements, a header deletion and an orphan comment. The report omits the author and review text.",
+    "文件含三处插入标记、页眉删除和孤立批注。报告不显示作者与批注正文。"
+  ],
+  [
+    "One rich-text cell contains four lines, including a blank line. The panel shows each line in order.",
+    "一个富文本单元格包含四行，其中有一行空白。面板逐行展开并保留次序。"
+  ],
+  [
+    "The deck contains a shape crossing the right edge and another completely outside. Rotated frames stay unclassified.",
+    "一处形状越过右边界，一处完全离开画布。旋转对象保留为待核查。"
+  ],
+  [
+    "Two field targets are missing and one target has duplicate bookmark definitions. The source contains split field instructions.",
+    "两个域的目标缺失，一个目标对应重名书签。样例还包含拆分为多段的域指令。"
+  ],
+  [
+    "A migration renames a skill, changes the invocation policy and removes a local resource link.",
+    "迁移时更换技能名、改变调用权限并移除本地资源链接，均可逐项检查。"
+  ],
+  [
+    "The temporary host lists skill descriptions by provider. The model-facing byte count excludes user-only instructions.",
+    "在临时环境按提供方统计描述字节，模型可见量排除了仅用户可调用的技能。"
+  ],
+  [
+    "The same configuration produces both pass and fail. A separate pair differs only by version and is marked as a lead.",
+    "相同配置出现一过一败，另一对结果只改变版本，因此可作为调查线索。"
+  ],
+  [
+    "Two requirements pass. Others have failed, skipped or absent cases. An unknown requirement ID needs correction.",
+    "两个需求通过。其他需求存在失败、跳过或缺少用例的情况，另有未知需求编号需要修正。"
+  ],
+  [
+    "Four quotes illustrate exact text, a spacing change, a mismatch and an invalid line range. Only IDs and positions are reported.",
+    "四条引文分别对应完全一致、空白差别、错引和行号越界。报告只列编号、位置与结果。"
+  ],
+  [
+    "Station codes start with zero. The draft dictionary preserves their width and identifies a nullable measurement.",
+    "站点编号带前导零。字典草稿保留编号宽度，并识别可为空的测量值。"
+  ],
+  [
+    "In a synthetic schedule list, three active starts overlap under a 30-minute occupancy assumption. No real task is created.",
+    "在合成计划列表中，假设每项占用 30 分钟，有三个活动计划重叠。未创建真实任务。"
+  ],
+  [
+    "A synthetic session contains a matching model, another route, a mixed turn and a notice without model evidence.",
+    "合成会话分别出现模型相符、其他路线、同轮多模型和缺失模型记录的通知。"
+  ],
+  [
+    "Sample schedule messages are followed by completed, interrupted and unanswered turns. An unanswered notice stays open for review.",
+    "合成计划消息后既有已回复，也有中断和未回复轮次。未回复项留给人工复核。"
+  ],
+  [
+    "An input manifest includes an empty file, a missing marker and an unavailable path. Two checks pass.",
+    "清单中有空文件、缺少标记和不可用路径。另有两项检查通过。"
+  ],
+  [
+    "The selected day offers a six-hour overlap between Shanghai and Paris. The display includes UTC and both local ranges.",
+    "指定日期上海与巴黎有六小时重叠时段。同时列出 UTC 和两地时间。"
+  ],
+  [
+    "The input and archive jobs share one resource. Independent tasks can occupy the other lanes while they wait.",
+    "输入和归档任务共用一项资源。等待期间，其他通道仍可执行独立任务。"
+  ],
+  [
+    "An insertion moves an existing comment. A replaced line needs a new anchor and an unchanged line later in the file shifts by two.",
+    "插入会移动旧评论。被替换行需重新定位，后面的未变行则整体后移两行。"
+  ],
+  [
+    "The patch changes an executable bit, renames a file, updates a binary and adds a symbolic link.",
+    "同一补丁修改可执行位、改名、更新二进制文件并新增符号链接。"
+  ],
+  [
+    "An example dependency changes its source and group. The report also counts script changes while hiding commands.",
+    "一项依赖同时改变分组和来源。报告还列出脚本变化，但不显示命令内容。"
+  ],
+  [
+    "Two branches touch three shared files. The actual edits include an overlap, a shared insertion and disjoint lines.",
+    "两个分支改动三个相同文件，分别出现原行重叠、同位插入和互不相交的情况。"
+  ],
+  [
+    "A later rule clears an earlier assignment. Other files have a matching owner or no matching rule.",
+    "后续规则清空了先前的负责人，其他文件则分别命中有效规则或未匹配。"
+  ],
+  [
+    "The current branch, another worktree and a branch ahead of upstream are distinguished from a synchronized candidate.",
+    "区分当前分支、其他工作树占用和领先上游，单列可复核的同步分支。"
+  ],
+  [
+    "Timed synthetic steps have different lengths and output counts. The summary reports their weighted rate.",
+    "合成步骤的时长和输出量各不相同，汇总展示按时间加权的速率。"
+  ],
+  [
+    "Compare a short sequence of measured waits against the chosen threshold. Consecutive slow steps stand out.",
+    "用选定的预算核对一组计时样本，找到连续超出的步骤。"
+  ],
+  [
+    "Sample usage includes a measured zero and a missing breakdown. Only valid counts contribute to the share.",
+    "样例用量包含明确为零和缺失细分值的情形。仅有效样本计入总占比。"
+  ],
+  [
+    "Two tools later succeed while a third still has an open failure run. The trace does not prove the original work finished.",
+    "两个工具后来出现成功记录，另一项连续失败后暂未成功。追踪结果无法证明原任务已完成。"
+  ],
+  [
+    "The temporary list contains three target types and an active schedule with no usable next time. Countdown values come from the sample.",
+    "临时样例列表含三种目标及一条缺少可用时间的活动计划。倒计时根据样例计算。"
+  ],
+  [
+    "The same patch is grouped by path and file. Metadata-only entries and a binary contribute no text lines.",
+    "一份补丁按路径和文件分组。仅元数据和二进制文件不计入文本行数。"
+  ],
+  [
+    "A comparison of two sample suites highlights a new failure, a recovered case, a persistent failure and a missing test.",
+    "两份样例报告对比后可看到新增失败、已恢复、持续失败和消失的用例。"
   ]
 ]

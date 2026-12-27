@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRevisionResidue · Word 批注修订清点",
+    "description": "区分 Word 文档批注与修订，在正文和页眉页脚定位未清理的更改及缺少锚点的批注。 输入 /lxrevisions help 查看用法。"
+  }
+}

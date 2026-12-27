@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSuiteOutcomeDiff · 测试回归看板",
+    "description": "对照两次 JUnit XML，区分新增失败、已恢复、持续失败、跳过及消失的用例，按套件和状态筛查。 输入 /lxtestdiff help 查看用法。"
+  }
+}

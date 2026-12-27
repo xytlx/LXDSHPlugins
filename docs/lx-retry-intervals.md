@@ -1,6 +1,6 @@
 # LXRetryIntervals · Model retry intervals / 模型重试时间账
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-retry-intervals-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-retry-intervals/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-retry-intervals-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-retry-intervals/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

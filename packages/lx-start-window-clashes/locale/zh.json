@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXStartWindowClashes · 任务启动冲突预警",
+    "description": "读取宿主活动计划的下一次启动时间，按自选占用时长计算冲突组和并发峰值，不读取提示正文用于展示。 输入 /lxoverlaps help 查看用法。"
+  }
+}

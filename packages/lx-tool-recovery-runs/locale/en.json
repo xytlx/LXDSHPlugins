@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXToolRecoveryRuns · Tool recovery streaks",
+    "description": "Find runs of tool failures and the next recorded success for the same tool. Use /lxrecoveries help."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPatchModeAudit · 补丁非正文变更核查",
+    "description": "从 Git 补丁中提取文件模式、符号链接、子模块、改名和二进制变化，避免只读正文。 输入 /lxmodes help 查看用法。"
+  }
+}

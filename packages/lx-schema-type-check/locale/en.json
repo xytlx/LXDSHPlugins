@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSchemaTypeCheck · Tool schema compatibility",
+    "description": "Find tool parameters that may lose type information in DSH PTC. Use /lxschema help."
+  }
+}

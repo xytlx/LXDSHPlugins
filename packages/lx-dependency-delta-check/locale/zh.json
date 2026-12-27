@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDependencyDeltaCheck · 依赖与脚本变更审阅",
+    "description": "对照两版 package.json，分辨依赖增删、分组迁移、来源类型和脚本变动，隐藏命令与地址。 输入 /lxmanifest help 查看用法。"
+  }
+}

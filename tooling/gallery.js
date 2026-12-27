@@ -2,7 +2,7 @@ const list = JSON.parse(document.getElementById('data').textContent)
 const $ = (s) => document.querySelector(s)
 const key = 'LXDSHPlugins.catalog.language'
 const root = 'https://github.com/xytlx/LXDSHPlugins'
-const base = root + '/releases/download/v0.3.0/'
+const base = root + '/releases/download/v0.4.0/'
 let lang = 0
 try {
   lang = localStorage.getItem(key) === 'zh-CN' ? 1 : 0
@@ -24,6 +24,12 @@ const topics = [
   ['Jobs & collaboration', '任务与协作'],
   ['Usage & performance', '用量与性能'],
   ['Git & translation', 'Git 与双语交付'],
+  ['Tools and data', '工具与能力'],
+  ['Documents and rendering', '文档与渲染'],
+  ['Skill packs', '技能包'],
+  ['Workflows and automation', '工作流与自动化'],
+  ['Git and code review', 'Git 与代码评审'],
+  ['Dashboards', '仪表盘'],
 ]
 const resetFilters = () => {
   input.value = ''
@@ -84,7 +90,7 @@ function renderList() {
         .join(' ')
         .toLowerCase()
       if (
-        (recent.checked && p.round !== 2) ||
+        (recent.checked && p.round !== 3) ||
         p.category !== group ||
         !words.every((w) => txt.includes(w))
       )
@@ -174,7 +180,7 @@ function render() {
   $('#download').textContent = t('Download .tgz', '下载 .tgz')
   link($('#download'), base + p.name)
   $('#manual').textContent = t('Full guide ↗', '完整说明 ↗')
-  link($('#manual'), root + '/blob/v0.3.0/packages/' + p.id + '/README.md')
+  link($('#manual'), root + '/blob/v0.4.0/packages/' + p.id + '/README.md')
   $('code').textContent = '/' + p.command + ' help'
   $('#copy').textContent = t('Copy command', '复制命令')
   capture()
@@ -236,7 +242,7 @@ function draw() {
     '未找到插件。请改用命令或较短的关键词。',
   )
   $('#jump').textContent = t('Go to plugin details', '跳至插件详情')
-  $('#added').textContent = t('Round 2', '第二轮')
+  $('#added').textContent = t('Round 3', '第三轮')
   filter.setAttribute('aria-label', t('Category', '分类'))
   const selectedGroup = filter.value || 'all'
   filter.replaceChildren(

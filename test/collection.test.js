@@ -7,7 +7,7 @@ import { artifact } from '../tooling/web-dock.js'
 const file = (p) => new URL('../' + p, import.meta.url)
 const read = async (p) => readFile(file(p), 'utf8')
 test('one command and one independently installable package per catalog entry', async () => {
-  assert.equal(panels.length, 60)
+  assert.equal(panels.length, 100)
   const ids = panels.map((d) => d.id)
   assert.deepEqual((await readdir(file('packages/'))).sort(), ids.sort())
   for (const field of ['command', 'id', 'identity', 'path', 'tool']) {
@@ -18,8 +18,7 @@ test('one command and one independently installable package per catalog entry', 
     const base = 'packages/' + d.id + '/'
     const pkg = JSON.parse(await read(base + 'package.json'))
     assert.equal(pkg.name, d.id)
-    assert.equal(pkg.version, '0.3.0')
-    assert.equal(pkg.version, JSON.parse(await read('package.json')).version)
+    assert.equal(pkg.version, d.version === '0.4.0' ? '0.4.0' : '0.3.0')
     assert.equal(pkg.engines.dsh, '0.3.0-rc.5 || 0.4.0-rc.1')
     assert.equal(pkg.license, 'MIT')
     assert.equal(pkg.dependencies, undefined)
@@ -41,10 +40,10 @@ test('the public guide, release links and screenshots cover all packages', async
   const cn = await read('README.zh-CN.md')
   for (const d of panels) {
     const link =
-      'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/' +
+      'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/' +
       d.id +
       '-' +
-      '0.3.0' +
+      (d.version === '0.4.0' ? '0.4.0' : '0.3.0') +
       '.tgz'
     assert.ok(index.includes(link) && index.includes('/' + d.command + ' help'))
     assert.ok(cn.includes(link) && cn.includes('/' + d.command + ' help'))
@@ -82,7 +81,7 @@ test('each plugin declares working local storefront images outside its install p
     assert.ok(!pkg.files.includes('assets/market.png'))
     icons.add(png.toString('base64'))
   }
-  assert.equal(icons.size, 60)
+  assert.equal(icons.size, 100)
 })
 
 test('offline guide offers a native dialog for natural-size screenshots and illustrated input help', async () => {

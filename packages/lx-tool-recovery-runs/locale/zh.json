@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXToolRecoveryRuns · 工具故障恢复看板",
+    "description": "按工具梳理连续失败、后续首次成功和仍未见成功的区间，给出可回查的事件号。 输入 /lxrecoveries help 查看用法。"
+  }
+}

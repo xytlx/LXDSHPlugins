@@ -1,6 +1,6 @@
 # LXDeliveryTrail · Presented file history / 交付文件回溯
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-delivery-trail-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-delivery-trail/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-delivery-trail-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-delivery-trail/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

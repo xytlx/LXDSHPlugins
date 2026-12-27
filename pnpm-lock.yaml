@@ -8,7 +8,17 @@ importers:
 
   .: {}
 
+  packages/lx-acceptance-links: {}
+
   packages/lx-approval-span: {}
+
+  packages/lx-batch-slot-plan: {}
+
+  packages/lx-bookmark-field-check: {}
+
+  packages/lx-branch-edit-overlap: {}
+
+  packages/lx-branch-retention: {}
 
   packages/lx-bundle-envelope: {}
 
@@ -18,11 +28,17 @@ importers:
 
   packages/lx-cache-turnpoints: {}
 
+  packages/lx-call-pair-audit: {}
+
   packages/lx-call-refrain: {}
 
   packages/lx-cell-cache-lens: {}
 
+  packages/lx-cell-line-view: {}
+
   packages/lx-clause-buoy: {}
+
+  packages/lx-column-dictionary-kit: {}
 
   packages/lx-compact-yield: {}
 
@@ -36,15 +52,25 @@ importers:
 
   packages/lx-deck-disclosure: {}
 
+  packages/lx-decode-rate-trend: {}
+
   packages/lx-deliverable-stamp: {}
 
   packages/lx-delivery-trail: {}
+
+  packages/lx-dependency-delta-check: {}
 
   packages/lx-encoding-scout: {}
 
   packages/lx-exemption-shelf: {}
 
   packages/lx-export-text-check: {}
+
+  packages/lx-flat-path-clashes: {}
+
+  packages/lx-footnote-sequence-map: {}
+
+  packages/lx-heading-link-map: {}
 
   packages/lx-host-bearing: {}
 
@@ -60,11 +86,19 @@ importers:
 
   packages/lx-job-departure: {}
 
+  packages/lx-join-row-budget: {}
+
+  packages/lx-json-field-shifts: {}
+
   packages/lx-line-treaty: {}
 
   packages/lx-link-caliper: {}
 
   packages/lx-locale-stitch: {}
+
+  packages/lx-markdown-paste-grid: {}
+
+  packages/lx-markup-loss-check: {}
 
   packages/lx-math-span-audit: {}
 
@@ -78,35 +112,79 @@ importers:
 
   packages/lx-page-gutter-lens: {}
 
+  packages/lx-patch-mode-audit: {}
+
   packages/lx-patch-recross: {}
 
   packages/lx-profile-roster: {}
 
   packages/lx-quote-bearing: {}
 
+  packages/lx-quote-evidence-kit: {}
+
+  packages/lx-reasoning-share: {}
+
+  packages/lx-record-batch-cuts: {}
+
+  packages/lx-reminder-outcome-trace: {}
+
+  packages/lx-reply-wait-chart: {}
+
+  packages/lx-repro-case-kit: {}
+
+  packages/lx-result-cutoffs: {}
+
   packages/lx-retry-intervals: {}
+
+  packages/lx-review-coverage-map: {}
+
+  packages/lx-review-line-map: {}
+
+  packages/lx-review-load-chart: {}
+
+  packages/lx-revision-residue: {}
 
   packages/lx-root-clearance: {}
 
   packages/lx-root-nest-lens: {}
 
+  packages/lx-run-input-gates: {}
+
   packages/lx-schedule-gaps: {}
+
+  packages/lx-schedule-model-trace: {}
+
+  packages/lx-schedule-status-board: {}
+
+  packages/lx-schema-type-check: {}
 
   packages/lx-session-seams: {}
 
+  packages/lx-shared-time-window: {}
+
   packages/lx-sheet-epoch-lens: {}
+
+  packages/lx-skill-catalog-weight: {}
 
   packages/lx-skill-cue-shelf: {}
 
   packages/lx-skill-packing-list: {}
 
+  packages/lx-skill-transfer-audit: {}
+
   packages/lx-slash-prompt-lens: {}
 
   packages/lx-slide-concordance: {}
 
+  packages/lx-slide-edge-audit: {}
+
   packages/lx-snapshot-weight: {}
 
   packages/lx-stage-edges: {}
+
+  packages/lx-start-window-clashes: {}
+
+  packages/lx-suite-outcome-diff: {}
 
   packages/lx-table-intake: {}
 
@@ -119,6 +197,8 @@ importers:
   packages/lx-tool-latency-log: {}
 
   packages/lx-tool-presence-check: {}
+
+  packages/lx-tool-recovery-runs: {}
 
   packages/lx-tool-spelling: {}
 

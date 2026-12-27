@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBranchRetention · Branch retention review",
+    "description": "Review branch retention reasons before removing a worktree or branch. Use /lxbranches help."
+  }
+}

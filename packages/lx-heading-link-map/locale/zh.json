@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXHeadingLinkMap · 文档目录与锚点修正",
+    "description": "生成可复制的 Markdown 分级目录，逐条核对本文锚点，列出重名标题和失效跳转。 输入 /lxoutline help 查看用法。"
+  }
+}

@@ -1,6 +1,6 @@
 # LXToolSpelling · Tool spelling suggestions / 工具名纠错建议
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-tool-spelling-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-spelling/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-tool-spelling-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-spelling/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
