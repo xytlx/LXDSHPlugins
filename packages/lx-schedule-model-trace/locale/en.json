@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScheduleModelTrace · Scheduled model trace",
+    "description": "Compare recorded model names with the model expected after scheduled deliveries. Use /lxscheduledmodel help."
+  }
+}

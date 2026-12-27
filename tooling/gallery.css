@@ -296,6 +296,7 @@ figcaption {
   place-items: center;
   background: var(--stage);
   padding: clamp(16px, 2.3vw, 32px);
+  padding-top: clamp(30px, 2.3vw, 32px);
   border-radius: 12px;
 }
 #preview {
@@ -505,8 +506,9 @@ footer {
 }
 #zoom-tip {
   position: absolute;
-  right: 4px;
-  bottom: 4px;
+  right: 0;
+  bottom: calc(100% + 4px);
+  line-height: 16px;
   background: #12483f;
   color: white;
   font-size: 13px;

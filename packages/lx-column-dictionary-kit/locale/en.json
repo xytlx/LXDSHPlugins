@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXColumnDictionaryKit · Column dictionary kit",
+    "description": "Generate a reusable column dictionary and find records that violate it. Use /lxcolumns help."
+  }
+}

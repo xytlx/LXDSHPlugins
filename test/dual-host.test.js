@@ -12,16 +12,22 @@ test('publish a single build for the two verified prereleases, including every H
   const issues = []
   for (const p of panels) {
     const pkg = JSON.parse(await read('packages/' + p.id + '/package.json'))
-    if (pkg.engines.dsh !== hosts || pkg.version !== '0.3.0' ||
-        !Object.entries(pkg.peerDependencies).every(([name, range]) =>
-          !name.startsWith('@deepseek-ai/') || range === hosts))
+    if (
+      pkg.engines.dsh !== hosts ||
+      pkg.version !== (p.version === '0.4.0' ? '0.4.0' : '0.3.0') ||
+      !Object.entries(pkg.peerDependencies).every(
+        ([name, range]) => !name.startsWith('@deepseek-ai/') || range === hosts,
+      )
+    )
       issues.push(p.id)
   }
   assert.deepEqual(issues, [])
 })
 test('front-end jobs are excluded until explicitly moved into the background', async () => {
   const candidate = { id: 'local', owner: 'mine', status: 'running', startedAt: 1, attached: true }
-  const run = jobs({ ctx: { jobs: { list: () => [candidate, { ...candidate, owner: 'other', id: 'hidden' }] } } })
+  const run = jobs({
+    ctx: { jobs: { list: () => [candidate, { ...candidate, owner: 'other', id: 'hidden' }] } },
+  })
   const req = { agent: { id: 'mine' } }
   const hidden = await run(req)
   assert.match(hidden.head[0], /No jobs/)
@@ -37,7 +43,8 @@ test('front-end jobs are excluded until explicitly moved into the background', a
 for (const when of ['resolve', 'list']) {
   test('skill metadata is withheld on a host change during ' + when, async () => {
     const agent = { session: {} }
-    let remote, calls = 0
+    let remote,
+      calls = 0
     const ctx = {
       workingDirectory: {
         host: () => remote,
@@ -61,7 +68,8 @@ for (const when of ['resolve', 'list']) {
 }
 test('only the current local root can be used, never the historical cwd or a remote fallback', async () => {
   const session = { header: { cwd: '/original' } }
-  let current = '/active', remote
+  let current = '/active',
+    remote
   const seen = []
   const ctx = {
     workingDirectory: { get: () => current, host: () => remote },
@@ -86,6 +94,9 @@ test('only the current local root can be used, never the historical cwd or a rem
   remote = { id: 'remote', cwd: '/active' }
   await assert.rejects(workspace(ctx, exec).info('f'), /Check failed/)
   remote = undefined
-  await assert.rejects(workspace(ctx, { ...exec, host: { id: 'unknown' } }).info('f'), /Check failed/)
+  await assert.rejects(
+    workspace(ctx, { ...exec, host: { id: 'unknown' } }).info('f'),
+    /Check failed/,
+  )
   assert.equal(seen.length, count)
 })

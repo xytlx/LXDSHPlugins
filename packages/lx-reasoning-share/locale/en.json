@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReasoningShare · Reasoning token share",
+    "description": "Compare reasoning tokens with recorded output and separate zero, missing and inconsistent usage. Use /lxreasoning help."
+  }
+}

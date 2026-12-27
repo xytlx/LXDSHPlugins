@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMarkdownPasteGrid · 表格粘贴保真转换",
+    "description": "从指定 Markdown 表格生成可复制 TSV，识别转义、代码区、换行和可能被电子表格执行的前缀。 输入 /lxpaste help 查看用法。"
+  }
+}

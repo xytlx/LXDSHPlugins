@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBranchEditOverlap · 分支改动交集",
+    "description": "在同一基准的两份 Git 补丁中找出重叠原行和同位插入，区分仅同文件与真正交叠。 输入 /lxintersect help 查看用法。"
+  }
+}

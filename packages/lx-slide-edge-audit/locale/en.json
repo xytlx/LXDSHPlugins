@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSlideEdgeAudit · Slide boundary checks",
+    "description": "Find off-slide and partially clipped objects using saved presentation geometry. Use /lxedges help."
+  }
+}

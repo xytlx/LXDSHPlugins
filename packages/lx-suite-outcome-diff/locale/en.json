@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSuiteOutcomeDiff · Test run comparison",
+    "description": "Compare JUnit outcomes by suite, class and case and review regressions before rerunning tests. Use /lxtestdiff help."
+  }
+}

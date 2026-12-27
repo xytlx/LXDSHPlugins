@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReviewCoverageMap · Review ownership map",
+    "description": "Map changed files to the last matching local ownership rule and flag uncertain cases. Use /lxowners help."
+  }
+}

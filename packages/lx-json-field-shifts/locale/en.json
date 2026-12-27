@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXJsonFieldShifts · Response shape changes",
+    "description": "Compare nested field presence, nulls and types without echoing data values. Use /lxfields help."
+  }
+}

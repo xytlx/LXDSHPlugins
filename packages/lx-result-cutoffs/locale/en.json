@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXResultCutoffs · Truncated tool results",
+    "description": "Separate explicit truncation, pending pages and text hints in local tool results. Use /lxcutoffs help."
+  }
+}

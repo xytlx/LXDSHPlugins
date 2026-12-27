@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXAcceptanceLinks · Acceptance traceability",
+    "description": "Trace each requirement to test evidence and isolate missing, failed or skipped coverage. Use /lxaccept help."
+  }
+}

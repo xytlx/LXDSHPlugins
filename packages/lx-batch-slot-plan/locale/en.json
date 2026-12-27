@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBatchSlotPlan · Parallel batch planner",
+    "description": "Plan parallel work while keeping jobs with a shared resource apart. Use /lxslots help."
+  }
+}

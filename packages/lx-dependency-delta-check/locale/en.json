@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDependencyDeltaCheck · Manifest review",
+    "description": "Inspect changed dependency groups, sources and lifecycle scripts without printing commands or URLs. Use /lxmanifest help."
+  }
+}

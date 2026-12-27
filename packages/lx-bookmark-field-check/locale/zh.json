@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBookmarkFieldCheck · Word 交叉引用核查",
+    "description": "核对 Word 内部书签、跳转和 REF 类域，定位失效目标、重复书签和无法确定的字段。 输入 /lxbookmarks help 查看用法。"
+  }
+}

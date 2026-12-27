@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDecodeRateTrend · 生成速度趋势看板",
+    "description": "按会话步骤呈现输出速率走势与加权均值，分开缺失数据和含重试样本，点选查看时间范围。 输入 /lxrates help 查看用法。"
+  }
+}

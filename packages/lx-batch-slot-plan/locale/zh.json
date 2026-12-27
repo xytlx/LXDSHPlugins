@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBatchSlotPlan · 并行批次排程",
+    "description": "根据清单中的时长和互斥资源安排并发批次，列出各通道顺序、峰值与估计完成时间。 输入 /lxslots help 查看用法。"
+  }
+}

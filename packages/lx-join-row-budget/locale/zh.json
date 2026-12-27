@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXJoinRowBudget · 双表关联行数预演",
+    "description": "预估两张分隔表按指定列关联后的行数、未匹配数和多对多膨胀，标出影响最大的行。 输入 /lxjoin help 查看用法。"
+  }
+}

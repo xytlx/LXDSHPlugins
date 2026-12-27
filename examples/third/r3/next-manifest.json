@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "mini": "1.0.1"
+  },
+  "dependencies": {
+    "parser": "git+https://example.invalid/demo"
+  },
+  "scripts": {
+    "verify": "updated",
+    "build": "private"
+  }
+}

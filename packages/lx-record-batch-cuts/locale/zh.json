@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRecordBatchCuts · JSONL 按字节分批",
+    "description": "按 UTF-8 原始字节数给出完整记录的分批区间，单列空行、错误 JSON 和超限行。 输入 /lxbatches help 查看用法。"
+  }
+}

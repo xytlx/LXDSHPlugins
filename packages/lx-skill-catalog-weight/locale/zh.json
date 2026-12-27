@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillCatalogWeight · 技能目录负担分析包",
+    "description": "提供目录精简技能，配套统计当前可见技能名和描述的字节量，按提供方给出占比和大项。 输入 /lxskillsize help 查看用法。"
+  }
+}

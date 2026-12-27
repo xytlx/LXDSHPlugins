@@ -1,6 +1,6 @@
 # LXCacheTurnpoints · Cache hit drops / 缓存命中突降定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-cache-turnpoints-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-cache-turnpoints/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-cache-turnpoints-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-cache-turnpoints/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

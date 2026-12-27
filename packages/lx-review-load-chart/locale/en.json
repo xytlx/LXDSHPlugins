@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReviewLoadChart · Review change volume",
+    "description": "Break down added and deleted lines by file and folder to focus the review. Use /lxchurn help."
+  }
+}

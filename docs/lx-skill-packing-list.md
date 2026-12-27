@@ -1,6 +1,6 @@
 # LXSkillPackingList · Skill package check / 技能包完整性检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-skill-packing-list-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-skill-packing-list/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-skill-packing-list-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-skill-packing-list/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

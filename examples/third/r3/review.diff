@@ -1,0 +1,36 @@
+diff --git a/src/main.js b/src/main.js
+index 64134aa..4201bbc 100644
+--- a/src/main.js
++++ b/src/main.js
+@@ -1,6 +1,8 @@
+ intro
+ heading
++explanation
+ samples
+ example
+-before
++after
++evidence
+ end
+diff --git a/docs/intro.md b/docs/intro.md
+--- a/docs/intro.md
++++ b/docs/intro.md
+@@ -1 +1,2 @@
+ title
++paragraph
+diff --git a/check.sh b/check.sh
+old mode 100644
+new mode 100755
+diff --git a/guide-old.md b/guide.md
+similarity index 100%
+rename from guide-old.md
+rename to guide.md
+diff --git a/logo.png b/logo.png
+Binary files a/logo.png and b/logo.png differ
+diff --git a/alias b/alias
+new file mode 120000
+index 0000000..e9d2c21
+--- /dev/null
++++ b/alias
+@@ -0,0 +1 @@
++guide.md

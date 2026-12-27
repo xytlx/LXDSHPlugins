@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReviewCoverageMap · 评审责任覆盖核对",
+    "description": "用本地 CODEOWNERS 的受支持规则映射本次差异，给出最后命中规则、未覆盖文件与需人工判断的模式。 输入 /lxowners help 查看用法。"
+  }
+}

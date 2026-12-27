@@ -1,6 +1,6 @@
 # LXSessionSeams · Session log check / 会话日志连续性检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-session-seams-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-session-seams/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-session-seams-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-session-seams/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

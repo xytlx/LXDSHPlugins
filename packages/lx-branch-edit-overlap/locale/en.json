@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBranchEditOverlap · Branch edit overlap",
+    "description": "Compare changed original lines and insertion points between two branches. Use /lxintersect help."
+  }
+}

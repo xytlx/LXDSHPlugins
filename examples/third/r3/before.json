@@ -1,0 +1,58 @@
+[
+  {
+    "id": 0,
+    "meta": {
+      "tag": "S0"
+    },
+    "quality": true
+  },
+  {
+    "id": 1,
+    "meta": {
+      "tag": "S1"
+    },
+    "quality": true
+  },
+  {
+    "id": 2,
+    "meta": {
+      "tag": "S2"
+    },
+    "quality": true
+  },
+  {
+    "id": 3,
+    "meta": {
+      "tag": "S3"
+    },
+    "quality": true
+  },
+  {
+    "id": 4,
+    "meta": {
+      "tag": "S4"
+    },
+    "quality": true
+  },
+  {
+    "id": 5,
+    "meta": {
+      "tag": "S5"
+    },
+    "quality": true
+  },
+  {
+    "id": 6,
+    "meta": {
+      "tag": "S6"
+    },
+    "quality": true
+  },
+  {
+    "id": 7,
+    "meta": {
+      "tag": "S7"
+    },
+    "quality": true
+  }
+]

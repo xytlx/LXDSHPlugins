@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReviewLineMap · 评审行号迁移",
+    "description": "按统一补丁将旧文件行号映射到新位置，标出被删除、重命名或需要重新定位的评论。 输入 /lxlinemap help 查看用法。"
+  }
+}

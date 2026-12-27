@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCallPairAudit · Tool call pairing",
+    "description": "Locate missing, duplicate and out-of-order call receipts without showing their contents. Use /lxcallpairs help."
+  }
+}

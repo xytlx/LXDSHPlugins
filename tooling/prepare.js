@@ -8,6 +8,10 @@ const read = (path) => readFile(repo(path), 'utf8')
 const json = (value) => JSON.stringify(value, null, 2) + '\n'
 import release from '../package.json' with { type: 'json' }
 const version = '0.3.0-rc.5 || 0.4.0-rc.1'
+export function packageVersion(p) {
+  // The first 60 remain available as the original, independently versioned builds.
+  return p.version === '0.4.0' ? release.version : '0.3.0'
+}
 export async function make(panel) {
   const id = panel.id
   if (!/^lx-[a-z0-9-]+$/.test(id)) throw Error('Invalid package id')
@@ -46,7 +50,7 @@ export async function make(panel) {
   if (panel.timeUtility) peers['@deepseek-ai/dsh-util-time'] = version
   const meta = {
     name: id,
-    version: release.version,
+    version: packageVersion(panel),
     type: 'module',
     description: panel.intro[0],
     author: 'xytlx',
@@ -128,7 +132,7 @@ function manual(p) {
     '1. On Windows with DSH **0.3.0-rc.5** or **0.4.0-rc.1**, keep the downloaded \x60' +
       p.id +
       '-' +
-      release.version +
+      packageVersion(p) +
       '.tgz\x60 intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.',
     '2. In a local project, send \x60' +
       c +
@@ -184,7 +188,7 @@ function manual(p) {
     '1. 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。保留原始 \x60' +
       p.id +
       '-' +
-      release.version +
+      packageVersion(p) +
       '.tgz\x60。在插件页用绝对路径安装第三方插件并启用，按提示重启。',
     '2. 打开本地项目，发送 \x60' +
       c +

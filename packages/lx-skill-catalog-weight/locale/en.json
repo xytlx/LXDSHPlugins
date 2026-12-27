@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillCatalogWeight · Skill catalog sizing",
+    "description": "Measure UTF-8 description bytes by skill provider and invocation visibility. Use /lxskillsize help."
+  }
+}

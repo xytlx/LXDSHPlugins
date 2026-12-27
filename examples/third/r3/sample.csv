@@ -1,0 +1,4 @@
+station,reading,reviewed
+001,20.3,true
+002,15.8,false
+003,,false

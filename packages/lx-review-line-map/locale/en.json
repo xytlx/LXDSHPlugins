@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReviewLineMap · Review line mapping",
+    "description": "Map review comments from old file lines to new locations in a saved patch. Use /lxlinemap help."
+  }
+}

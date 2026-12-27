@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXQuoteEvidenceKit · Quotation evidence kit",
+    "description": "Check quotations against declared source lines and separate whitespace changes from mismatches. Use /lxcitations help."
+  }
+}

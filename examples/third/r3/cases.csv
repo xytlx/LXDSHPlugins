@@ -1,0 +1,6 @@
+id,requirement,status
+T1,R1,pass
+T2,R2,fail
+T3,R3,skip
+T5,R5,pass
+T6,R6,pass

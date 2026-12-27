@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRunInputGates · 运行前置条件清单",
+    "description": "按清单核对项目内输入文件是否可读、非空以及是否包含要求的标记，输出逐项放行依据。 输入 /lxprecheck help 查看用法。"
+  }
+}

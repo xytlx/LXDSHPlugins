@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCallPairAudit · 工具调用配对诊断",
+    "description": "配对当前会话内的调用与回执，指出空标识、重复、缺失和先后顺序异常，区分窗口边缘。 输入 /lxcallpairs help 查看用法。"
+  }
+}

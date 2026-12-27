@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRecordBatchCuts · JSONL batch boundaries",
+    "description": "Find byte-exact batches in UTF-8 JSON Lines and isolate unusable records. Use /lxbatches help."
+  }
+}

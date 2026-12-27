@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillTransferAudit · Skill migration review",
+    "description": "Review a skill migration for changed invocation controls, removed sections and resource links. Use /lxskillmove help."
+  }
+}

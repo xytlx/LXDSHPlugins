@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXFootnoteSequenceMap · 脚注引用重排",
+    "description": "沿正文首次引用排序脚注并生成预览，检查缺项、重名和未用脚注，不改代码示例。 输入 /lxfootnotes help 查看用法。"
+  }
+}

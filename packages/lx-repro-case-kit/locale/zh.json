@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReproCaseKit · 问题复现材料包",
+    "description": "提供故障复现技能，按环境条件比较多次测试，定位相同条件下结果不一的记录与仅改变单项的对照组。 输入 /lxrepro help 查看用法。"
+  }
+}

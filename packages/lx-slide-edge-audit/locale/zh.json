@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSlideEdgeAudit · 幻灯片越界检查",
+    "description": "按页面尺寸与对象坐标定位越界及完全离开画布的对象，对无法可靠推断的变换单独计数。 输入 /lxedges help 查看用法。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXResultCutoffs · 工具输出截断追踪",
+    "description": "区分结果中的截断标志、分页剩余量和文本提示，定位本会话需要续查的调用，不展示内容。 输入 /lxcutoffs help 查看用法。"
+  }
+}

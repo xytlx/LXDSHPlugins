@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXBranchRetention · 分支清理前核对",
+    "description": "检查 Git 分支清单的上游、领先落后、当前分支和工作树占用，逐项给出保留依据。 输入 /lxbranches help 查看用法。"
+  }
+}

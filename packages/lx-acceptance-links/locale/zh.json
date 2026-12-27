@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXAcceptanceLinks · 验收用例追溯包",
+    "description": "提供需求到测试的追溯技能，配套检查验收表的孤立需求、无主用例与缺失结果。 输入 /lxaccept help 查看用法。"
+  }
+}

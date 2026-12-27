@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCellLineView · Excel 多行单元格展开",
+    "description": "按工作表展开被预览压平的单元格，保留实际换行、空行与坐标，区分共享文本与内联文本。 输入 /lxcelllines help 查看用法。"
+  }
+}

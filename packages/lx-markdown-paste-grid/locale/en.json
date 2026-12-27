@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMarkdownPasteGrid · Markdown table to TSV",
+    "description": "Copy one Markdown table as plain tab-separated text with formula guards. Use /lxpaste help."
+  }
+}
