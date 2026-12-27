@@ -1,6 +1,6 @@
 # LXQuoteBearing · Quotation locator / 原话回查定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-quote-bearing-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-quote-bearing/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-quote-bearing-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-quote-bearing/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

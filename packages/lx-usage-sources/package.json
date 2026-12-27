@@ -1,6 +1,6 @@
 {
   "name": "lx-usage-sources",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "Reconcile known input and output counts across replies, summaries and other recorded requests.",
   "author": "xytlx",
@@ -11,7 +11,7 @@
     "lxusageparts"
   ],
   "engines": {
-    "dsh": "0.3.0-rc.5"
+    "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
   },
   "exports": {
     ".": "./src/index.js",
@@ -49,7 +49,7 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5 || 0.4.0-rc.1",
     "zod": "^4.0.0"
   },
   "peerDependenciesMeta": {

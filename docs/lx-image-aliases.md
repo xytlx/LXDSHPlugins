@@ -1,6 +1,6 @@
 # LXImageAliases · Reference image migration / 引用式图片迁移
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-image-aliases-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-aliases/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-image-aliases-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-aliases/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

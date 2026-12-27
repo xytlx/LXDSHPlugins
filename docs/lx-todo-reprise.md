@@ -1,6 +1,6 @@
 # LXTodoReprise · Unfinished task changes / 待办断点比对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-todo-reprise-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-todo-reprise/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-todo-reprise-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-todo-reprise/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

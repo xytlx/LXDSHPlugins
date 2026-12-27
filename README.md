@@ -1,12 +1,14 @@
 # LXDSHPlugins
 
-[简体中文](#简体中文) · [All downloads](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.2.0) · [Offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/LXDSHPlugins.html) · [Checksums](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/SHA256SUMS.txt) · [Test notes](docs/testing.md)
+[简体中文](#简体中文) · [All downloads](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.3.0) · [Offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/LXDSHPlugins.html) · [Checksums](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/SHA256SUMS.txt) · [Test notes](docs/testing.md)
 
-**60 independent plugins for DeepSeek Harness Web on Windows.** Choose a task in the table, open its screenshots, then download that plugin’s `.tgz`. Collection v0.2.0 targets **DSH 0.3.0-rc.5**. This is a community project by xytlx.
+**60 independent plugins for DeepSeek Harness Web on Windows.** Choose a task in the table, open its screenshots, then download that plugin’s `.tgz`. Collection v0.3.0 supports **DSH 0.3.0-rc.5** and **0.4.0-rc.1**. This is a community project by xytlx.
 
-1. Keep the archive intact in a stable folder on the computer running DSH. Verify its SHA-256 against the [release list](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/SHA256SUMS.txt).
+1. Keep the archive intact in a stable folder on the computer running DSH. Verify its SHA-256 against the [release list](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/SHA256SUMS.txt).
 2. In the Plugins page, install a third-party plugin from the archive’s absolute path, enable it, and restart the profile if requested.
 3. In a local project, send the command from the table. A panel will open above the composer. Choose **简体中文** or **English** there. English is the initial language.
+
+**Already using these plugins?** Keep your current archive and a backup of the old DSH profile. Update each plugin you use to its matching **0.3.0** file while on DSH **0.3.0-rc.5**, or install the new file on **0.4.0-rc.1**. Do not bypass a version warning. If an earlier Host refuses migrated history, use its pre-upgrade backup. [How to update](docs/upgrade.md)
 
 **Try the reader.** With this source folder open as the local project, send `/lxread open examples/long-line.json`, then `/lxread next`. The second segment begins with 🧭 and reaches the end of the [sample file](examples/long-line.json).
 
@@ -14,122 +16,124 @@
 
 ## 简体中文
 
+已安装旧包时，请先[查看升级及回退步骤](docs/upgrade.md#简体中文)。
+
 [按实际问题选择插件及查看常见问题](README.zh-CN.md)
 
-**20 款插件各自安装，按需下载。** 适用于 Windows 的 DSH Web **0.3.0-rc.5**。点击插件名称查看中英文简介与实装截图，点击右侧 `.tgz` 获取该插件。也可以[下载离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/LXDSHPlugins.html)，双击打开后选择「简体中文」。
+**60 款插件各自安装，按需下载。** 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。点击插件名称查看中英文简介与实装截图，点击右侧 `.tgz` 获取该插件。也可以[下载离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/LXDSHPlugins.html)，双击打开后选择「简体中文」。
 
-1. 下载需要的 `.tgz`，放在运行 DSH 的电脑上，保留原包。可用 PowerShell 的 `Get-FileHash` 与[校验清单](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/SHA256SUMS.txt)核对。
+1. 下载需要的 `.tgz`，放在运行 DSH 的电脑上，保留原包。可用 PowerShell 的 `Get-FileHash` 与[校验清单](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/SHA256SUMS.txt)核对。
 2. 在插件页选择安装第三方插件，填入这个文件的绝对路径。启用后按提示重启。请保留安装文件，后续包管理操作可能需要读取它。
 3. 打开本地项目，在会话中发送表中命令。面板出现在输入框上方。首次使用为英文，点击「简体中文」可立即切换。每款插件单独记住语言偏好。
 
 例如，安装第 1 款后，将本仓库作为本地项目打开，发送 `/lxread open examples/long-line.json`，再发送 `/lxread next`。第二段应从完整的 🧭 字符开始，并读到文件结尾。
 
-[查看全部附件](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.2.0) · [查看实测范围](docs/testing.md#简体中文) · [许可与依赖](RIGHTS.md)
+[查看全部附件](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.3.0) · [查看实测范围](docs/testing.md#简体中文) · [许可与依赖](RIGHTS.md)
 
 ## Plugin index · 插件与截图
 
-The [offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/LXDSHPlugins.html) lets you filter by task and choose **New 40**. The screenshots use synthetic samples. To try a command, supply your own project files. Plugins 01–20 retain the original v0.1.0 packages. No reinstall is needed. Plugins 21–60 use v0.2.0.
+The [offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/LXDSHPlugins.html) lets you filter by task and choose **Round 2**. The screenshots use synthetic samples. To try a command, supply your own project files. All 60 plugins now ship as v0.3.0. Keep the previous installer for recovery on the previous Host.
 
-离线图文目录支持按用途筛选。勾选「新增 40」可单看第二轮。01–20 沿用原包 0.1.0，无需重装。21–60 使用 0.2.0。截图为合成样例，使用时请把示例路径换成自己的项目文件。
+离线目录支持按用途、名称和命令查找。勾选「第二轮」可只看第 21–60 款。截图使用合成样例，请替换为自己的文件路径。全部 60 款的双版本安装包均为 0.3.0。
 
 ### 01–20 · Original collection / 首批精选
 
 | # | Guide and screenshots · 说明与实装图 | Command · 打开面板 | Download · 下载 |
 |---|---|---|---|
-| 01 | <img src="docs/icons/lx-byte-selvedge.png" width="24" height="24" alt=""> [超长文本续读 · Long text reader](docs/lx-byte-selvedge.md) | `/lxread help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-byte-selvedge-0.1.0.tgz) |
-| 02 | <img src="docs/icons/lx-link-caliper.png" width="24" height="24" alt=""> [交付链接体检 · Delivery link check](docs/lx-link-caliper.md) | `/lxlinks help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-link-caliper-0.1.0.tgz) |
-| 03 | <img src="docs/icons/lx-bundle-ruler.png" width="24" height="24" alt=""> [插件升级前后核对 · Plugin change report](docs/lx-bundle-ruler.md) | `/lxbundles help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-bundle-ruler-0.1.0.tgz) |
-| 04 | <img src="docs/icons/lx-root-clearance.png" width="24" height="24" alt=""> [安装目录重叠预警 · Install folder check](docs/lx-root-clearance.md) | `/lxroots help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-root-clearance-0.1.0.tgz) |
-| 05 | <img src="docs/icons/lx-skill-packing-list.png" width="24" height="24" alt=""> [技能包完整性检查 · Skill package check](docs/lx-skill-packing-list.md) | `/lxskill help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-skill-packing-list-0.1.0.tgz) |
-| 06 | <img src="docs/icons/lx-image-request-size.png" width="24" height="24" alt=""> [图片请求体积预算 · Image request budget](docs/lx-image-request-size.md) | `/lximages help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-image-request-size-0.1.0.tgz) |
-| 07 | <img src="docs/icons/lx-table-intake.png" width="24" height="24" alt=""> [表格导入体检 · Table intake check](docs/lx-table-intake.md) | `/lxtable help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-table-intake-0.1.0.tgz) |
-| 08 | <img src="docs/icons/lx-encoding-scout.png" width="24" height="24" alt=""> [文本编码与换行诊断 · Encoding and line endings](docs/lx-encoding-scout.md) | `/lxencoding help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-encoding-scout-0.1.0.tgz) |
-| 09 | <img src="docs/icons/lx-export-text-check.png" width="24" height="24" alt=""> [导出文本保真核对 · Text fidelity check](docs/lx-export-text-check.md) | `/lxfidelity help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-export-text-check-0.1.0.tgz) |
-| 10 | <img src="docs/icons/lx-deliverable-stamp.png" width="24" height="24" alt=""> [交付文件变化核验 · File change receipt](docs/lx-deliverable-stamp.md) | `/lxreceipt help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-deliverable-stamp-0.1.0.tgz) |
-| 11 | <img src="docs/icons/lx-host-bearing.png" width="24" height="24" alt=""> [执行主机与目录核对 · Host and folder check](docs/lx-host-bearing.md) | `/lxwhere help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-host-bearing-0.1.0.tgz) |
-| 12 | <img src="docs/icons/lx-tool-presence-check.png" width="24" height="24" alt=""> [当前会话工具诊断 · Session tool lookup](docs/lx-tool-presence-check.md) | `/lxwhich help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-tool-presence-check-0.1.0.tgz) |
-| 13 | <img src="docs/icons/lx-job-departure.png" width="24" height="24" alt=""> [后台任务离场检查 · Background job check](docs/lx-job-departure.md) | `/lxjobs help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-job-departure-0.1.0.tgz) |
-| 14 | <img src="docs/icons/lx-tool-latency-log.png" width="24" height="24" alt=""> [工具耗时与失败统计 · Tool timings](docs/lx-tool-latency-log.md) | `/lxtiming help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-tool-latency-log-0.1.0.tgz) |
-| 15 | <img src="docs/icons/lx-model-route-pair.png" width="24" height="24" alt=""> [当前与默认模型核对 · Model route check](docs/lx-model-route-pair.md) | `/lxroute help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-model-route-pair-0.1.0.tgz) |
-| 16 | <img src="docs/icons/lx-cron-rehearsal.png" width="24" height="24" alt=""> [定时规则时区预演 · Schedule preview](docs/lx-cron-rehearsal.md) | `/lxcron help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-cron-rehearsal-0.1.0.tgz) |
-| 17 | <img src="docs/icons/lx-session-seams.png" width="24" height="24" alt=""> [会话日志连续性检查 · Session log check](docs/lx-session-seams.md) | `/lxlog help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-session-seams-0.1.0.tgz) |
-| 18 | <img src="docs/icons/lx-mcp-name-audit.png" width="24" height="24" alt=""> [MCP 工具重名检查 · MCP name check](docs/lx-mcp-name-audit.md) | `/lxmcp help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-mcp-name-audit-0.1.0.tgz) |
-| 19 | <img src="docs/icons/lx-context-allotment.png" width="24" height="24" alt=""> [上下文占用拆解 · Context breakdown](docs/lx-context-allotment.md) | `/lxcontext help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-context-allotment-0.1.0.tgz) |
-| 20 | <img src="docs/icons/lx-slide-concordance.png" width="24" height="24" alt=""> [幻灯片版式差异核查 · Slide layout comparison](docs/lx-slide-concordance.md) | `/lxslides help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-slide-concordance-0.1.0.tgz) |
+| 01 | <img src="docs/icons/lx-byte-selvedge.png" width="24" height="24" alt=""> [超长文本续读 · Long text reader](docs/lx-byte-selvedge.md) | `/lxread help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-byte-selvedge-0.3.0.tgz) |
+| 02 | <img src="docs/icons/lx-link-caliper.png" width="24" height="24" alt=""> [交付链接体检 · Delivery link check](docs/lx-link-caliper.md) | `/lxlinks help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-link-caliper-0.3.0.tgz) |
+| 03 | <img src="docs/icons/lx-bundle-ruler.png" width="24" height="24" alt=""> [插件升级前后核对 · Plugin change report](docs/lx-bundle-ruler.md) | `/lxbundles help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-bundle-ruler-0.3.0.tgz) |
+| 04 | <img src="docs/icons/lx-root-clearance.png" width="24" height="24" alt=""> [安装目录重叠预警 · Install folder check](docs/lx-root-clearance.md) | `/lxroots help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-root-clearance-0.3.0.tgz) |
+| 05 | <img src="docs/icons/lx-skill-packing-list.png" width="24" height="24" alt=""> [技能包完整性检查 · Skill package check](docs/lx-skill-packing-list.md) | `/lxskill help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-skill-packing-list-0.3.0.tgz) |
+| 06 | <img src="docs/icons/lx-image-request-size.png" width="24" height="24" alt=""> [图片请求体积预算 · Image request budget](docs/lx-image-request-size.md) | `/lximages help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-image-request-size-0.3.0.tgz) |
+| 07 | <img src="docs/icons/lx-table-intake.png" width="24" height="24" alt=""> [表格导入体检 · Table intake check](docs/lx-table-intake.md) | `/lxtable help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-table-intake-0.3.0.tgz) |
+| 08 | <img src="docs/icons/lx-encoding-scout.png" width="24" height="24" alt=""> [文本编码与换行诊断 · Encoding and line endings](docs/lx-encoding-scout.md) | `/lxencoding help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-encoding-scout-0.3.0.tgz) |
+| 09 | <img src="docs/icons/lx-export-text-check.png" width="24" height="24" alt=""> [导出文本保真核对 · Text fidelity check](docs/lx-export-text-check.md) | `/lxfidelity help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-export-text-check-0.3.0.tgz) |
+| 10 | <img src="docs/icons/lx-deliverable-stamp.png" width="24" height="24" alt=""> [交付文件变化核验 · File change receipt](docs/lx-deliverable-stamp.md) | `/lxreceipt help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-deliverable-stamp-0.3.0.tgz) |
+| 11 | <img src="docs/icons/lx-host-bearing.png" width="24" height="24" alt=""> [执行主机与目录核对 · Host and folder check](docs/lx-host-bearing.md) | `/lxwhere help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-host-bearing-0.3.0.tgz) |
+| 12 | <img src="docs/icons/lx-tool-presence-check.png" width="24" height="24" alt=""> [当前会话工具诊断 · Session tool lookup](docs/lx-tool-presence-check.md) | `/lxwhich help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-tool-presence-check-0.3.0.tgz) |
+| 13 | <img src="docs/icons/lx-job-departure.png" width="24" height="24" alt=""> [后台任务离场检查 · Background job check](docs/lx-job-departure.md) | `/lxjobs help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-job-departure-0.3.0.tgz) |
+| 14 | <img src="docs/icons/lx-tool-latency-log.png" width="24" height="24" alt=""> [工具耗时与失败统计 · Tool timings](docs/lx-tool-latency-log.md) | `/lxtiming help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-tool-latency-log-0.3.0.tgz) |
+| 15 | <img src="docs/icons/lx-model-route-pair.png" width="24" height="24" alt=""> [当前与默认模型核对 · Model route check](docs/lx-model-route-pair.md) | `/lxroute help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-model-route-pair-0.3.0.tgz) |
+| 16 | <img src="docs/icons/lx-cron-rehearsal.png" width="24" height="24" alt=""> [定时规则时区预演 · Schedule preview](docs/lx-cron-rehearsal.md) | `/lxcron help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-cron-rehearsal-0.3.0.tgz) |
+| 17 | <img src="docs/icons/lx-session-seams.png" width="24" height="24" alt=""> [会话日志连续性检查 · Session log check](docs/lx-session-seams.md) | `/lxlog help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-session-seams-0.3.0.tgz) |
+| 18 | <img src="docs/icons/lx-mcp-name-audit.png" width="24" height="24" alt=""> [MCP 工具重名检查 · MCP name check](docs/lx-mcp-name-audit.md) | `/lxmcp help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-mcp-name-audit-0.3.0.tgz) |
+| 19 | <img src="docs/icons/lx-context-allotment.png" width="24" height="24" alt=""> [上下文占用拆解 · Context breakdown](docs/lx-context-allotment.md) | `/lxcontext help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-context-allotment-0.3.0.tgz) |
+| 20 | <img src="docs/icons/lx-slide-concordance.png" width="24" height="24" alt=""> [幻灯片版式差异核查 · Slide layout comparison](docs/lx-slide-concordance.md) | `/lxslides help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-slide-concordance-0.3.0.tgz) |
 
 ### 21–28 · Resuming sessions & teamwork / 中断恢复与团队核对
 
 | # | Guide and screenshots · 说明与实装图 | Command · 打开面板 | Download · 下载 |
 |---|---|---|---|
-| 21 | <img src="docs/icons/lx-turn-mooring.png" width="24" height="24" alt=""> [中断回合定位 · Interrupted turns](docs/lx-turn-mooring.md) | `/lxturns help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-turn-mooring-0.2.0.tgz) |
-| 22 | <img src="docs/icons/lx-todo-reprise.png" width="24" height="24" alt=""> [待办断点比对 · Unfinished task changes](docs/lx-todo-reprise.md) | `/lxtodos help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-todo-reprise-0.2.0.tgz) |
-| 23 | <img src="docs/icons/lx-clause-buoy.png" width="24" height="24" alt=""> [压缩约束保真 · Constraint retention](docs/lx-clause-buoy.md) | `/lxclauses help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-clause-buoy-0.2.0.tgz) |
-| 24 | <img src="docs/icons/lx-quote-bearing.png" width="24" height="24" alt=""> [原话回查定位 · Quotation locator](docs/lx-quote-bearing.md) | `/lxquote help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-quote-bearing-0.2.0.tgz) |
-| 25 | <img src="docs/icons/lx-delivery-trail.png" width="24" height="24" alt=""> [交付文件回溯 · Presented file history](docs/lx-delivery-trail.md) | `/lxsent help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-delivery-trail-0.2.0.tgz) |
-| 26 | <img src="docs/icons/lx-approval-span.png" width="24" height="24" alt=""> [审批等待拆解 · Approval wait time](docs/lx-approval-span.md) | `/lxwaits help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-approval-span-0.2.0.tgz) |
-| 27 | <img src="docs/icons/lx-team-relay-ledger.png" width="24" height="24" alt=""> [团队消息送达核对 · Team delivery receipts](docs/lx-team-relay-ledger.md) | `/lxrelay help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-team-relay-ledger-0.2.0.tgz) |
-| 28 | <img src="docs/icons/lx-team-block-map.png" width="24" height="24" alt=""> [任务依赖排查 · Team task dependencies](docs/lx-team-block-map.md) | `/lxblocks help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-team-block-map-0.2.0.tgz) |
+| 21 | <img src="docs/icons/lx-turn-mooring.png" width="24" height="24" alt=""> [中断回合定位 · Interrupted turns](docs/lx-turn-mooring.md) | `/lxturns help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-turn-mooring-0.3.0.tgz) |
+| 22 | <img src="docs/icons/lx-todo-reprise.png" width="24" height="24" alt=""> [待办断点比对 · Unfinished task changes](docs/lx-todo-reprise.md) | `/lxtodos help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-todo-reprise-0.3.0.tgz) |
+| 23 | <img src="docs/icons/lx-clause-buoy.png" width="24" height="24" alt=""> [压缩约束保真 · Constraint retention](docs/lx-clause-buoy.md) | `/lxclauses help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-clause-buoy-0.3.0.tgz) |
+| 24 | <img src="docs/icons/lx-quote-bearing.png" width="24" height="24" alt=""> [原话回查定位 · Quotation locator](docs/lx-quote-bearing.md) | `/lxquote help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-quote-bearing-0.3.0.tgz) |
+| 25 | <img src="docs/icons/lx-delivery-trail.png" width="24" height="24" alt=""> [交付文件回溯 · Presented file history](docs/lx-delivery-trail.md) | `/lxsent help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-delivery-trail-0.3.0.tgz) |
+| 26 | <img src="docs/icons/lx-approval-span.png" width="24" height="24" alt=""> [审批等待拆解 · Approval wait time](docs/lx-approval-span.md) | `/lxwaits help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-approval-span-0.3.0.tgz) |
+| 27 | <img src="docs/icons/lx-team-relay-ledger.png" width="24" height="24" alt=""> [团队消息送达核对 · Team delivery receipts](docs/lx-team-relay-ledger.md) | `/lxrelay help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-team-relay-ledger-0.3.0.tgz) |
+| 28 | <img src="docs/icons/lx-team-block-map.png" width="24" height="24" alt=""> [任务依赖排查 · Team task dependencies](docs/lx-team-block-map.md) | `/lxblocks help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-team-block-map-0.3.0.tgz) |
 
 ### 29–36 · Token usage & request diagnostics / 用量、重试与压缩
 
 | # | Guide and screenshots · 说明与实装图 | Command · 打开面板 | Download · 下载 |
 |---|---|---|---|
-| 29 | <img src="docs/icons/lx-retry-intervals.png" width="24" height="24" alt=""> [模型重试时间账 · Model retry intervals](docs/lx-retry-intervals.md) | `/lxretries help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-retry-intervals-0.2.0.tgz) |
-| 30 | <img src="docs/icons/lx-compact-yield.png" width="24" height="24" alt=""> [上下文压缩复盘 · Compaction results](docs/lx-compact-yield.md) | `/lxcompacts help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-compact-yield-0.2.0.tgz) |
-| 31 | <img src="docs/icons/lx-usage-sources.png" width="24" height="24" alt=""> [用量来源对账 · Usage by source](docs/lx-usage-sources.md) | `/lxusageparts help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-usage-sources-0.2.0.tgz) |
-| 32 | <img src="docs/icons/lx-output-margin.png" width="24" height="24" alt=""> [回复长度余量 · Output headroom](docs/lx-output-margin.md) | `/lxroom help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-output-margin-0.2.0.tgz) |
-| 33 | <img src="docs/icons/lx-item-pressure.png" width="24" height="24" alt=""> [请求条目预算 · Request item budget](docs/lx-item-pressure.md) | `/lxitems help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-item-pressure-0.2.0.tgz) |
-| 34 | <img src="docs/icons/lx-cache-turnpoints.png" width="24" height="24" alt=""> [缓存命中突降定位 · Cache hit drops](docs/lx-cache-turnpoints.md) | `/lxcacheturn help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-cache-turnpoints-0.2.0.tgz) |
-| 35 | <img src="docs/icons/lx-image-eviction.png" width="24" height="24" alt=""> [历史图片卸载定位 · Offloaded image locator](docs/lx-image-eviction.md) | `/lxoffload help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-image-eviction-0.2.0.tgz) |
-| 36 | <img src="docs/icons/lx-call-refrain.png" width="24" height="24" alt=""> [重复工具序列定位 · Repeated tool sequences](docs/lx-call-refrain.md) | `/lxcycles help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-call-refrain-0.2.0.tgz) |
+| 29 | <img src="docs/icons/lx-retry-intervals.png" width="24" height="24" alt=""> [模型重试时间账 · Model retry intervals](docs/lx-retry-intervals.md) | `/lxretries help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-retry-intervals-0.3.0.tgz) |
+| 30 | <img src="docs/icons/lx-compact-yield.png" width="24" height="24" alt=""> [上下文压缩复盘 · Compaction results](docs/lx-compact-yield.md) | `/lxcompacts help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-compact-yield-0.3.0.tgz) |
+| 31 | <img src="docs/icons/lx-usage-sources.png" width="24" height="24" alt=""> [用量来源对账 · Usage by source](docs/lx-usage-sources.md) | `/lxusageparts help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-usage-sources-0.3.0.tgz) |
+| 32 | <img src="docs/icons/lx-output-margin.png" width="24" height="24" alt=""> [回复长度余量 · Output headroom](docs/lx-output-margin.md) | `/lxroom help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-output-margin-0.3.0.tgz) |
+| 33 | <img src="docs/icons/lx-item-pressure.png" width="24" height="24" alt=""> [请求条目预算 · Request item budget](docs/lx-item-pressure.md) | `/lxitems help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-item-pressure-0.3.0.tgz) |
+| 34 | <img src="docs/icons/lx-cache-turnpoints.png" width="24" height="24" alt=""> [缓存命中突降定位 · Cache hit drops](docs/lx-cache-turnpoints.md) | `/lxcacheturn help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-cache-turnpoints-0.3.0.tgz) |
+| 35 | <img src="docs/icons/lx-image-eviction.png" width="24" height="24" alt=""> [历史图片卸载定位 · Offloaded image locator](docs/lx-image-eviction.md) | `/lxoffload help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-image-eviction-0.3.0.tgz) |
+| 36 | <img src="docs/icons/lx-call-refrain.png" width="24" height="24" alt=""> [重复工具序列定位 · Repeated tool sequences](docs/lx-call-refrain.md) | `/lxcycles help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-call-refrain-0.3.0.tgz) |
 
 ### 37–44 · Skills, plugins & workspaces / 技能、插件与工作区
 
 | # | Guide and screenshots · 说明与实装图 | Command · 打开面板 | Download · 下载 |
 |---|---|---|---|
-| 37 | <img src="docs/icons/lx-slash-prompt-lens.png" width="24" height="24" alt=""> [技能误触预览 · Accidental skill triggers](docs/lx-slash-prompt-lens.md) | `/lxtriggers help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-slash-prompt-lens-0.2.0.tgz) |
-| 38 | <img src="docs/icons/lx-skill-cue-shelf.png" width="24" height="24" alt=""> [按用途找技能 · Skill finder by task](docs/lx-skill-cue-shelf.md) | `/lxfindskill help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-skill-cue-shelf-0.2.0.tgz) |
-| 39 | <img src="docs/icons/lx-tool-spelling.png" width="24" height="24" alt=""> [工具名纠错建议 · Tool spelling suggestions](docs/lx-tool-spelling.md) | `/lxspell help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-tool-spelling-0.2.0.tgz) |
-| 40 | <img src="docs/icons/lx-bundle-envelope.png" width="24" height="24" alt=""> [插件归档预检 · Plugin archive inspection](docs/lx-bundle-envelope.md) | `/lxarchive help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-bundle-envelope-0.2.0.tgz) |
-| 41 | <img src="docs/icons/lx-exemption-shelf.png" width="24" height="24" alt=""> [插件版本豁免清点 · Version exemption inventory](docs/lx-exemption-shelf.md) | `/lxexemptions help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-exemption-shelf-0.2.0.tgz) |
-| 42 | <img src="docs/icons/lx-profile-roster.png" width="24" height="24" alt=""> [配置启用清单核对 · Profile selection audit](docs/lx-profile-roster.md) | `/lxprofile help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-profile-roster-0.2.0.tgz) |
-| 43 | <img src="docs/icons/lx-schedule-gaps.png" width="24" height="24" alt=""> [定时投递缺口核对 · Scheduled delivery gaps](docs/lx-schedule-gaps.md) | `/lxgaps help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-schedule-gaps-0.2.0.tgz) |
-| 44 | <img src="docs/icons/lx-root-nest-lens.png" width="24" height="24" alt=""> [多根工作区导入预览 · Workspace folder preview](docs/lx-root-nest-lens.md) | `/lxfolders help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-root-nest-lens-0.2.0.tgz) |
+| 37 | <img src="docs/icons/lx-slash-prompt-lens.png" width="24" height="24" alt=""> [技能误触预览 · Accidental skill triggers](docs/lx-slash-prompt-lens.md) | `/lxtriggers help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-slash-prompt-lens-0.3.0.tgz) |
+| 38 | <img src="docs/icons/lx-skill-cue-shelf.png" width="24" height="24" alt=""> [按用途找技能 · Skill finder by task](docs/lx-skill-cue-shelf.md) | `/lxfindskill help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-skill-cue-shelf-0.3.0.tgz) |
+| 39 | <img src="docs/icons/lx-tool-spelling.png" width="24" height="24" alt=""> [工具名纠错建议 · Tool spelling suggestions](docs/lx-tool-spelling.md) | `/lxspell help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-tool-spelling-0.3.0.tgz) |
+| 40 | <img src="docs/icons/lx-bundle-envelope.png" width="24" height="24" alt=""> [插件归档预检 · Plugin archive inspection](docs/lx-bundle-envelope.md) | `/lxarchive help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-bundle-envelope-0.3.0.tgz) |
+| 41 | <img src="docs/icons/lx-exemption-shelf.png" width="24" height="24" alt=""> [插件版本豁免清点 · Version exemption inventory](docs/lx-exemption-shelf.md) | `/lxexemptions help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-exemption-shelf-0.3.0.tgz) |
+| 42 | <img src="docs/icons/lx-profile-roster.png" width="24" height="24" alt=""> [配置启用清单核对 · Profile selection audit](docs/lx-profile-roster.md) | `/lxprofile help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-profile-roster-0.3.0.tgz) |
+| 43 | <img src="docs/icons/lx-schedule-gaps.png" width="24" height="24" alt=""> [定时投递缺口核对 · Scheduled delivery gaps](docs/lx-schedule-gaps.md) | `/lxgaps help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-schedule-gaps-0.3.0.tgz) |
+| 44 | <img src="docs/icons/lx-root-nest-lens.png" width="24" height="24" alt=""> [多根工作区导入预览 · Workspace folder preview](docs/lx-root-nest-lens.md) | `/lxfolders help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-root-nest-lens-0.3.0.tgz) |
 
 ### 45–52 · Git review & localization / Git 协作与双语交付
 
 | # | Guide and screenshots · 说明与实装图 | Command · 打开面板 | Download · 下载 |
 |---|---|---|---|
-| 45 | <img src="docs/icons/lx-hunk-landings.png" width="24" height="24" alt=""> [补丁落点核对 · Patch position check](docs/lx-hunk-landings.md) | `/lxhunks help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-hunk-landings-0.2.0.tgz) |
-| 46 | <img src="docs/icons/lx-stage-edges.png" width="24" height="24" alt=""> [提交遗漏核对 · Staging boundary review](docs/lx-stage-edges.md) | `/lxstage help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-stage-edges-0.2.0.tgz) |
-| 47 | <img src="docs/icons/lx-conflict-seams.png" width="24" height="24" alt=""> [合并冲突分段 · Merge conflict map](docs/lx-conflict-seams.md) | `/lxconflicts help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-conflict-seams-0.2.0.tgz) |
-| 48 | <img src="docs/icons/lx-snapshot-weight.png" width="24" height="24" alt=""> [未跟踪文件体积排行 · Untracked file sizes](docs/lx-snapshot-weight.md) | `/lxweights help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-snapshot-weight-0.2.0.tgz) |
-| 49 | <img src="docs/icons/lx-line-treaty.png" width="24" height="24" alt=""> [换行规则冲突核对 · Line-ending policy conflicts](docs/lx-line-treaty.md) | `/lxeolrules help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-line-treaty-0.2.0.tgz) |
-| 50 | <img src="docs/icons/lx-worktree-bearing.png" width="24" height="24" alt=""> [工作树归属核对 · Worktree ownership](docs/lx-worktree-bearing.md) | `/lxworktrees help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-worktree-bearing-0.2.0.tgz) |
-| 51 | <img src="docs/icons/lx-patch-recross.png" width="24" height="24" alt=""> [两版补丁复核 · Patch revision review](docs/lx-patch-recross.md) | `/lxpatchsets help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-patch-recross-0.2.0.tgz) |
-| 52 | <img src="docs/icons/lx-locale-stitch.png" width="24" height="24" alt=""> [双语资源缺项核对 · Translation key parity](docs/lx-locale-stitch.md) | `/lxlocales help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-locale-stitch-0.2.0.tgz) |
+| 45 | <img src="docs/icons/lx-hunk-landings.png" width="24" height="24" alt=""> [补丁落点核对 · Patch position check](docs/lx-hunk-landings.md) | `/lxhunks help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-hunk-landings-0.3.0.tgz) |
+| 46 | <img src="docs/icons/lx-stage-edges.png" width="24" height="24" alt=""> [提交遗漏核对 · Staging boundary review](docs/lx-stage-edges.md) | `/lxstage help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-stage-edges-0.3.0.tgz) |
+| 47 | <img src="docs/icons/lx-conflict-seams.png" width="24" height="24" alt=""> [合并冲突分段 · Merge conflict map](docs/lx-conflict-seams.md) | `/lxconflicts help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-conflict-seams-0.3.0.tgz) |
+| 48 | <img src="docs/icons/lx-snapshot-weight.png" width="24" height="24" alt=""> [未跟踪文件体积排行 · Untracked file sizes](docs/lx-snapshot-weight.md) | `/lxweights help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-snapshot-weight-0.3.0.tgz) |
+| 49 | <img src="docs/icons/lx-line-treaty.png" width="24" height="24" alt=""> [换行规则冲突核对 · Line-ending policy conflicts](docs/lx-line-treaty.md) | `/lxeolrules help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-line-treaty-0.3.0.tgz) |
+| 50 | <img src="docs/icons/lx-worktree-bearing.png" width="24" height="24" alt=""> [工作树归属核对 · Worktree ownership](docs/lx-worktree-bearing.md) | `/lxworktrees help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-worktree-bearing-0.3.0.tgz) |
+| 51 | <img src="docs/icons/lx-patch-recross.png" width="24" height="24" alt=""> [两版补丁复核 · Patch revision review](docs/lx-patch-recross.md) | `/lxpatchsets help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-patch-recross-0.3.0.tgz) |
+| 52 | <img src="docs/icons/lx-locale-stitch.png" width="24" height="24" alt=""> [双语资源缺项核对 · Translation key parity](docs/lx-locale-stitch.md) | `/lxlocales help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-locale-stitch-0.3.0.tgz) |
 
 ### 53–60 · Office, Markdown & copying / 办公文件、Markdown 与复制
 
 | # | Guide and screenshots · 说明与实装图 | Command · 打开面板 | Download · 下载 |
 |---|---|---|---|
-| 53 | <img src="docs/icons/lx-page-gutter-lens.png" width="24" height="24" alt=""> [Word 页面尺寸体检 · Word page geometry](docs/lx-page-gutter-lens.md) | `/lxpagesize help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-page-gutter-lens-0.2.0.tgz) |
-| 54 | <img src="docs/icons/lx-sheet-epoch-lens.png" width="24" height="24" alt=""> [表格日期基准核验 · Spreadsheet date system](docs/lx-sheet-epoch-lens.md) | `/lxdates help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-sheet-epoch-lens-0.2.0.tgz) |
-| 55 | <img src="docs/icons/lx-cell-cache-lens.png" width="24" height="24" alt=""> [表格公式缓存核查 · Spreadsheet formula results](docs/lx-cell-cache-lens.md) | `/lxformulas help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-cell-cache-lens-0.2.0.tgz) |
-| 56 | <img src="docs/icons/lx-deck-disclosure.png" width="24" height="24" alt=""> [幻灯片隐藏内容清点 · Hidden slide content](docs/lx-deck-disclosure.md) | `/lxhidden help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-deck-disclosure-0.2.0.tgz) |
-| 57 | <img src="docs/icons/lx-office-tethers.png" width="24" height="24" alt=""> [办公文件外链与缺件 · Office link dependencies](docs/lx-office-tethers.md) | `/lxooxml help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-office-tethers-0.2.0.tgz) |
-| 58 | <img src="docs/icons/lx-math-span-audit.png" width="24" height="24" alt=""> [Markdown 公式边界 · Math delimiter review](docs/lx-math-span-audit.md) | `/lxmath help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-math-span-audit-0.2.0.tgz) |
-| 59 | <img src="docs/icons/lx-image-aliases.png" width="24" height="24" alt=""> [引用式图片迁移 · Reference image migration](docs/lx-image-aliases.md) | `/lxrefs help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-image-aliases-0.2.0.tgz) |
-| 60 | <img src="docs/icons/lx-copy-frontier.png" width="24" height="24" alt=""> [长文件复制断点定位 · Copied text boundary](docs/lx-copy-frontier.md) | `/lxcopied help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-copy-frontier-0.2.0.tgz) |
+| 53 | <img src="docs/icons/lx-page-gutter-lens.png" width="24" height="24" alt=""> [Word 页面尺寸体检 · Word page geometry](docs/lx-page-gutter-lens.md) | `/lxpagesize help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-page-gutter-lens-0.3.0.tgz) |
+| 54 | <img src="docs/icons/lx-sheet-epoch-lens.png" width="24" height="24" alt=""> [表格日期基准核验 · Spreadsheet date system](docs/lx-sheet-epoch-lens.md) | `/lxdates help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-sheet-epoch-lens-0.3.0.tgz) |
+| 55 | <img src="docs/icons/lx-cell-cache-lens.png" width="24" height="24" alt=""> [表格公式缓存核查 · Spreadsheet formula results](docs/lx-cell-cache-lens.md) | `/lxformulas help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-cell-cache-lens-0.3.0.tgz) |
+| 56 | <img src="docs/icons/lx-deck-disclosure.png" width="24" height="24" alt=""> [幻灯片隐藏内容清点 · Hidden slide content](docs/lx-deck-disclosure.md) | `/lxhidden help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-deck-disclosure-0.3.0.tgz) |
+| 57 | <img src="docs/icons/lx-office-tethers.png" width="24" height="24" alt=""> [办公文件外链与缺件 · Office link dependencies](docs/lx-office-tethers.md) | `/lxooxml help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-office-tethers-0.3.0.tgz) |
+| 58 | <img src="docs/icons/lx-math-span-audit.png" width="24" height="24" alt=""> [Markdown 公式边界 · Math delimiter review](docs/lx-math-span-audit.md) | `/lxmath help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-math-span-audit-0.3.0.tgz) |
+| 59 | <img src="docs/icons/lx-image-aliases.png" width="24" height="24" alt=""> [引用式图片迁移 · Reference image migration](docs/lx-image-aliases.md) | `/lxrefs help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-image-aliases-0.3.0.tgz) |
+| 60 | <img src="docs/icons/lx-copy-frontier.png" width="24" height="24" alt=""> [长文件复制断点定位 · Copied text boundary](docs/lx-copy-frontier.md) | `/lxcopied help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-copy-frontier-0.3.0.tgz) |
 
 ## Usage notes · 使用边界
 
 - Install individual `.tgz` files. The HTML attachment is a searchable guide. The source ZIP is for inspection and development. Each installed plugin is standalone.
 - Use trusted local projects and synthetic examples. File tools use the Host permission pipeline. A model can request installed file tools if the Host permits. Reports and file content may become part of session history or model input. Review the per-plugin guide before using sensitive material.
-- To remove a plugin, disable it on the Plugins page, uninstall it and restart if prompted. Clear saved plugin baselines first if you do not want them retained. Local preferences and previous session history may remain. To return to the original collection, remove the additions. [v0.1.0](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.1.0) remains available.
+- To remove a plugin, disable it on the Plugins page, uninstall it and restart if prompted. Clear saved plugin baselines first if you do not want them retained. Local preferences and previous session history may remain. On the old Host you can reinstall the matching [v0.2.0 archive](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.2.0). Back up your old profile before upgrading DSH. Earlier Hosts may reject data migrated by newer ones.
 - 安装文件是单款 `.tgz`。HTML 是离线说明，源码 ZIP 供检查和开发。各款均可单独安装。
 - 仅在可信本地项目使用。文件工具遵循宿主权限，允许时也可由助手调用。内容和结果可能进入会话历史或模型输入。请避开敏感文件和凭据。
-- 卸载前可先清除已保存的版本基线。在插件页停用、卸载并按提示重启。历史会话和本地偏好可能保留。如需回到首批组合，请仅移除新增项。[首版](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.1.0) 仍可下载。
+- 卸载前可先清除已保存的版本基线。在插件页停用、卸载并按提示重启。历史会话和本地偏好可能保留。旧宿主可重新安装[上一版的对应包](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.2.0)。升级 DSH 前请备份原配置。旧宿主可能无法读取新版迁移后的工作区和会话记录。
 
 ## Development · 开发验证
 

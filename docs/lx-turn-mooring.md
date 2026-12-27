@@ -1,6 +1,6 @@
 # LXTurnMooring · Interrupted turns / 中断回合定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-turn-mooring-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-turn-mooring/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-turn-mooring-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-turn-mooring/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

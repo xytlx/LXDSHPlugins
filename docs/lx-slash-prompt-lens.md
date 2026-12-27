@@ -1,6 +1,6 @@
 # LXSlashPromptLens · Accidental skill triggers / 技能误触预览
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-slash-prompt-lens-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-slash-prompt-lens/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-slash-prompt-lens-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-slash-prompt-lens/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -18,7 +18,7 @@ A slash word in a sentence matches an available skill. Another one is unknown.
 
 ![Accidental skill triggers in DSH Web](screenshots/lx-slash-prompt-lens/en.png)
 
-Preview only for the bundled 0.3.0-rc.5 gesture syntax. Uses local skill metadata, up to 5,000 entries, and one line of at most 4,096 characters. Locations count Unicode code points. A manual preview does not intercept or send the draft. DSH may retain command data. Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.
+Preview only for the bundled 0.3.0-rc.5 / 0.4.0-rc.1 gesture syntax. Uses local skill metadata, up to 5,000 entries, and one line of at most 4,096 characters. Locations count Unicode code points. A manual preview does not intercept or send the draft. DSH may retain command data. Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.
 
 ## 简体中文
 
@@ -36,6 +36,6 @@ Preview only for the bundled 0.3.0-rc.5 gesture syntax. Uses local skill metadat
 
 ![技能误触预览实装效果](screenshots/lx-slash-prompt-lens/zh-CN.png)
 
-按 0.3.0-rc.5 的手势语法预览。仅查本地目录元数据，限 5,000 项和 4,096 字符的单行草稿。列按 Unicode 码点计。不会拦截或代发草稿，宿主可能留存命令数据。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
+按 0.3.0-rc.5 / 0.4.0-rc.1 的手势语法预览。仅查本地目录元数据，限 5,000 项和 4,096 字符的单行草稿。列按 Unicode 码点计。不会拦截或代发草稿，宿主可能留存命令数据。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
 Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例

@@ -1,6 +1,6 @@
 # LXDeliverableStamp · File change receipt / 交付文件变化核验
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-deliverable-stamp-0.1.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-deliverable-stamp/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-deliverable-stamp-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-deliverable-stamp/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

@@ -1,6 +1,6 @@
 {
   "name": "lx-bundle-ruler",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "Compare installed plugin versions and enabled states with a baseline you save.",
   "author": "xytlx",
@@ -11,7 +11,7 @@
     "lxbundles"
   ],
   "engines": {
-    "dsh": "0.3.0-rc.5"
+    "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
   },
   "exports": {
     ".": "./src/index.js",
@@ -47,7 +47,7 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5 || 0.4.0-rc.1",
     "zod": "^4.0.0"
   },
   "peerDependenciesMeta": {

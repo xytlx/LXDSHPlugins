@@ -1,5 +1,13 @@
 # LXDSHPlugins
 
+## v0.3.0
+
+- All 60 independent packages support the two tested DSH Web builds on Windows, 0.3.0-rc.5 and 0.4.0-rc.1. Package names, commands and preference keys stay the same.
+- Background checks distinguish foreground work from visible jobs. Local skill lookups discard results when the selected execution host or working folder changes during a lookup.
+- The gallery links to one matching 0.3.0 archive per plugin. [Upgrade and recovery](docs/upgrade.md) covers version warnings, retained files and working-directory changes.
+
+60 款插件升级为 0.3.0，每个安装包同时兼容两版宿主。名称、命令和偏好键保持不变。后台作业清单说明前台任务的可见范围，技能查询会再次确认主机与目录。离线目录可按第二轮筛选。[升级和回退说明](docs/upgrade.md#简体中文)包含旧包下载与数据限制。
+
 ## v0.2.0
 
 - Added 40 independently installable plugins for session recovery, usage diagnostics, skill and profile review, Git work, translation checks, Office files, Markdown and long copies.

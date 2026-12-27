@@ -1,6 +1,6 @@
 {
   "name": "lx-root-clearance",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "Check whether the project or DSH data folder sits inside an installation directory.",
   "author": "xytlx",
@@ -11,7 +11,7 @@
     "lxroots"
   ],
   "engines": {
-    "dsh": "0.3.0-rc.5"
+    "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
   },
   "exports": {
     ".": "./src/index.js",
@@ -47,7 +47,7 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5 || 0.4.0-rc.1",
     "zod": "^4.0.0"
   },
   "peerDependenciesMeta": {

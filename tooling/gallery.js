@@ -2,7 +2,7 @@ const list = JSON.parse(document.getElementById('data').textContent)
 const $ = (s) => document.querySelector(s)
 const key = 'LXDSHPlugins.catalog.language'
 const root = 'https://github.com/xytlx/LXDSHPlugins'
-const base = root + '/releases/download/v0.2.0/'
+const base = root + '/releases/download/v0.3.0/'
 let lang = 0
 try {
   lang = localStorage.getItem(key) === 'zh-CN' ? 1 : 0
@@ -84,7 +84,7 @@ function renderList() {
         .join(' ')
         .toLowerCase()
       if (
-        (recent.checked && p.version !== '0.2.0') ||
+        (recent.checked && p.round !== 2) ||
         p.category !== group ||
         !words.every((w) => txt.includes(w))
       )
@@ -174,7 +174,7 @@ function render() {
   $('#download').textContent = t('Download .tgz', '下载 .tgz')
   link($('#download'), base + p.name)
   $('#manual').textContent = t('Full guide ↗', '完整说明 ↗')
-  link($('#manual'), root + '/blob/v0.2.0/packages/' + p.id + '/README.md')
+  link($('#manual'), root + '/blob/v0.3.0/packages/' + p.id + '/README.md')
   $('code').textContent = '/' + p.command + ' help'
   $('#copy').textContent = t('Copy command', '复制命令')
   capture()
@@ -221,8 +221,8 @@ function draw() {
   document.documentElement.lang = t('en', 'zh-CN')
   document.title = t('Plugin library', '插件目录') + ' · LXDSHPlugins'
   $('#subtitle').textContent = t(
-    'Independent plugins · DSH Web 0.3.0-rc.5 · Windows',
-    '独立插件 · DSH Web 0.3.0-rc.5 · Windows',
+    'Independent plugins · DSH Web 0.3.0-rc.5 / 0.4.0-rc.1 · Windows',
+    '独立插件 · DSH Web 0.3.0-rc.5 / 0.4.0-rc.1 · Windows',
   )
   $('#language').setAttribute('aria-label', t('Language', '语言'))
   $('#panels').setAttribute('aria-label', t('Plugins', '插件'))
@@ -236,7 +236,7 @@ function draw() {
     '未找到插件。请改用命令或较短的关键词。',
   )
   $('#jump').textContent = t('Go to plugin details', '跳至插件详情')
-  $('#added').textContent = t('New 40', '新增 40')
+  $('#added').textContent = t('Round 2', '第二轮')
   filter.setAttribute('aria-label', t('Category', '分类'))
   const selectedGroup = filter.value || 'all'
   filter.replaceChildren(

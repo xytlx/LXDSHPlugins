@@ -1,6 +1,6 @@
 # LXSnapshotWeight · Untracked file sizes / 未跟踪文件体积排行
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-snapshot-weight-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-snapshot-weight/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-snapshot-weight-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-snapshot-weight/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

@@ -10,13 +10,15 @@ const categories = [
   6, 4, 6, 3, 3, 3, 2, 2, 2, 5, 2, 7, 7, 7, 7, 7, 7, 7, 7, 1, 1, 1, 1, 1, 0, 0, 0,
 ]
 const data = []
-const downloads = 'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/'
+const release = JSON.parse(await str('package.json')).version
+const downloads = 'https://github.com/xytlx/LXDSHPlugins/releases/download/v' + release + '/'
 const code = (s) => '\x60' + s + '\x60'
 if (panels.length !== 60 || categories.length !== panels.length || scenes.length !== panels.length)
   throw Error('Invalid library')
 for (const [i, p] of panels.entries()) {
   const id = p.id
-  const version = p.version || '0.1.0'
+  const version = JSON.parse(await str('packages/' + id + '/package.json')).version
+  if (version !== release) throw Error('Unexpected version for ' + id)
   const name = id + '-' + version + '.tgz'
   const base = 'docs/screenshots/' + id + '/'
   const load = (prefix) =>
@@ -28,6 +30,7 @@ for (const [i, p] of panels.entries()) {
   const prefix = String(i + 1).padStart(2, '0')
   const card = {
     no: prefix,
+    round: p.version ? 2 : 1,
     version,
     name,
     id,
@@ -108,6 +111,17 @@ for (const [i, p] of panels.entries()) {
     '',
     p.limits[1] + p.retain[1],
     '',
+    ...(id === 'lx-job-departure'
+      ? [
+          'In 0.4.0-rc.1 a command can be running in the foreground without appearing here. Refresh after it moves to the background.',
+          '',
+          '在 0.4.0-rc.1 中，前台运行的任务可能尚未列入清单，请在转入后台后刷新。',
+          '',
+          '![Empty job list](screenshots/lx-job-departure/initial-en.png)',
+          '![后台作业清单为空](screenshots/lx-job-departure/initial-zh-CN.png)',
+          '',
+        ]
+      : []),
     'Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例',
     '',
   ]
