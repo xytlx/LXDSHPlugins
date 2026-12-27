@@ -1,6 +1,6 @@
 # LXUsageSources · Usage by source / 用量来源对账
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-usage-sources-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-usage-sources/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-usage-sources-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-usage-sources/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

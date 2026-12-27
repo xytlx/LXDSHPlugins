@@ -1,6 +1,6 @@
 # LXCallRefrain · Repeated tool sequences / 重复工具序列定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-call-refrain-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-call-refrain/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-call-refrain-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-call-refrain/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

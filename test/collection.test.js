@@ -18,9 +18,9 @@ test('one command and one independently installable package per catalog entry', 
     const base = 'packages/' + d.id + '/'
     const pkg = JSON.parse(await read(base + 'package.json'))
     assert.equal(pkg.name, d.id)
-    assert.equal(pkg.version, panels.indexOf(d) < 20 ? '0.1.0' : '0.2.0')
-    assert.equal(pkg.version, d.version || '0.1.0')
-    assert.equal(pkg.engines.dsh, '0.3.0-rc.5')
+    assert.equal(pkg.version, '0.3.0')
+    assert.equal(pkg.version, JSON.parse(await read('package.json')).version)
+    assert.equal(pkg.engines.dsh, '0.3.0-rc.5 || 0.4.0-rc.1')
     assert.equal(pkg.license, 'MIT')
     assert.equal(pkg.dependencies, undefined)
     assert.equal(pkg.scripts, undefined)
@@ -41,10 +41,10 @@ test('the public guide, release links and screenshots cover all packages', async
   const cn = await read('README.zh-CN.md')
   for (const d of panels) {
     const link =
-      'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/' +
+      'https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/' +
       d.id +
       '-' +
-      (d.version || '0.1.0') +
+      '0.3.0' +
       '.tgz'
     assert.ok(index.includes(link) && index.includes('/' + d.command + ' help'))
     assert.ok(cn.includes(link) && cn.includes('/' + d.command + ' help'))

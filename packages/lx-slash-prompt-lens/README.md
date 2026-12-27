@@ -6,7 +6,7 @@ Preview stand-alone slash tokens in a draft against visible skill names. Paste o
 
 ### Try it in DSH Web
 
-1. On Windows with DSH **0.3.0-rc.5**, keep the downloaded `lx-slash-prompt-lens-0.2.0.tgz` intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.
+1. On Windows with DSH **0.3.0-rc.5** or **0.4.0-rc.1**, keep the downloaded `lx-slash-prompt-lens-0.3.0.tgz` intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.
 2. In a local project, send `/lxtriggers help`. The result panel opens above the composer. Enter the requested input and choose **Preview triggers**.
 3. Use **English** or **简体中文** in the panel. The command equivalents are `/lxtriggers en` and `/lxtriggers zh-CN`. The first run uses English. If the preference cannot be saved it lasts until reload.
 
@@ -16,7 +16,7 @@ Example command. Replace the sample with your own input.
 /lxtriggers scan Example: /mapdata and /unknown
 ```
 
-Preview only for the bundled 0.3.0-rc.5 gesture syntax. Uses local skill metadata, up to 5,000 entries, and one line of at most 4,096 characters. Locations count Unicode code points. A manual preview does not intercept or send the draft. DSH may retain command data.
+Preview only for the bundled 0.3.0-rc.5 / 0.4.0-rc.1 gesture syntax. Uses local skill metadata, up to 5,000 entries, and one line of at most 4,096 characters. Locations count Unicode code points. A manual preview does not intercept or send the draft. DSH may retain command data.
 
 Copy report writes only the displayed report to your clipboard when you choose it. Use Help and Back to result without rerunning the check. Use the sample only with suitable local inputs.
 
@@ -30,7 +30,7 @@ If the check fails, review the input, permissions and size limits, then try agai
 
 ### 安装与使用
 
-1. 适用于 Windows 的 DSH Web **0.3.0-rc.5**。保留原始 `lx-slash-prompt-lens-0.2.0.tgz`。在插件页用绝对路径安装第三方插件并启用，按提示重启。
+1. 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。保留原始 `lx-slash-prompt-lens-0.3.0.tgz`。在插件页用绝对路径安装第三方插件并启用，按提示重启。
 2. 打开本地项目，发送 `/lxtriggers help`。输入框上方会显示面板。按提示填写参数后点击「核对触发词」。
 3. 首次启动为英文。点击「简体中文」或「English」手动切换，也可以发送 `/lxtriggers zh-CN` 或 `/lxtriggers en`。偏好保存在当前配置，保存失败时只在本次启用期间生效。
 
@@ -40,7 +40,7 @@ If the check fails, review the input, permissions and size limits, then try agai
 /lxtriggers scan Example: /mapdata and /unknown
 ```
 
-按 0.3.0-rc.5 的手势语法预览。仅查本地目录元数据，限 5,000 项和 4,096 字符的单行草稿。列按 Unicode 码点计。不会拦截或代发草稿，宿主可能留存命令数据。
+按 0.3.0-rc.5 / 0.4.0-rc.1 的手势语法预览。仅查本地目录元数据，限 5,000 项和 4,096 字符的单行草稿。列按 Unicode 码点计。不会拦截或代发草稿，宿主可能留存命令数据。
 
 点「复制报告」才会将当前报告写入剪贴板。「帮助」和「返回结果」不会重复执行。示例需要相应本地数据。
 

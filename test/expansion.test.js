@@ -4,15 +4,15 @@ import { readFile } from 'node:fs/promises'
 import panels from '../tooling/panels.json' with { type: 'json' }
 import { artifact } from '../tooling/web-dock.js'
 
-test('the expansion keeps previous installers and adds versioned independent packages', async () => {
+test('the second group retains its original command style with dual-host builds', async () => {
   assert.equal(panels.slice(0, 20).filter((p) => !p.version).length, 20)
   assert.ok(panels.length >= 28)
   for (const p of panels.slice(20)) {
     const folder = new URL('../packages/' + p.id + '/', import.meta.url)
     const text = (path) => readFile(new URL(path, folder), 'utf8')
     const pack = JSON.parse(await text('package.json'))
-    assert.equal(pack.version, '0.2.0')
-    assert.match(await text('README.md'), new RegExp(p.id + '-0.2.0.tgz'))
+    assert.equal(pack.version, '0.3.0')
+    assert.match(await text('README.md'), new RegExp(p.id + '-0.3.0.tgz'))
     assert.ok(!pack.scripts && !pack.dependencies)
     if (p.history) {
       assert.ok(pack.files.includes('src/history.js'))

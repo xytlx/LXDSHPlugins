@@ -5,8 +5,8 @@
     "zh": "LXDSHPlugins · xytlx"
   },
   "description": {
-    "en": "60 independent plugins for DSH Web 0.3.0-rc.5. Maintained by xytlx. Install only the tools you need.",
-    "zh": "由 xytlx 维护，含 60 款可独立安装的插件。适用 DSH Web 0.3.0-rc.5，请按需安装。"
+    "en": "60 independent plugins for DSH Web 0.3.0-rc.5 and 0.4.0-rc.1. Maintained by xytlx. Install only the tools you need.",
+    "zh": "由 xytlx 维护，含 60 款可独立安装的插件。适用 DSH Web 0.3.0-rc.5 和 0.4.0-rc.1，请按需安装。"
   },
   "metadata": {
     "categories": {
@@ -116,7 +116,7 @@
         "zh": "按字节分段读取项目内 UTF-8 文件，单行超长时从下一个完整字符续读，文件变化后提示重开。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-byte-selvedge.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-byte-selvedge.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-byte-selvedge"
@@ -136,16 +136,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-byte-selvedge"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -161,7 +161,7 @@
         "zh": "交付前逐项核对 Markdown 本地路径、编码空格、文件缺失和行号越界，并列出对应行。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-link-caliper.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-link-caliper.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-link-caliper"
@@ -181,16 +181,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-link-caliper"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -206,7 +206,7 @@
         "zh": "保存当前插件名、版本和启用状态，经明确操作与现况比对。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-bundle-ruler.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-bundle-ruler.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-bundle-ruler"
@@ -226,16 +226,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-bundle-ruler"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -251,7 +251,7 @@
         "zh": "按目录层级核对安装位置和当前工作区、数据目录是否重叠。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-root-clearance.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-root-clearance.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-root-clearance"
@@ -271,16 +271,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-root-clearance"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -296,7 +296,7 @@
         "zh": "安装技能前检查指定 SKILL.md 的名称、描述、本地引用和缺失脚本。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-skill-packing-list.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-skill-packing-list.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-skill-packing-list"
@@ -316,16 +316,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-skill-packing-list"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -341,7 +341,7 @@
         "zh": "对选中的本地图片识别格式和尺寸，计算逐图 Base64 净载荷和合计。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-image-request-size.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-image-request-size.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-image-request-size"
@@ -361,16 +361,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-image-request-size"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -386,7 +386,7 @@
         "zh": "检查 CSV 和 TSV 的表头、引号、异常行与空值，标出疑似公式的单元格。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-table-intake.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-table-intake.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-table-intake"
@@ -406,16 +406,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-table-intake"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -431,7 +431,7 @@
         "zh": "核对 UTF-8 和带 BOM 的 UTF-16 字节序列，定位首个异常序列，统计混合换行与替换字符。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-encoding-scout.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-encoding-scout.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-encoding-scout"
@@ -451,16 +451,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-encoding-scout"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -476,7 +476,7 @@
         "zh": "对照原文和从导出件中提取的 UTF-8 文本，区分空白差异和实质改动并定位首处变化。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-export-text-check.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-export-text-check.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-export-text-check"
@@ -496,16 +496,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-export-text-check"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -521,7 +521,7 @@
         "zh": "为明确指定的一批文件建立会话内内容摘要，复查缺件和变动。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-deliverable-stamp.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-deliverable-stamp.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-deliverable-stamp"
@@ -541,16 +541,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-deliverable-stamp"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -566,7 +566,7 @@
         "zh": "比对会话的原项目和当前工作目录，同时显示执行主机类型。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-host-bearing.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-host-bearing.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-host-bearing"
@@ -586,16 +586,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-host-bearing"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -611,7 +611,7 @@
         "zh": "在当前会话的工具目录核对指定名称及可见入口，不试运行工具。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-tool-presence-check.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-tool-presence-check.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-tool-presence-check"
@@ -631,16 +631,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-tool-presence-check"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -656,7 +656,7 @@
         "zh": "按会话检查运行中和已结束作业、持续时间与未知状态。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-job-departure.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-job-departure.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-job-departure"
@@ -676,16 +676,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-job-departure"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -701,7 +701,7 @@
         "zh": "按工具统计启用后在当前会话完成的调用次数、累计耗时和失败数，支持手动清空。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-tool-latency-log.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-tool-latency-log.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-tool-latency-log"
@@ -721,16 +721,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-tool-latency-log"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -746,7 +746,7 @@
         "zh": "并列比对当前与默认的提供方、模型及差异。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-model-route-pair.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-model-route-pair.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-model-route-pair"
@@ -766,16 +766,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-model-route-pair"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -791,7 +791,7 @@
         "zh": "输入五段 Cron 和 IANA 时区，并列预览五次触发的当地时间和 UTC，不创建任务。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-cron-rehearsal.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-cron-rehearsal.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-cron-rehearsal"
@@ -811,16 +811,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-cron-rehearsal"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -836,7 +836,7 @@
         "zh": "检查未压缩的 DSH 会话 JSONL 副本，标出坏行、序号跳跃和末尾记录异常。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-session-seams.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-session-seams.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-session-seams"
@@ -856,16 +856,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-session-seams"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -881,7 +881,7 @@
         "zh": "从仅含服务名与工具名的 JSON 清单推导 MCP 工具入口，标出重名、歧义和无效项。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-mcp-name-audit.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-mcp-name-audit.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-mcp-name-audit"
@@ -901,16 +901,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-mcp-name-audit"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -926,7 +926,7 @@
         "zh": "按消息与工具类别拆分宿主对当前上下文占用的估算，并列出未归类部分。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-context-allotment.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-context-allotment.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-context-allotment"
@@ -946,16 +946,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-context-allotment"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -971,7 +971,7 @@
         "zh": "按页和形状核对两份 PPTX 的显式位置、尺寸和文字样式，标出对应的版式变化。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-slide-concordance.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-slide-concordance.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-slide-concordance"
@@ -991,16 +991,16 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798279478,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-slide-concordance"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1016,7 +1016,7 @@
         "zh": "按回合核对起止事件和助手文本块，找出中断、缺少结束记录或没有文字回复的回合。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-turn-mooring.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-turn-mooring.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-turn-mooring"
@@ -1036,16 +1036,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-turn-mooring"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1061,7 +1061,7 @@
         "zh": "比较最近两次待办快照，标出消失、重新打开、仍在进行和同文重复的任务。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-todo-reprise.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-todo-reprise.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-todo-reprise"
@@ -1081,16 +1081,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-todo-reprise"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1106,7 +1106,7 @@
         "zh": "按用户指定的原话回查本会话的压缩摘要，逐次标记字面命中和缺失。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-clause-buoy.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-clause-buoy.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-clause-buoy"
@@ -1126,16 +1126,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-clause-buoy"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1151,7 +1151,7 @@
         "zh": "查找当前会话的用户和助手正文，按轮次列出事件、行列及空白差异。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-quote-bearing.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-quote-bearing.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-quote-bearing"
@@ -1171,16 +1171,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-quote-bearing"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1196,7 +1196,7 @@
         "zh": "按会话中的文件呈交事件统计重复交付次数，并标出同名但路径不同的文件。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-delivery-trail.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-delivery-trail.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-delivery-trail"
@@ -1216,16 +1216,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-delivery-trail"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1241,7 +1241,7 @@
         "zh": "按请求标识配对审批，计算去重等待时间、未配对项和按工具分布。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-approval-span.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-approval-span.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-approval-span"
@@ -1261,16 +1261,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-approval-span"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1286,7 +1286,7 @@
         "zh": "按收件目标匹配本会话的团队消息和送达记录，区分已送达、有队列无回执及孤立回执。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-team-relay-ledger.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-team-relay-ledger.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-team-relay-ledger"
@@ -1306,16 +1306,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-team-relay-ledger"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1331,7 +1331,7 @@
         "zh": "从最新团队任务快照提取依赖，列出可启动项、阻塞链、缺失引用与循环。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-team-block-map.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-team-block-map.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-team-block-map"
@@ -1351,16 +1351,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-team-block-map"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1376,7 +1376,7 @@
         "zh": "匹配模型重试计划和实际开始事件，对比计划延迟与实测间隔，列出缺失对应记录的重试。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-retry-intervals.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-retry-intervals.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-retry-intervals"
@@ -1396,16 +1396,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-retry-intervals"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1421,7 +1421,7 @@
         "zh": "配对上下文压缩的起止事件、摘要和错误，核对重复覆盖、耗时与估算量。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-compact-yield.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-compact-yield.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-compact-yield"
@@ -1441,16 +1441,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-compact-yield"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1466,7 +1466,7 @@
         "zh": "按回复、压缩摘要及其他已记录请求列出输入和输出用量，并标记计数缺失的项目。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-usage-sources.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-usage-sources.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-usage-sources"
@@ -1486,16 +1486,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-usage-sources"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1511,7 +1511,7 @@
         "zh": "按当前估计占用、上下文窗口、模型上限和目标长度计算回复余量与所需腾空量。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-output-margin.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-output-margin.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-output-margin"
@@ -1531,16 +1531,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-output-margin"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1556,7 +1556,7 @@
         "zh": "按当前可见请求消息及内容块分别计数，对照自定条目预算标出贡献最大的类型。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-item-pressure.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-item-pressure.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-item-pressure"
@@ -1576,16 +1576,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-item-pressure"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1601,7 +1601,7 @@
         "zh": "对同一路由相邻且有用量记录的回复计算缓存读取比例，定位降幅最大的一步。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-cache-turnpoints.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-cache-turnpoints.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-cache-turnpoints"
@@ -1621,16 +1621,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-cache-turnpoints"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1646,7 +1646,7 @@
         "zh": "关联图片卸载事件与原消息序号，按轮次和图片序号给出需复核的位置。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-image-eviction.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-image-eviction.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-image-eviction"
@@ -1666,16 +1666,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-image-eviction"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1691,7 +1691,7 @@
         "zh": "在同一回合识别连续重复的工具名称序列，列出周期、重复轮数和失败数。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-call-refrain.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-call-refrain.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-call-refrain"
@@ -1711,16 +1711,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-call-refrain"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1736,7 +1736,7 @@
         "zh": "对照可见的技能名称，预览手动输入的单行文本中可能触发技能的斜杠词和位置。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-slash-prompt-lens.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-slash-prompt-lens.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-slash-prompt-lens"
@@ -1756,16 +1756,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-slash-prompt-lens"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1781,7 +1781,7 @@
         "zh": "匹配技能名称、说明与适用情形，支持按模型或用户入口过滤。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-skill-cue-shelf.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-skill-cue-shelf.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-skill-cue-shelf"
@@ -1801,16 +1801,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-skill-cue-shelf"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1826,7 +1826,7 @@
         "zh": "与当前会话可见工具做近似拼写匹配，展示替代名称与编辑距离，不执行调用。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-tool-spelling.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-tool-spelling.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-tool-spelling"
@@ -1846,16 +1846,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-tool-spelling"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1871,7 +1871,7 @@
         "zh": "在内存中检查本地插件 tgz 的清单、补丁、入口文件及安装或构建脚本声明。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-bundle-envelope.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-bundle-envelope.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-bundle-envelope"
@@ -1891,16 +1891,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-bundle-envelope"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1916,7 +1916,7 @@
         "zh": "只读比对当前配置的版本豁免与已安装包，标明精确匹配、版本已变和未见安装。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-exemption-shelf.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-exemption-shelf.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-exemption-shelf"
@@ -1936,16 +1936,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-exemption-shelf"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -1961,7 +1961,7 @@
         "zh": "离线读取脱敏 profile 清单副本，核对启用项和依赖、重复选择及两版顺序变化。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-profile-roster.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-profile-roster.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-profile-roster"
@@ -1981,16 +1981,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-profile-roster"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2006,7 +2006,7 @@
         "zh": "在指定时间容差内逐一配对计划与投递记录，列出时间差、缺失和额外投递。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-schedule-gaps.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-schedule-gaps.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-schedule-gaps"
@@ -2026,16 +2026,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-schedule-gaps"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2051,7 +2051,7 @@
         "zh": "读取 .code-workspace，解析相对目录和路径风格，区分重复、嵌套、未展开变量与远程项。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-root-nest-lens.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-root-nest-lens.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-root-nest-lens"
@@ -2071,16 +2071,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-root-nest-lens"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2096,7 +2096,7 @@
         "zh": "将单文件统一差异与目标文本逐段比对，区分原位、唯一偏移、多处匹配及不匹配。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-hunk-landings.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-hunk-landings.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-hunk-landings"
@@ -2116,16 +2116,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-hunk-landings"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2141,7 +2141,7 @@
         "zh": "解析 git status --porcelain=v1 的文本快照，标记半暂存、冲突、未跟踪与纯暂存文件。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-stage-edges.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-stage-edges.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-stage-edges"
@@ -2161,16 +2161,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-stage-edges"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2186,7 +2186,7 @@
         "zh": "定位普通及 diff3 冲突块，列出两侧和共同基线的行号，提示宽度不一致或未闭合的标记。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-conflict-seams.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-conflict-seams.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-conflict-seams"
@@ -2206,16 +2206,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-conflict-seams"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2231,7 +2231,7 @@
         "zh": "按给定未跟踪文件清单在项目内逐个核对大小，按目录汇总体积与占比。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-snapshot-weight.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-snapshot-weight.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-snapshot-weight"
@@ -2251,16 +2251,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-snapshot-weight"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2276,7 +2276,7 @@
         "zh": "对指定文件匹配根目录 EditorConfig 与 Git 属性中的换行规则，列出来源行和实测差异。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-line-treaty.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-line-treaty.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-line-treaty"
@@ -2296,16 +2296,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-line-treaty"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2321,7 +2321,7 @@
         "zh": "将工作树列表快照与目标路径按目录边界核对，列出命中的分支及锁定、游离或可清理状态。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-worktree-bearing.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-worktree-bearing.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-worktree-bearing"
@@ -2341,16 +2341,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-worktree-bearing"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2366,7 +2366,7 @@
         "zh": "按文件和增删内容比较两份统一差异，区分新增、撤回、只变位置与实质变动。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-patch-recross.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-patch-recross.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-patch-recross"
@@ -2386,16 +2386,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-patch-recross"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2411,7 +2411,7 @@
         "zh": "对照两个 JSON 语言包，定位缺键、值类型、空串及占位符数量差异。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-locale-stitch.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-locale-stitch.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-locale-stitch"
@@ -2431,16 +2431,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-locale-stitch"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2456,7 +2456,7 @@
         "zh": "按节核对 DOCX 的显式纸张尺寸、方向和页边距，标出纸张设置与正文可用区域异常。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-page-gutter-lens.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-page-gutter-lens.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-page-gutter-lens"
@@ -2476,16 +2476,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-page-gutter-lens"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2501,7 +2501,7 @@
         "zh": "识别工作簿 1900 或 1904 日期基准，对显式日期样式的数值列出两套解释。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-sheet-epoch-lens.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-sheet-epoch-lens.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-sheet-epoch-lens"
@@ -2521,16 +2521,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-sheet-epoch-lens"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2546,7 +2546,7 @@
         "zh": "在 XLSX 中定位无缓存、错误值与空结果的公式单元格，提示工作簿是否标记为手动计算。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-cell-cache-lens.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-cell-cache-lens.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-cell-cache-lens"
@@ -2566,16 +2566,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-cell-cache-lens"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2591,7 +2591,7 @@
         "zh": "按幻灯片顺序列出隐藏页、非占位备注与批注计数，不显示文字内容。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-deck-disclosure.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-deck-disclosure.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-deck-disclosure"
@@ -2611,16 +2611,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-deck-disclosure"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2636,7 +2636,7 @@
         "zh": "检查 DOCX、PPTX、XLSX 内部关系，区分缺失部件、外链媒体及普通超链接。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-office-tethers.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-office-tethers.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-office-tethers"
@@ -2656,16 +2656,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-office-tethers"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2681,7 +2681,7 @@
         "zh": "检查 Markdown 中的金额符号歧义、定界符缺失，以及公式块跨空行或遇到代码围栏的情况。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-math-span-audit.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-math-span-audit.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-math-span-audit"
@@ -2701,16 +2701,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-math-span-audit"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2726,7 +2726,7 @@
         "zh": "解析 Markdown 的本地引用式图片，生成可复制的行内写法，指出未定义与冲突引用。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-image-aliases.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-image-aliases.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-image-aliases"
@@ -2746,16 +2746,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-image-aliases"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]
@@ -2771,7 +2771,7 @@
         "zh": "比较源文本与保存的粘贴副本，识别完整、仅换行变化、前缀截断与中间改动，给出续接位置。"
       },
       "author": "xytlx",
-      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/lx-copy-frontier.md",
+      "homepage": "https://github.com/xytlx/LXDSHPlugins/blob/v0.3.0/docs/lx-copy-frontier.md",
       "repository": {
         "url": "https://github.com/xytlx/LXDSHPlugins",
         "directory": "packages/lx-copy-frontier"
@@ -2791,16 +2791,16 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1798297792,
+          "version": "0.3.0",
+          "publishTimestamp": 1798385738,
           "source": {
             "type": "git",
             "url": "https://github.com/xytlx/LXDSHPlugins",
-            "commit": "e398852c5a375fc5af10287cd63ec717f449e31f",
+            "commit": "5f5290ee3e3d586d78b49c30360021d0da0b215d",
             "path": "packages/lx-copy-frontier"
           },
           "engines": {
-            "dsh": "0.3.0-rc.5"
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
           }
         }
       ]

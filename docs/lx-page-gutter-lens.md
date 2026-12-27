@@ -1,6 +1,6 @@
 # LXPageGutterLens · Word page geometry / Word 页面尺寸体检
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-page-gutter-lens-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-page-gutter-lens/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-page-gutter-lens-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-page-gutter-lens/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

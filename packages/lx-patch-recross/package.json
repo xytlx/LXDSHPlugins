@@ -1,6 +1,6 @@
 {
   "name": "lx-patch-recross",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "description": "Compare two patch revisions by changed lines and separate moved edits from additions and withdrawals.",
   "author": "xytlx",
@@ -11,7 +11,7 @@
     "lxpatchsets"
   ],
   "engines": {
-    "dsh": "0.3.0-rc.5"
+    "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
   },
   "exports": {
     ".": "./src/index.js",
@@ -51,9 +51,9 @@
     }
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5",
+    "@deepseek-ai/dsh-storage-domain": "0.3.0-rc.5 || 0.4.0-rc.1",
     "zod": "^4.0.0",
-    "@deepseek-ai/dsh-tools": "0.3.0-rc.5"
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.5 || 0.4.0-rc.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-storage-domain": {

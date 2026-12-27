@@ -1,8 +1,8 @@
 # Try one plugin at a time · 单款实测示例
 
-Use the [source ZIP](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/LXDSHPlugins-Source.zip) or a checkout. Open the **LXDSHPlugins folder containing `examples`** as a local DSH project. From the [plugin list](../README.md), install just the matching `.tgz` and enable it. Paste one command into the local conversation. No build is needed. All files here are synthetic. The sample profiles, schedules and Git listings are text inputs only. Do not use them as live configurations.
+Use the [source ZIP](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/LXDSHPlugins-Source.zip) or a checkout. Open the **LXDSHPlugins folder containing `examples`** as a local DSH project. From the [plugin list](../README.md), install just the matching `.tgz` and enable it. Paste one command into the local conversation. No build is needed. All files here are synthetic. The sample profiles, schedules and Git listings are text inputs only. Do not use them as live configurations.
 
-下载[源码 ZIP](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/LXDSHPlugins-Source.zip)并解压，也可使用仓库副本。将**包含 `examples` 的 LXDSHPlugins 目录**作为 DSH 本地项目打开。先在[插件表](../README.zh-CN.md)下载并启用对应的单款 `.tgz`，再发送一条示例命令。无需编译。这里都是合成文件。配置、时间表和 Git 清单只作核对输入，请勿用作真实配置。
+下载[源码 ZIP](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/LXDSHPlugins-Source.zip)并解压，也可使用仓库副本。将**包含 `examples` 的 LXDSHPlugins 目录**作为 DSH 本地项目打开。先在[插件表](../README.zh-CN.md)下载并启用对应的单款 `.tgz`，再发送一条示例命令。无需编译。这里都是合成文件。配置、时间表和 Git 清单只作核对输入，请勿用作真实配置。
 
 ## 01 · [Long text reader / 超长文本续读](../docs/lx-byte-selvedge.md)
 

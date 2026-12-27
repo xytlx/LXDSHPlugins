@@ -1,6 +1,6 @@
 # LXCopyFrontier · Copied text boundary / 长文件复制断点定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-copy-frontier-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-copy-frontier/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-copy-frontier-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-copy-frontier/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

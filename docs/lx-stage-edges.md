@@ -1,6 +1,6 @@
 # LXStageEdges · Staging boundary review / 提交遗漏核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-stage-edges-0.2.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-stage-edges/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-stage-edges-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-stage-edges/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

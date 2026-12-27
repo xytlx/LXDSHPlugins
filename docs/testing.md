@@ -1,46 +1,59 @@
-# Test notes · v0.2.0
+# Test notes · v0.3.0
 
-[简体中文](#简体中文) · [Sample files and commands](../examples/README.md) · [Download guide](../README.md)
+[简体中文](#简体中文) · [Upgrade and rollback](upgrade.md) · [Sample files](../examples/README.md) · [Previous release tests](https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/testing.md)
 
-We tested 60 individual archives with **DeepSeek Harness 0.3.0-rc.5**. Tests used the CLI bundled with the Windows desktop release and disposable Web profiles. The browser was Chrome 158 on Windows. The separate offline catalog was also tested in Edge 159. Builds used Node.js 24 and pnpm 11.28.5.
+All 60 packages use version **0.3.0**. We installed the same 60 archives on both DSH versions, with one fresh Web profile per plugin and a separate profile for the full set. Each run recorded the package digest.
 
-| Check | What we exercised | Result |
-| --- | --- | --- |
-| Source | File parsing, error recovery, language storage and fallback, package boundaries, Web panels, public samples and docs | 207 tests passed |
-| One plugin per Web profile | Composer command, help, English and Simplified Chinese, actual results, keyboard close | 836 checks across 60 archives |
-| 60 installed together | First run, restart, disable, re-enable, uninstall, command and tool availability | 1,428 checks with the default setup |
-| 60 with synthetic activity | Same sequence, plus background job ownership across sessions and an unknown exit state | 1,431 checks |
-| Web with all 60 | Commands, rendered results and help, language changes and retention of input, error recovery where applicable | 840 checks |
-| Upgrade and rollback | 20 original packages → 60 → 20 → none | 755 checks |
-| Offline gallery | Search, category filters, new plugins, copy, zoom, keyboard, dark mode and both languages | 60 entries and 240 image renders per browser |
+| Windows Web check | DSH 0.3.0-rc.5 | DSH 0.4.0-rc.1 |
+| --- | ---: | ---: |
+| Individual installations | 60 | 60 |
+| Individual panel assertions | 840 | 840 |
+| All 60 together, restart, disable, re-enable and remove | 1,433 | 1,435 |
+| All 60 together in Chrome | 840 | 840 |
+| Working directory and host selection | 8 | 18 |
+| Automated accessibility scans of panels in both languages | 240 | 240 |
 
-The counts include individual assertions in distinct runs. Each original 0.1.0 package was compared byte for byte with its first public download, so its single-install results still apply. All 40 additions were tested on their own. Combined runs used the full set of release archives.
+Counts after the first row are checks or scans, including repeated checks across profiles. They do not count users. The integration suite used the published DSH CLI for each version. Browser tests used Chrome 158 with the older CLI and with the Web server bundled in the newer Windows desktop app.
 
-- The 31 Host file tools were exercised in native and programmatic sessions, with a Host denial and a path through a Windows junction. The built-in reader remained available. The first reader also reconstructed a 32,104-byte single-line file in 17 segments.
-- The upgrade check installed the original downloads, selected Chinese and saved the version baseline. The comparison then showed 40 additions. The original preferences persisted, new plugins started in English, and removing the additions restored the baseline. We ran the 15 [walkthroughs](../examples/README.md) in that expanded profile.
-- The catalog and the two language variants of each panel underwent automated accessibility checks. Automated checks cannot establish full accessibility. The screenshots show real panels with synthetic input, including session events from a test fixture. No live user documents were used.
-- The final checks used a local test provider and recorded no model calls. During earlier development, a synthetic job completion had triggered a host wake-up. The test harness blocked the request and isolated the job.
+- **Upgrade and rollback.** On DSH 0.3.0-rc.5 we installed all 60 original archives from the previous collection, saved language choices and a version baseline, upgraded in place, reinstalled the previous packages and removed everything. All 1,055 checks passed, including changes in all 60 versions and 15 real walkthroughs. In a separate three-package CLI test the reader and copy comparison stayed disabled after replacement. The job check stayed enabled. To go back to an older DSH host, use a separate backup of the profile.
+- **Files and sessions.** The 31 file tools covered native and programmatic calls, permission denials and Windows junctions. The built-in reader remained available. On the newer Host we also tested two roots, an offline simulated nonlocal selection, and recovery on switching back. The reader, link checker and both skill lookups rejected local fallback. Background jobs stayed in their own sessions. A foreground job appeared only after detaching.
+- **Interface.** We exercised commands, help, results, keyboard controls and both languages. Automated scans have limits. The offline catalog also passed a separate check in Chrome 158 and Edge 159, with all 60 commands and 240 image renders per browser. Panel captures use synthetic input. Earlier captures keep their original version labels.
+- **Build.** Node.js 24 and pnpm 11.28.5. All 212 source tests passed. We checked the 152 Host version constraints against ten versions each. Only the two listed releases are supported.
 
 ## Reproduce a basic check
 
-1. From the source root run `node tooling/build.js`, `node --test` and `node tooling/catalog.js`. Run `pnpm pack --pack-destination ../../dist` from the chosen package folder. To try the release without building, download its individual archive and verify it against the published checksums.
-2. In an isolated DSH Web profile, open the source folder as a local project. Install the intact archive as described in its README. Keep the archive in place.
-3. Use the [index](../README.md) to send the help command, switch languages and try a [sample](../examples/README.md). Check an invalid input and correct it. Restart the profile and verify its language.
-4. Disable and remove the plugin. Restart if prompted and check the command is gone. Historical messages and stored preferences may remain.
+1. From the source root run `node tooling/build.js`, `node --test` and `node tooling/catalog.js`. Run `pnpm pack --pack-destination ../../dist` in the chosen package directory. Or verify a [download](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.3.0) against its SHA-256 manifest.
+2. In an isolated DSH Web profile open the source folder as a local project. Install the intact archive as described in the plugin README and keep it in place.
+3. Try its help command, switch languages and run a [sample](../examples/README.md). Correct an invalid input, restart and verify the selected language. Disable the plugin, remove it and check that its command disappears. Preferences and chat history may remain.
 
-The source tests run without installing DSH. Host integration and browser tests used a separate local harness. Results cover Windows DSH Web on the specified version. We did not test other DSH versions, the native desktop shell, macOS, Linux, remote workspaces, commercial models or arbitrary combinations with third-party plugins. Use non-sensitive files you have permission to process.
+The source tests are self-contained. Integration used a separate local test harness and synthetic sessions. Final runs recorded no model calls. Coverage excludes the native desktop shell UI, macOS, Linux, other DSH versions, live remote workspaces, commercial models and arbitrary third-party combinations. Use only non-sensitive data you are allowed to process.
 
 ## 简体中文
 
-测试使用 Windows 桌面版自带的 DSH **0.3.0-rc.5** 命令行与隔离 Web 配置。插件界面用 Chrome 158 操作。离线目录另用 Edge 159 核对。构建使用 Node.js 24 和 pnpm 11.28.5。
+本次 60 款插件的包版本统一为 **0.3.0**。同一批安装包在两个宿主上分别实装，逐包记录摘要。每款单装各用一个全新的 Web 配置，另用独立配置测试 60 款共装。
 
-- 207 项源码测试通过。覆盖解析、异常处理、双语偏好和回退、归档边界、面板、公开样例和说明文档。
-- 逐款实装的网页检查合计 836 项。首批 20 款与首次公开下载的包逐字节相同，沿用相应单装记录。新增 40 款各自单装。随后用本次全部 60 个包共装，默认配置和含合成后台作业的配置分别通过 1,428 和 1,431 项检查。每组均覆盖首次加载、重启、停用、重新启用和卸载。
-- 60 款共装的网页操作通过 840 项检查。使用实际命令和合成数据，验证英文首启、简体中文切换、输入保留、结果及键盘关闭。目录与面板另有自动化无障碍检查，不能保证覆盖所有使用情形。离线目录在两款浏览器中各核对 60 个入口、240 次图片显示。
-- 31 个宿主文件工具均覆盖原生和程序化会话、宿主权限拒绝及 Windows 目录联接测试。内置读取工具仍然可用。首款插件还把 32,104 字节的单行文本分成 17 段，拼接结果与原文逐字节相同。
-- 升级和回退检查共 755 项。先安装首发 20 款，切换中文并保存版本基线，再添加 40 款。原有偏好保留，新增项首次为英文。版本对比准确列出 40 项新增。此时执行了 [15 个示例](../examples/README.md)。移除新增项后组合与原基线一致，最后卸载其余 20 款。
-- 开发时合成作业结束曾触发宿主唤醒，测试程序拦截请求并隔离作业。终验未记录模型调用。所有截图来自插件实际面板，演示数据和会话事件均为合成样例。
+| Windows Web 检查 | DSH 0.3.0-rc.5 | DSH 0.4.0-rc.1 |
+| --- | ---: | ---: |
+| 单独安装的插件数 | 60 | 60 |
+| 单装界面断言 | 840 | 840 |
+| 共装、重启、停用、恢复与卸载 | 1,433 | 1,435 |
+| 共装后在 Chrome 中的交互断言 | 840 | 840 |
+| 切换工作目录与主机选择 | 8 | 18 |
+| 中英文面板自动无障碍扫描 | 240 | 240 |
 
-复测时先按[中文上手指南](../README.zh-CN.md)核对校验值，用隔离配置安装单款包并打开本仓库源码目录。发送帮助命令，切换语言，运行示例，检查错误恢复和重启记忆。停用、卸载后确认命令消失。会话历史和语言设置可能保留。开发者可在仓库根目录依次执行 `node tooling/build.js`、`node --test`、`node tooling/catalog.js`，再到单款目录执行 `pnpm pack --pack-destination ../../dist`。
+首行以下均为检查项或扫描次数，含不同配置下的重复验证。集成测试使用两个版本公开发行的 DSH CLI。浏览器使用 Chrome 158，旧版由 CLI 启动 Web，新版由 Windows 桌面发行版内置服务启动 Web。
 
-源码测试不含独立的宿主与浏览器验收环境。未实测其他 DSH 版本、原生桌面外壳、macOS、Linux、远程工作区、商业模型和任意第三方插件组合。请优先使用有权处理的非敏感副本。
+- **升级与回退**　在旧宿主装入上一版合集的全部 60 份原包，选择语言并保存版本基线，依次升级、装回原包、全部卸载。1,055 项检查通过，含 60 个版本变化和 15 个公开示例。另用 3 个包测试命令行覆盖安装，已停用的续读和复制断点定位仍保持停用，后台任务检查仍处于启用状态。若要回退 DSH 宿主，请使用独立保存的旧配置备份。
+- **文件和会话**　31 个文件工具都验证了原生调用、程序化调用、权限拒绝及 Windows 目录联接。内置读取工具仍可用。新版还测试了双根目录、离线模拟的非本地主机选择和切回本地。续读、链接核对和两个技能查询不会误用本地文件。后台作业按会话区分，前台作业转入后台后才出现。
+- **界面**　检查命令、帮助、结果、键盘和双语。自动扫描有覆盖局限。离线图文目录在 Chrome 158 和 Edge 159 上分别核对 60 条命令及 240 次图片显示。截图只用合成输入，沿用的实拍保留原宿主标注。
+- **构建**　使用 Node.js 24 和 pnpm 11.28.5。212 项源码测试通过。152 个版本约束分别用 10 个版本核对，仅支持表中两版。
+
+### 自行复验
+
+1. 在源码根目录依次运行 `node tooling/build.js`、`node --test`、`node tooling/catalog.js`。在要试用的子包目录运行 `pnpm pack --pack-destination ../../dist`。也可对照 SHA-256 清单校验[已发布的安装包](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.3.0)。
+2. 在隔离的 DSH Web 配置中，将源码目录作为本地项目打开。按插件说明安装完整压缩包并保留原文件。
+3. 发送帮助命令，切换语言，运行[公开示例](../examples/README.md)。输入错误值后改正，重启确认语言。停用、移除后检查命令消失。历史消息与偏好可能保留。
+
+源码测试可以单独运行。实装验证使用独立的本地测试程序和合成会话，最终用例没有调用模型。未测桌面外壳交互、macOS、Linux、其他 DSH 版本、真实远程环境、商业模型或任意第三方插件组合。请使用有权处理的非敏感数据。
+
+[更新步骤和回退限制](upgrade.md) · [上版测试记录](https://github.com/xytlx/LXDSHPlugins/blob/v0.2.0/docs/testing.md)

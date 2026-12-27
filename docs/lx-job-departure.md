@@ -1,6 +1,6 @@
 # LXJobDeparture · Background job check / 后台任务离场检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-job-departure-0.1.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-job-departure/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-job-departure-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-job-departure/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -37,5 +37,12 @@ Uses only the live jobs registered to this session. Excludes unowned jobs, other
 ![后台任务离场检查实装效果](screenshots/lx-job-departure/zh-CN.png)
 
 仅查询本会话登记且仍在保留的作业。排除无归属作业、其他会话、系统进程及已清除记录。最多列出 24 项，活动作业优先。不读取命令、进度与输出，不控制进程。已结束不代表退出码已知。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
+
+In 0.4.0-rc.1 a command can be running in the foreground without appearing here. Refresh after it moves to the background.
+
+在 0.4.0-rc.1 中，前台运行的任务可能尚未列入清单，请在转入后台后刷新。
+
+![Empty job list](screenshots/lx-job-departure/initial-en.png)
+![后台作业清单为空](screenshots/lx-job-departure/initial-zh-CN.png)
 
 Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例

@@ -14,14 +14,18 @@ export function create({ ctx, now = Date.now }) {
     if (!agent?.id) return unavailable()
     let jobs
     try {
-      jobs = ctx.jobs.list(agent.id).filter((job) => job.owner === agent.id)
+      jobs = ctx.jobs.list(agent.id).filter((job) => job.owner === agent.id && job.attached !== true)
     } catch {
       return unavailable()
     }
     if (!jobs.length)
       return report(
         ['No jobs registered to this session', '本会话暂无登记的后台作业'],
-        [['Jobs in other sessions are excluded.', '不包含其他会话中的作业。']],
+        [
+          ['Jobs in other sessions are excluded.', '不包含其他会话中的作业。'],
+          ['A foreground task may still be running. Check again after it moves to the background.',
+            '前台任务可能仍在运行。转入后台后可再次检查。'],
+        ],
       )
     const time = now()
     const total = jobs.filter(active).length

@@ -4,9 +4,9 @@
 
 ## Install and try
 
-The verified target is DeepSeek Harness **0.3.0-rc.5**, Windows Web profile. Other Host versions are outside this build's declared range. Keep the `.tgz` intact.
+Use the Windows Web profile in DeepSeek Harness **0.3.0-rc.5** or **0.4.0-rc.1**. Other Host versions are outside this build's declared range. Keep the `.tgz` intact.
 
-1. Open the Plugins page and choose the option to install a third-party plugin. Enter the absolute path of `lx-byte-selvedge-0.1.0.tgz` on the machine running the Host. Check the package name and enable it. Restart the profile if requested.
+1. Open the Plugins page and choose the option to install a third-party plugin. Enter the absolute path of `lx-byte-selvedge-0.3.0.tgz` on the machine running the Host. Check the package name and enable it. Restart the profile if requested.
 2. In a local project, send `/lxread help`. A panel opens above the Web composer, including in a new session. Enter a project-relative path, choose **Open**, then **Next segment**. Language buttons switch between English and 简体中文. You can also use `/lxread zh-CN` and `/lxread en`. Closing the panel hides it. Stopping forgets the reading position.
 3. Try the commands below. Replace the example path with a UTF-8 text file inside the project. Spaces need no quotes. Each command requests just one page.
 
@@ -18,7 +18,7 @@ The verified target is DeepSeek Harness **0.3.0-rc.5**, Windows Web profile. Oth
 
 The first page starts at byte zero. The displayed range includes its first byte and excludes the end. Use `next` until you see “End of file”. The `stop` command clears the manual reading position. It cannot erase text already in the session. Opening a different file clears the previous position even if the new request fails.
 
-If the matching DSH CLI is installed, the Web profile also accepts `dsh plugin --profile web add ./lx-byte-selvedge-0.1.0.tgz`. Use the archive's real path. A local tarball must stay available for package-manager operations. Keep a copy until you uninstall.
+If the matching DSH CLI is installed, the Web profile also accepts `dsh plugin --profile web add ./lx-byte-selvedge-0.3.0.tgz`. Use the archive's real path. A local tarball must stay available for package-manager operations. Keep a copy until you uninstall.
 
 ## Agent use
 
@@ -44,7 +44,7 @@ A successful result contains `text`, `start`, `end`, `total`, `done` and `next_c
 
 ### 安装与首次使用
 
-已验证 Windows 上的 DSH **0.3.0-rc.5** Web 配置。此包只声明支持该版本。保留原始 `.tgz` 文件，无需解压。
+本包支持 Windows 上的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。保留原始 `.tgz` 文件，无需解压。
 
 1. 在 DSH「插件」页选择「安装第三方插件」，填入宿主所在电脑上的安装包绝对路径，确认包名 `lx-byte-selvedge` 并启用。若提示重启，请重启对应配置。
 2. 打开本地项目，发送 `/lxread help`。Web 输入框上方会出现面板，新会话也可用。点击「简体中文」，输入项目相对路径，选择「打开」，再点「下一段」。关闭面板只隐藏显示，「停止」才清除手动进度。首次使用默认英文，也可以用 `/lxread zh-CN` 和 `/lxread en` 切换。

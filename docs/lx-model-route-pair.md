@@ -1,6 +1,6 @@
 # LXModelRoutePair · Model route check / 当前与默认模型核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.2.0/lx-model-route-pair-0.1.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-model-route-pair/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.3.0/lx-model-route-pair-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-model-route-pair/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
