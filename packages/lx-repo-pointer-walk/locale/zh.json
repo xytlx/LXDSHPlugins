@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRepoPointerWalk · 多仓工作树漏检与交付顺序",
+    "description": "按仓库层级核对子模块指针、未初始化项与缺失嵌套仓，导出交付次序。 输入 /lxrepopins help 查看用法。"
+  }
+}

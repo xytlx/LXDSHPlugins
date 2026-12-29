@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTranscriptRescue · Conversation rescue",
+    "description": "Recover visible user and assistant text from a damaged JSONL copy. Keep line markers and gaps. Use /lxrescue help."
+  }
+}

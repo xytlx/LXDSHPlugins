@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXHostVersionPairing · Two-host version picker",
+    "description": "Find declared package versions shared by two DSH hosts and identify packages that need separate releases. Use /lxpickver help."
+  }
+}

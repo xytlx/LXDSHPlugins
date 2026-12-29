@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPresetThreeWay · Three-way preset merge",
+    "description": "Carry local edits into updated structured presets and separate conflicts before applying anything. Use /lxweave help."
+  }
+}

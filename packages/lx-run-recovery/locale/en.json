@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRunRecovery · Missed run recovery",
+    "description": "Prepare follow-up drafts for confirmed pre-execution failures without repeating completed tasks. Use /lxrecoverrun help."
+  }
+}

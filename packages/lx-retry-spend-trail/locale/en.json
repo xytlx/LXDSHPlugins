@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRetrySpendTrail · Background retry costs",
+    "description": "Group repeated background failures and report measured token usage and coverage. Use /lxretrywatch help."
+  }
+}

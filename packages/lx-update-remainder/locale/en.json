@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXUpdateRemainder · Update follow-up",
+    "description": "Resume a failed batch review with loaded versions, install outcomes and rollback sources. Use /lxupdateplan help."
+  }
+}

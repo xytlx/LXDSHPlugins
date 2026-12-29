@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMoveReconcile · Workspace move audit",
+    "description": "Reconcile multiple source folders against a destination without overwriting anything. Use /lxmovecheck help."
+  }
+}

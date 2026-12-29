@@ -1,0 +1,4960 @@
+[
+  {
+    "id": "lx-transcript-rescue",
+    "identity": "LXTranscriptRescue",
+    "title": [
+      "Conversation rescue",
+      "损坏会话正文抢救"
+    ],
+    "intro": [
+      "Recover visible user and assistant text from a damaged JSONL copy. Keep line markers and gaps.",
+      "从损坏的 JSONL 副本分段抢救用户与助手正文，保留原始行号和损坏位置。"
+    ],
+    "detail": [
+      "Choose a UTF-8 log copy. Reasoning, attachments and tool data are excluded. For Zstandard see the offline reader in the guide.",
+      "选择 UTF-8 日志副本，跳过推理、附件和工具内容。Zstandard 见指南中的离线读取器。"
+    ],
+    "command": "lxrescue",
+    "n": 110,
+    "heading": [
+      "Conversation rescue help",
+      "损坏会话正文抢救用法"
+    ],
+    "path": "M5 3h10l4 4v5M5 3v18h7M9 8h4m-4 4h2m6 2v7m-3-3 3 3 3-3",
+    "tone": "#2253a0",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": "{\"type\": \"session\", \"version\": 4}\n{\"type\": \"user/message\", \"seq\": 0, \"data\": {\"role\": \"user\", \"content\": [{\"type\": \"text\", \"text\": \"List the three revised stations.\"}]}}\n{\"seq\":1,\"data\":\n{\"type\": \"assistant/message\", \"seq\": 2, \"data\": {\"role\": \"assistant\", \"content\": [{\"type\": \"text\", \"text\": \"South · East · Ridge\"}]}}\n{\"type\": \"user/message\", \"seq\": 2, \"data\": {\"role\": \"user\", \"content\": [{\"type\": \"text\", \"text\": \"Keep the original IDs.\"}]}}",
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Choose a UTF-8 log copy. Reasoning, attachments and tool data are excluded. For Zstandard see the offline reader in the guide.",
+      "选择 UTF-8 日志副本，跳过推理、附件和工具内容。Zstandard 见指南中的离线读取器。"
+    ]
+  },
+  {
+    "id": "lx-restore-trial",
+    "identity": "LXRestoreTrial",
+    "title": [
+      "Backup restore trial",
+      "升级前备份还原演练"
+    ],
+    "intro": [
+      "Compare two folders through a temporary restore and check every file by SHA-256.",
+      "把备份试还原到浏览器临时区，逐文件核对相对路径及 SHA-256。"
+    ],
+    "detail": [
+      "Choose original then backup folders. Confirm their locations independently. JSON compares manifests only. Plain files, no archives.",
+      "依次选择原件、备份文件夹。请自行确认位置独立。JSON 只比较清单，文件夹须已解包。"
+    ],
+    "command": "lxrestoretest",
+    "n": 104,
+    "heading": [
+      "Backup restore trial help",
+      "升级前备份还原演练用法"
+    ],
+    "path": "M4 12a8 8 0 1 1 3 6M4 5v7h7m-1 2 3 3 5-6",
+    "tone": "#106751",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "original": {
+        "survey.csv": "d12c",
+        "draft.md": "770b",
+        "map.png": "119d"
+      },
+      "backup": {
+        "survey.csv": "d12c",
+        "map.png": "33de"
+      },
+      "independent": true
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Choose original then backup folders. Confirm their locations independently. JSON compares manifests only. Plain files, no archives.",
+      "依次选择原件、备份文件夹。请自行确认位置独立。JSON 只比较清单，文件夹须已解包。"
+    ]
+  },
+  {
+    "id": "lx-asset-relink",
+    "identity": "LXAssetRelink",
+    "title": [
+      "Attachment relinker",
+      "丢失附件找回与重联"
+    ],
+    "intro": [
+      "Find missing attachments in a backup by content digest and build a portable reading folder.",
+      "用内容摘要在备份中找回缺失附件，导出独立阅读目录。"
+    ],
+    "detail": [
+      "Provide refs with name and SHA-256, then choose a backup folder. Only a verified folder match includes real files in the ZIP.",
+      "填入含 name 和 sha256 的 refs，再选备份文件夹。仅将实际选取且摘要相符的文件打入 ZIP。"
+    ],
+    "command": "lxrelink",
+    "n": 109,
+    "heading": [
+      "Attachment relinker help",
+      "丢失附件找回与重联用法"
+    ],
+    "path": "M7 14l8-8a3 3 0 0 1 4 4L9 20a5 5 0 0 1-7-7L13 2m-3 12 7-7",
+    "tone": "#593aaa",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "refs": [
+        {
+          "name": "A.png",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+          "name": "B.png",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        }
+      ],
+      "assets": [
+        {
+          "name": "recovered/sample.png",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Provide refs with name and SHA-256, then choose a backup folder. Only a verified folder match includes real files in the ZIP.",
+      "填入含 name 和 sha256 的 refs，再选备份文件夹。仅将实际选取且摘要相符的文件打入 ZIP。"
+    ]
+  },
+  {
+    "id": "lx-handoff-excerpt-pack",
+    "identity": "LXHandoffExcerptPack",
+    "title": [
+      "Offline handoff",
+      "超限长任务离线续作包"
+    ],
+    "intro": [
+      "Assemble selected requirements, files and pending actions into byte-limited handoff notes.",
+      "把选定的要求、文件和待办编成可直接粘贴到新会话的限长交接包。"
+    ],
+    "detail": [
+      "Use a JSON checklist or an excerpt with one item per line. Keep source labels. Review every part before sharing.",
+      "导入 JSON 清单或每行一项的摘录，保留来源标识。分享前逐段检查。"
+    ],
+    "command": "lxhandoffkit",
+    "n": 113,
+    "heading": [
+      "Offline handoff help",
+      "超限长任务离线续作包用法"
+    ],
+    "path": "M3 4h11v9H3zM9 16v4h12V9h-4m-6 1 7 6m0-4v4h-4",
+    "tone": "#006373",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "budget": 1024,
+      "items": [
+        {
+          "kind": "must",
+          "text": "Preserve station IDs",
+          "source": "L16"
+        },
+        {
+          "kind": "done",
+          "text": "8 sites matched",
+          "source": "report.md"
+        },
+        {
+          "kind": "next",
+          "text": "Check unmapped rows",
+          "source": "L42"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use a JSON checklist or an excerpt with one item per line. Keep source labels. Review every part before sharing.",
+      "导入 JSON 清单或每行一项的摘录，保留来源标识。分享前逐段检查。"
+    ]
+  },
+  {
+    "id": "lx-move-reconcile",
+    "identity": "LXMoveReconcile",
+    "title": [
+      "Workspace move audit",
+      "跨盘迁移防覆盖与对账"
+    ],
+    "intro": [
+      "Reconcile multiple source folders against a destination without overwriting anything.",
+      "多源目录合并前后核对目标，列出碰撞、差异与安全补件清单。"
+    ],
+    "detail": [
+      "Select two source folders and a destination or compare JSON file maps. Collisions and duplicate sources require manual review.",
+      "选两个源目录和一个目标，或导入 JSON 文件清单。重名或同内容多来源需要人工裁决。"
+    ],
+    "command": "lxmovecheck",
+    "n": 115,
+    "heading": [
+      "Workspace move audit help",
+      "跨盘迁移防覆盖与对账用法"
+    ],
+    "path": "M4 4v4c0 4 8 4 8 8v5M20 4v4c0 4-8 4-8 8m-4 1 4 4 4-4",
+    "tone": "#2253a0",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "sources": [
+        {
+          "root": "West",
+          "files": {
+            "A.png": "8a",
+            "old.md": "b4",
+            "data.csv": "30"
+          }
+        },
+        {
+          "root": "East",
+          "files": {
+            "a.png": "73",
+            "new.csv": "99"
+          }
+        }
+      ],
+      "target": {
+        "old.md": "b4",
+        "data.csv": "5e"
+      }
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Select two source folders and a destination or compare JSON file maps. Collisions and duplicate sources require manual review.",
+      "选两个源目录和一个目标，或导入 JSON 文件清单。重名或同内容多来源需要人工裁决。"
+    ]
+  },
+  {
+    "id": "lx-catalog-source-ledger",
+    "identity": "LXCatalogSourceLedger",
+    "title": [
+      "Catalog reconciliation",
+      "多源目录缺项追踪"
+    ],
+    "intro": [
+      "Compare two catalog snapshots by package path to distinguish missing entries and old links.",
+      "按插件子目录核对两份市场快照，区分缺项、旧链接与重复记录。"
+    ],
+    "detail": [
+      "Select reference and observed plugins.json or author index files. Filter by owner or path. Presence and source eligibility are separate.",
+      "选择基准和实际目录，可用作者索引或 plugins.json。可按作者、路径筛选。收录口径须另外确认。"
+    ],
+    "command": "lxcattrace",
+    "n": 101,
+    "heading": [
+      "Catalog reconciliation help",
+      "多源目录缺项追踪用法"
+    ],
+    "path": "M2 4h8v16H2zM14 4h8v16h-8zM5 9h2m-2 5h2m10-5h2",
+    "tone": "#106751",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "expected": [
+        {
+          "url": "https://github.com/example/study/tree/main/packages/notes",
+          "version": "1.0.0"
+        },
+        {
+          "url": "https://github.com/example/study/tree/main/packages/plot",
+          "version": "1.0.0"
+        },
+        {
+          "url": "https://github.com/example/study/tree/main/packages/table",
+          "version": "1.0.0"
+        }
+      ],
+      "actual": [
+        {
+          "url": "https://github.com/example/study/tree/main/packages/notes",
+          "version": "0.9.0"
+        },
+        {
+          "url": "https://github.com/example/study/tree/main/packages/table",
+          "version": "1.0.0"
+        }
+      ],
+      "prefix": ""
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Select reference and observed plugins.json or author index files. Filter by owner or path. Presence and source eligibility are separate.",
+      "选择基准和实际目录，可用作者索引或 plugins.json。可按作者、路径筛选。收录口径须另外确认。"
+    ]
+  },
+  {
+    "id": "lx-host-version-pairing",
+    "identity": "LXHostVersionPairing",
+    "title": [
+      "Two-host version picker",
+      "双宿主兼容选版单"
+    ],
+    "intro": [
+      "Find declared package versions shared by two DSH hosts and identify packages that need separate releases.",
+      "按两版宿主计算插件声明兼容交集，区分需分版安装和未知项。"
+    ],
+    "detail": [
+      "Enter two full host versions and package manifests. Use exact versions, comparisons, caret, tilde, star or double-bar alternatives. Installation still needs testing.",
+      "填两个完整宿主版本与包清单。支持完整版本、比较符、波浪号、脱字符、星号和双竖线分支。仍需实装验证。"
+    ],
+    "command": "lxpickver",
+    "n": 102,
+    "heading": [
+      "Two-host version picker help",
+      "双宿主兼容选版单用法"
+    ],
+    "path": "M3 6h18M3 18h18M7 3v6m10 6v6M9 12h6m-2-2 2 2-2 2",
+    "tone": "#593aaa",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "hosts": [
+        "0.3.0-rc.5",
+        "0.4.0-rc.1"
+      ],
+      "packages": [
+        {
+          "name": "analysis",
+          "version": "1.0.0",
+          "engines": {
+            "dsh": "0.3.0-rc.5 || 0.4.0-rc.1"
+          }
+        },
+        {
+          "name": "legacy",
+          "version": "1.0.0",
+          "engines": {
+            "dsh": "0.3.0-rc.5"
+          }
+        },
+        {
+          "name": "legacy",
+          "version": "2.0.0",
+          "engines": {
+            "dsh": "0.4.0-rc.1"
+          }
+        },
+        {
+          "name": "draft",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Enter two full host versions and package manifests. Use exact versions, comparisons, caret, tilde, star or double-bar alternatives. Installation still needs testing.",
+      "填两个完整宿主版本与包清单。支持完整版本、比较符、波浪号、脱字符、星号和双竖线分支。仍需实装验证。"
+    ]
+  },
+  {
+    "id": "lx-preset-three-way",
+    "identity": "LXPresetThreeWay",
+    "title": [
+      "Three-way preset merge",
+      "预设三方迁移"
+    ],
+    "intro": [
+      "Carry local edits into updated structured presets and separate conflicts before applying anything.",
+      "对照新旧默认值与本地设置，生成保留个人修改的预设草稿和冲突表。"
+    ],
+    "detail": [
+      "Supply three JSON objects keyed by ID or arrays of unique IDs. Values merge as units. Review ordering, deletions and conflicts manually.",
+      "提供三份按标识索引的 JSON 对象或唯一 id 数组。逐项整体合并，顺序、删除和冲突须人工复核。"
+    ],
+    "command": "lxweave",
+    "n": 103,
+    "heading": [
+      "Three-way preset merge help",
+      "预设三方迁移用法"
+    ],
+    "path": "M4 3v4c0 4 8 4 8 8M20 3v4c0 4-8 4-8 8M12 3v18m-4-4 4 4 4-4",
+    "tone": "#006373",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "base": {
+        "limit": 2,
+        "model": "A",
+        "old": 1
+      },
+      "mine": {
+        "limit": 3,
+        "model": "B",
+        "old": 1
+      },
+      "next": {
+        "limit": 2,
+        "model": "C",
+        "filter": true
+      }
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Supply three JSON objects keyed by ID or arrays of unique IDs. Values merge as units. Review ordering, deletions and conflicts manually.",
+      "提供三份按标识索引的 JSON 对象或唯一 id 数组。逐项整体合并，顺序、删除和冲突须人工复核。"
+    ]
+  },
+  {
+    "id": "lx-update-remainder",
+    "identity": "LXUpdateRemainder",
+    "title": [
+      "Update follow-up",
+      "插件更新失败续办单"
+    ],
+    "intro": [
+      "Resume a failed batch review with loaded versions, install outcomes and rollback sources.",
+      "核实批量升级后的实际加载版本，整理未生效项与回退来源。"
+    ],
+    "detail": [
+      "Supply the last snapshot per plugin with its target, actual loaded version and source. No automatic installs or restarts.",
+      "提供每款插件的目标版本、最新加载版本和来源。仅生成后续操作单，不执行安装和重启。"
+    ],
+    "command": "lxupdateplan",
+    "n": 112,
+    "heading": [
+      "Update follow-up help",
+      "插件更新失败续办单用法"
+    ],
+    "path": "M4 6h8m-8 6h6m-6 6h6m4-3 4 4 4-4M18 5v14",
+    "tone": "#2253a0",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "updates": [
+        {
+          "id": "atlas",
+          "want": "2",
+          "loaded": "2"
+        },
+        {
+          "id": "reports",
+          "want": "3",
+          "loaded": "2",
+          "source": "archive",
+          "previous": "2",
+          "error": "bundle-in-use"
+        },
+        {
+          "id": "search",
+          "want": "1.1"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Supply the last snapshot per plugin with its target, actual loaded version and source. No automatic installs or restarts.",
+      "提供每款插件的目标版本、最新加载版本和来源。仅生成后续操作单，不执行安装和重启。"
+    ]
+  },
+  {
+    "id": "lx-skill-roster-triage",
+    "identity": "LXSkillRosterTriage",
+    "title": [
+      "Skill roster triage",
+      "技能清单故障隔离"
+    ],
+    "intro": [
+      "Find bad providers and Unicode breaks in a skill registry before sending a request.",
+      "在请求前检查技能清单提供者、重复标识与截断造成的 Unicode 断裂，附手动排障技能。"
+    ],
+    "detail": [
+      "Use a sanitized registry and a known UTF-16 limit. Omit the limit if unknown. No skill scripts are run.",
+      "输入脱敏注册清单。仅在已知时填写 UTF-16 截断阈值。不会执行技能脚本。"
+    ],
+    "command": "lxskilltriage",
+    "n": 111,
+    "heading": [
+      "Skill roster triage help",
+      "技能清单故障隔离用法"
+    ],
+    "path": "M4 5h9M4 11h6m-6 6h6M17 7l5 13H12zM17 12v3m0 2v.2",
+    "tone": "#106751",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "limit": 12,
+      "skills": [
+        {
+          "id": "outline",
+          "provider": "lab",
+          "description": "Draft plan"
+        },
+        {
+          "id": "census",
+          "provider": {},
+          "description": "Analyze"
+        },
+        {
+          "id": "field",
+          "provider": "lab",
+          "description": "abcdefghijk🟢 Text"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use a sanitized registry and a known UTF-16 limit. Omit the limit if unknown. No skill scripts are run.",
+      "输入脱敏注册清单。仅在已知时填写 UTF-16 截断阈值。不会执行技能脚本。"
+    ]
+  },
+  {
+    "id": "lx-run-recovery",
+    "identity": "LXRunRecovery",
+    "title": [
+      "Missed run recovery",
+      "定时任务失败补跑单"
+    ],
+    "intro": [
+      "Prepare follow-up drafts for confirmed pre-execution failures without repeating completed tasks.",
+      "按单次触发对账，为确认未执行的失败任务生成补跑草稿，剔除已补跑项。"
+    ],
+    "detail": [
+      "Use a stable task ID, occurrence time and explicit side-effect flag. Only failed-before with sideEffect false qualifies. Nothing is sent.",
+      "提供稳定任务标识、触发时间与副作用标志。只有 failed-before 且 sideEffect 为 false 才列为可补跑。不会发送。"
+    ],
+    "command": "lxrecoverrun",
+    "n": 114,
+    "heading": [
+      "Missed run recovery help",
+      "定时任务失败补跑单用法"
+    ],
+    "path": "M3 5h18v15H3zM3 9h18M8 3v4m8-4v4M9 12l6 3-6 3z",
+    "tone": "#593aaa",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "events": [
+        {
+          "id": "report",
+          "at": "2026-11-10",
+          "status": "ok",
+          "sideEffect": false
+        },
+        {
+          "id": "report",
+          "at": "2026-11-11",
+          "status": "failed-before",
+          "sideEffect": false
+        },
+        {
+          "id": "mail",
+          "at": "2026-11-11",
+          "status": "timeout",
+          "sideEffect": true
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use a stable task ID, occurrence time and explicit side-effect flag. Only failed-before with sideEffect false qualifies. Nothing is sent.",
+      "提供稳定任务标识、触发时间与副作用标志。只有 failed-before 且 sideEffect 为 false 才列为可补跑。不会发送。"
+    ]
+  },
+  {
+    "id": "lx-retry-spend-trail",
+    "identity": "LXRetrySpendTrail",
+    "title": [
+      "Background retry costs",
+      "后台重复请求止损看板"
+    ],
+    "intro": [
+      "Group repeated background failures and report measured token usage and coverage.",
+      "按会话归并后台重复失败，标出首次异常和已记录的用量覆盖率。"
+    ],
+    "detail": [
+      "Use ordered requests with unique IDs and sanitized input fingerprints. Tokens are observed usage, never a bill. Pause and check the affected job manually.",
+      "按时间输入请求记录，使用唯一请求标识和脱敏输入指纹。用量不代表账单，请人工核对并暂停异常任务。"
+    ],
+    "command": "lxretrywatch",
+    "n": 120,
+    "heading": [
+      "Background retry costs help",
+      "后台重复请求止损看板用法"
+    ],
+    "path": "M3 20h18M5 16v-3m5 3V7m5 9V4m5 12v-6M3 8l5-5",
+    "tone": "#006373",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "events": [
+        {
+          "id": "0",
+          "at": "09:00",
+          "kind": "compact",
+          "session": "lab",
+          "input": "v3",
+          "error": "limit",
+          "tokens": 800
+        },
+        {
+          "id": "1",
+          "at": "09:01",
+          "kind": "compact",
+          "session": "lab",
+          "input": "v3",
+          "error": "limit",
+          "tokens": null
+        },
+        {
+          "id": "2",
+          "at": "09:02",
+          "kind": "compact",
+          "session": "lab",
+          "input": "v3",
+          "error": "limit",
+          "tokens": 800
+        },
+        {
+          "id": "3",
+          "at": "09:03",
+          "kind": "summary",
+          "session": "lab",
+          "input": "v3",
+          "error": "limit",
+          "tokens": 800
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use ordered requests with unique IDs and sanitized input fingerprints. Tokens are observed usage, never a bill. Pause and check the affected job manually.",
+      "按时间输入请求记录，使用唯一请求标识和脱敏输入指纹。用量不代表账单，请人工核对并暂停异常任务。"
+    ]
+  },
+  {
+    "id": "lx-mcp-boot-ledger",
+    "identity": "LXMcpBootLedger",
+    "title": [
+      "MCP startup ledger",
+      "MCP 冷启动与常驻开销定位"
+    ],
+    "intro": [
+      "Measure overlapping service startup intervals and separate instructions, catalogs and tool definitions.",
+      "按服务拆分 MCP 启动重叠区间、说明、目录和工具定义字节。"
+    ],
+    "detail": [
+      "Use the same clock in seconds. The byte columns show instructions, catalog and loaded definitions. Change one setting and compare the export.",
+      "时间使用同一时钟的秒数。字节依次为说明、目录、已加载定义。修改单项后再次导出对比。"
+    ],
+    "command": "lxmcpcost",
+    "n": 105,
+    "heading": [
+      "MCP startup ledger help",
+      "MCP 冷启动与常驻开销定位用法"
+    ],
+    "path": "M3 5h12v4H3zm6 7h12v4H9zM3 20h18M9 4v16",
+    "tone": "#2253a0",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "servers": [
+        {
+          "id": "docs",
+          "description": "Search the project folder.",
+          "start": 0,
+          "end": 5,
+          "catalog": [
+            "search",
+            "use"
+          ],
+          "deferred": 2
+        },
+        {
+          "id": "plots",
+          "description": "View station plots.",
+          "start": 3,
+          "end": 8
+        },
+        {
+          "id": "empty"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use the same clock in seconds. The byte columns show instructions, catalog and loaded definitions. Change one setting and compare the export.",
+      "时间使用同一时钟的秒数。字节依次为说明、目录、已加载定义。修改单项后再次导出对比。"
+    ]
+  },
+  {
+    "id": "lx-snapshot-headroom",
+    "identity": "LXSnapshotHeadroom",
+    "title": [
+      "Snapshot capacity",
+      "并发快照磁盘容量预演"
+    ],
+    "intro": [
+      "Estimate safe concurrency from reserved disk space and a measured snapshot size.",
+      "根据实测单次快照和磁盘保留量，预演并发容量缺口及分批顺序。"
+    ],
+    "detail": [
+      "Use GiB throughout. Enter current free space, reserve, measured size per session and requested count. Remeasure before each batch.",
+      "统一用 GiB 输入可用量、保留量、实测单会话增量和计划并发数。每批运行前须复测空间。"
+    ],
+    "command": "lxspaceplan",
+    "n": 119,
+    "heading": [
+      "Snapshot capacity help",
+      "并发快照磁盘容量预演用法"
+    ],
+    "path": "M3 7l9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4",
+    "tone": "#106751",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "free": 20,
+      "reserve": 4,
+      "per": 6,
+      "planned": 3
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use GiB throughout. Enter current free space, reserve, measured size per session and requested count. Remeasure before each batch.",
+      "统一用 GiB 输入可用量、保留量、实测单会话增量和计划并发数。每批运行前须复测空间。"
+    ]
+  },
+  {
+    "id": "lx-change-origin-bands",
+    "identity": "LXChangeOriginBands",
+    "title": [
+      "Concurrent edit review",
+      "并发改动分离评审"
+    ],
+    "intro": [
+      "Separate uniquely supported changes from overlaps and unattributed edits.",
+      "用基准、路径和差异内容复核并发会话的改动归属，单列重叠和未知项。"
+    ],
+    "detail": [
+      "Use a diff list and per-session evidence. Match exact base, path and patch. A timestamp alone cannot establish authorship.",
+      "输入差异列表和各会话证据，仅按基准、路径与差异原文精确匹配。无法单凭时间戳认领。"
+    ],
+    "command": "lxwhochanged",
+    "n": 118,
+    "heading": [
+      "Concurrent edit review help",
+      "并发改动分离评审用法"
+    ],
+    "path": "M3 4h8v11H3zM13 9h8v11h-8zM6 8h2m8 8h2",
+    "tone": "#593aaa",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "diff": [
+        {
+          "id": "A",
+          "base": "v1",
+          "path": "src/a.js",
+          "patch": "+run()"
+        },
+        {
+          "id": "B",
+          "base": "v1",
+          "path": "src/b.js",
+          "patch": "+test()"
+        }
+      ],
+      "evidence": [
+        {
+          "session": "A1",
+          "base": "v1",
+          "path": "src/a.js",
+          "patch": "+run()"
+        },
+        {
+          "session": "B1",
+          "base": "v1",
+          "path": "src/b.js",
+          "patch": "+test()"
+        },
+        {
+          "session": "B2",
+          "base": "v1",
+          "path": "src/b.js",
+          "patch": "+test()"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use a diff list and per-session evidence. Match exact base, path and patch. A timestamp alone cannot establish authorship.",
+      "输入差异列表和各会话证据，仅按基准、路径与差异原文精确匹配。无法单凭时间戳认领。"
+    ]
+  },
+  {
+    "id": "lx-repo-pointer-walk",
+    "identity": "LXRepoPointerWalk",
+    "title": [
+      "Repository pointer review",
+      "多仓工作树漏检与交付顺序"
+    ],
+    "intro": [
+      "Check submodule pointers and missing nested repositories before parent commits.",
+      "按仓库层级核对子模块指针、未初始化项与缺失嵌套仓，导出交付次序。"
+    ],
+    "detail": [
+      "Enter an expected row per repository, with head from the new working tree or omit it if absent. Check remote availability separately.",
+      "每个预期子仓一条记录，head 取自新工作树，缺失时省略。远端提交需另行检查。"
+    ],
+    "command": "lxrepopins",
+    "n": 116,
+    "heading": [
+      "Repository pointer review help",
+      "多仓工作树漏检与交付顺序用法"
+    ],
+    "path": "M9 3h6v5H9zM3 16h6v5H3zm12 0h6v5h-6zM12 8v4m-6 4v-4h12v4",
+    "tone": "#006373",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "repos": [
+        {
+          "path": "tools",
+          "type": "submodule",
+          "pointer": "55de"
+        },
+        {
+          "path": "libs/data",
+          "type": "submodule",
+          "pointer": "af19",
+          "head": "301c"
+        },
+        {
+          "path": "vendor/lab",
+          "type": "nested"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Enter an expected row per repository, with head from the new working tree or omit it if absent. Check remote availability separately.",
+      "每个预期子仓一条记录，head 取自新工作树，缺失时省略。远端提交需另行检查。"
+    ]
+  },
+  {
+    "id": "lx-ignored-path-trace",
+    "identity": "LXIgnoredPathTrace",
+    "title": [
+      "Search omission review",
+      "文件漏搜与误报删除定位"
+    ],
+    "intro": [
+      "Distinguish deletion, ignored paths and incomplete file searches using explicit evidence.",
+      "结合存在性、跟踪状态与忽略规则，区分真删除、被忽略和漏搜。"
+    ],
+    "detail": [
+      "Use boolean evidence and Git rule locations. Omit unavailable fields. A missing search result is not proof of deletion.",
+      "采用布尔值和 Git 规则位置，缺失证据请省略。搜索缺项不能证明已删除。"
+    ],
+    "command": "lxwhyhide",
+    "n": 117,
+    "heading": [
+      "Search omission review help",
+      "文件漏搜与误报删除定位用法"
+    ],
+    "path": "M16 10a6 6 0 1 0-12 0 6 6 0 0 0 12 0m-2 5 6 6M7 10h6",
+    "tone": "#2253a0",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "paths": [
+        {
+          "path": "temp.txt",
+          "exists": true,
+          "tracked": false,
+          "rule": ".gitignore:8:*.txt"
+        },
+        {
+          "path": "old.md",
+          "before": true,
+          "exists": false
+        },
+        {
+          "path": "main.js",
+          "exists": true,
+          "found": true
+        },
+        {
+          "path": "app.bin"
+        }
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Use boolean evidence and Git rule locations. Omit unavailable fields. A missing search result is not proof of deletion.",
+      "采用布尔值和 Git 规则位置，缺失证据请省略。搜索缺项不能证明已删除。"
+    ]
+  },
+  {
+    "id": "lx-drive-path-mender",
+    "identity": "LXDrivePathMender",
+    "title": [
+      "Windows link repair",
+      "Windows 交付链接批量修复"
+    ],
+    "intro": [
+      "Repair malformed Windows paths in Markdown links while preserving code samples.",
+      "修订 Markdown 交付链接中误加的盘符前导斜杠，保留代码示例，导出逆向记录。"
+    ],
+    "detail": [
+      "Review changes to inline drive links. No URL or local target is opened. Keep the original until all links have been tested.",
+      "复核行内盘符链接。不会访问网址或打开本地目标。请保留原件并验证链接。"
+    ],
+    "command": "lxdrivelink",
+    "n": 106,
+    "heading": [
+      "Windows link repair help",
+      "Windows 交付链接批量修复用法"
+    ],
+    "path": "M3 5h18v14H3zM7 9l3 3-3 3m6 0h4",
+    "tone": "#106751",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": "[Report](</D:/Study A/table.csv>)\n[Chart](/E:/Charts/image.png)\n[Guide](https://example.org/guide)",
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Review changes to inline drive links. No URL or local target is opened. Keep the original until all links have been tested.",
+      "复核行内盘符链接。不会访问网址或打开本地目标。请保留原件并验证链接。"
+    ]
+  },
+  {
+    "id": "lx-quote-anchor",
+    "identity": "LXQuoteAnchor",
+    "title": [
+      "Quote relocation",
+      "改稿前原文引用复位"
+    ],
+    "intro": [
+      "Move a selected quote to its new line numbers only when its text remains unique.",
+      "在新稿中重新定位原文区间，遇重复段落停止自动认领，导出可复制引用。"
+    ],
+    "detail": [
+      "Enter a relative path and 1-based inclusive line range. Provide old and new UTF-8 text. Review ambiguous positions before editing.",
+      "输入相对路径和起止行号，从 1 开始并包含末行。提供新旧两份文本，命中多处时请人工选择。"
+    ],
+    "command": "lxlinecite",
+    "n": 107,
+    "heading": [
+      "Quote relocation help",
+      "改稿前原文引用复位用法"
+    ],
+    "path": "M3 6h7v7H6l-2 5m10-12h7v7h-4l-2 5",
+    "tone": "#593aaa",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "path": "notes.md",
+      "text": "North\nStation B\nSouth",
+      "to": 2,
+      "current": "Summary\nDraft\nNorth\nStation B\nSouth",
+      "from": 2
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Enter a relative path and 1-based inclusive line range. Provide old and new UTF-8 text. Review ambiguous positions before editing.",
+      "输入相对路径和起止行号，从 1 开始并包含末行。提供新旧两份文本，命中多处时请人工选择。"
+    ]
+  },
+  {
+    "id": "lx-focus-crop-sheet",
+    "identity": "LXFocusCropSheet",
+    "title": [
+      "Screenshot focus sheets",
+      "超限长截图重点导出"
+    ],
+    "intro": [
+      "Select regions, mask sensitive areas and group image exports by measured payload.",
+      "圈选长截图重点区域，添加实色遮挡，按实际编码体积分批导出。"
+    ],
+    "detail": [
+      "Choose a PNG or JPEG and drag on it. Switch to Mask to cover pixels. The limit is Base64 bytes, excluding request headers. Inspect every export.",
+      "选 PNG 或 JPEG 后拖动圈选，切换到遮挡可覆盖像素。上限为 Base64 字节，不含请求头。发送前检查导出图。"
+    ],
+    "command": "lxshotcrop",
+    "n": 108,
+    "heading": [
+      "Screenshot focus sheets help",
+      "超限长截图重点导出用法"
+    ],
+    "path": "M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6M7 8h10v8H7z",
+    "tone": "#006373",
+    "states": {
+      "recovered": [
+        "Recovered",
+        "已抢救"
+      ],
+      "invalid": [
+        "Invalid",
+        "损坏"
+      ],
+      "gap": [
+        "Gap",
+        "不连续"
+      ],
+      "duplicate": [
+        "Duplicate",
+        "重复"
+      ],
+      "verified": [
+        "Verified",
+        "相符"
+      ],
+      "missing": [
+        "Missing",
+        "缺失"
+      ],
+      "changed": [
+        "Changed",
+        "内容不同"
+      ],
+      "extra": [
+        "Extra",
+        "额外"
+      ],
+      "matched": [
+        "Matched",
+        "匹配"
+      ],
+      "included": [
+        "Selected",
+        "入选"
+      ],
+      "same": [
+        "Identical",
+        "同内容"
+      ],
+      "collision": [
+        "Collision",
+        "路径冲突"
+      ],
+      "conflict": [
+        "Conflict",
+        "冲突"
+      ],
+      "copy": [
+        "Copy",
+        "补件"
+      ],
+      "stale": [
+        "Different",
+        "不一致"
+      ],
+      "present": [
+        "Present",
+        "已收录"
+      ],
+      "common": [
+        "Shared",
+        "通用"
+      ],
+      "split": [
+        "Split",
+        "分开"
+      ],
+      "unknown": [
+        "Unknown",
+        "未知"
+      ],
+      "blocked": [
+        "Blocked",
+        "受限"
+      ],
+      "removed": [
+        "Removed",
+        "移除"
+      ],
+      "upstream": [
+        "Upstream",
+        "上游"
+      ],
+      "kept": [
+        "Local",
+        "本地"
+      ],
+      "active": [
+        "Active",
+        "已生效"
+      ],
+      "busy": [
+        "In-use",
+        "占用中"
+      ],
+      "restart": [
+        "Restart",
+        "待重启"
+      ],
+      "retry": [
+        "Retry",
+        "待复核"
+      ],
+      "review": [
+        "Review",
+        "人工确认"
+      ],
+      "done": [
+        "Done",
+        "已完成"
+      ],
+      "repeat": [
+        "Repeat",
+        "连续失败"
+      ],
+      "single": [
+        "Single",
+        "单次失败"
+      ],
+      "measured": [
+        "Timed",
+        "已计时"
+      ],
+      "total": [
+        "Total",
+        "总计"
+      ],
+      "capacity": [
+        "Capacity",
+        "容量"
+      ],
+      "assigned": [
+        "Assigned",
+        "已归属"
+      ],
+      "overlap": [
+        "Overlap",
+        "重叠"
+      ],
+      "independent": [
+        "Separate",
+        "独立"
+      ],
+      "nested": [
+        "Absent",
+        "缺少嵌套仓"
+      ],
+      "uninitialized": [
+        "Uninitialized",
+        "未初始化"
+      ],
+      "mismatch": [
+        "Mismatch",
+        "指针不符"
+      ],
+      "deleted": [
+        "Deleted",
+        "已删除"
+      ],
+      "ignored": [
+        "Ignored",
+        "已忽略"
+      ],
+      "found": [
+        "Found",
+        "已找到"
+      ],
+      "unseen": [
+        "Unseen",
+        "未检出"
+      ],
+      "fixed": [
+        "Revised",
+        "已修订"
+      ],
+      "ambiguous": [
+        "Ambiguous",
+        "多处命中"
+      ]
+    },
+    "sample": {
+      "limit": 1200000,
+      "sizes": [
+        235700,
+        982000,
+        143001
+      ]
+    },
+    "verb": "demo",
+    "noInput": true,
+    "hint": [
+      "",
+      ""
+    ],
+    "action": [
+      "Run",
+      "运行"
+    ],
+    "version": "0.5.0",
+    "retain": [
+      "Only language is saved.",
+      "仅保存语言。"
+    ],
+    "limits": [
+      "Choose a PNG or JPEG and drag on it. Switch to Mask to cover pixels. The limit is Base64 bytes, excluding request headers. Inspect every export.",
+      "选 PNG 或 JPEG 后拖动圈选，切换到遮挡可覆盖像素。上限为 Base64 字节，不含请求头。发送前检查导出图。"
+    ]
+  }
+]

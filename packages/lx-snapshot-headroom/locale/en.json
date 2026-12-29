@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSnapshotHeadroom · Snapshot capacity",
+    "description": "Estimate safe concurrency from reserved disk space and a measured snapshot size. Use /lxspaceplan help."
+  }
+}

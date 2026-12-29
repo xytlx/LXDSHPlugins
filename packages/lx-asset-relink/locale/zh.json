@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXAssetRelink · 丢失附件找回与重联",
+    "description": "用内容摘要在备份中找回缺失附件，导出独立阅读目录。 输入 /lxrelink help 查看用法。"
+  }
+}

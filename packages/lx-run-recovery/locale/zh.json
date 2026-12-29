@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRunRecovery · 定时任务失败补跑单",
+    "description": "按单次触发对账，为确认未执行的失败任务生成补跑草稿，剔除已补跑项。 输入 /lxrecoverrun help 查看用法。"
+  }
+}

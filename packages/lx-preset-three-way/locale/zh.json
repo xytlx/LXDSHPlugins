@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXPresetThreeWay · 预设三方迁移",
+    "description": "对照新旧默认值与本地设置，生成保留个人修改的预设草稿和冲突表。 输入 /lxweave help 查看用法。"
+  }
+}

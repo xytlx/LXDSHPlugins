@@ -1,0 +1,157 @@
+@self {
+  flex: none;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  color-scheme: light dark;
+  --ink: light-dark(#102649, #f3f8ff);
+  --bg: light-dark(#fff, #0a1527);
+  --wash: light-dark(#edf5ff, #132949);
+  --mark: light-dark(#144fa6, #92c6ff);
+  --edge: color-mix(in srgb, var(--ink) 18%, transparent);
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    14px/1.5 system-ui,
+    sans-serif;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  max-height: 60vh;
+  overflow: auto;
+  box-shadow: 0 4px 16px #001b5510;
+  margin: 4px auto;
+  overflow-wrap: anywhere;
+}
+@self * {
+  box-sizing: border-box;
+}
+@self .inside {
+  padding: 12px 16px;
+}
+@self .bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 8px 0;
+}
+@self header.bar {
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--edge);
+  background: var(--wash);
+  margin: 0;
+}
+@self b {
+  font-weight: 650;
+  letter-spacing: 0.015em;
+}
+@self strong {
+  font-size: 16px;
+  flex: 1;
+  min-width: 150px;
+}
+@self small {
+  font-size: 12px;
+  color: var(--mark);
+}
+@self button,@self .pick,@self input,@self textarea {
+  background: var(--bg);
+  border: 1px solid var(--edge);
+  color: var(--ink);
+  border-radius: 7px;
+  padding: 6px 10px;
+  font: inherit;
+  line-height: 1.4;
+  max-width: 100%;
+  min-width: 0;
+}
+@self button,@self .pick {
+  cursor: pointer;
+  font-weight: 550;
+  display: inline-block;
+}
+@self button:enabled:hover,@self .pick:hover,@self button[aria-pressed=true] {
+  color: var(--mark);
+  border-color: currentColor;
+  background: var(--wash);
+}
+@self button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+@self button.main {
+  background: #1753ad;
+  color: white;
+  border-color: transparent;
+}
+@self :focus-visible,@self .pick:focus-within {
+  outline: 2px solid var(--mark);
+  outline-offset: 1px;
+}
+@self .pick input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+@self textarea {
+  width: 100%;
+  height: 100px;
+  resize: vertical;
+  font:
+    13px/1.45 ui-monospace,
+    Consolas,
+    monospace;
+  display: block;
+  margin: 8px 0;
+}
+@self input[type=number] {
+  width: 92px;
+  margin-left: 5px;
+}
+@self .rows {
+  user-select: text;
+  max-height: 29vh;
+  overflow: auto;
+  margin-top: 8px;
+}
+@self .item {
+  border-bottom: 1px solid var(--edge);
+  display: grid;
+  grid-template-columns: 1fr 1.6fr 2fr;
+  gap: 10px;
+  padding: 7px 3px;
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+}
+@self .item b {
+  color: var(--mark);
+}
+@self .chip {
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--wash);
+  color: var(--mark);
+  font-variant-numeric: tabular-nums;
+}
+@self .track {
+  background: var(--wash);
+  height: 9px;
+  border-radius: 3px;
+}
+@self .track span {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: light-dark(#0072b2, #56b4e9);
+}
+@self [role=alert] {
+  color: var(--mark);
+  font-weight: 600;
+}
+@self details summary {
+  cursor: pointer;
+  color: var(--mark);
+  padding: 5px 0;
+}

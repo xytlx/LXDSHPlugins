@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXAssetRelink · Attachment relinker",
+    "description": "Find missing attachments in a backup by content digest and build a portable reading folder. Use /lxrelink help."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCatalogSourceLedger · 多源目录缺项追踪",
+    "description": "按插件子目录核对两份市场快照，区分缺项、旧链接与重复记录。 输入 /lxcattrace help 查看用法。"
+  }
+}

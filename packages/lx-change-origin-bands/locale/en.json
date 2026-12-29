@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXChangeOriginBands · Concurrent edit review",
+    "description": "Separate uniquely supported changes from overlaps and unattributed edits. Use /lxwhochanged help."
+  }
+}

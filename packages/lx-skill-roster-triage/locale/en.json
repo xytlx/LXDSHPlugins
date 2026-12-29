@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillRosterTriage · Skill roster triage",
+    "description": "Find bad providers and Unicode breaks in a skill registry before sending a request. Use /lxskilltriage help."
+  }
+}

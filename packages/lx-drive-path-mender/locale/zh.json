@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDrivePathMender · Windows 交付链接批量修复",
+    "description": "修订 Markdown 交付链接中误加的盘符前导斜杠，保留代码示例，导出逆向记录。 输入 /lxdrivelink help 查看用法。"
+  }
+}

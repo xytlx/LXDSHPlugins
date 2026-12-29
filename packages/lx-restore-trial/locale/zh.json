@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRestoreTrial · 升级前备份还原演练",
+    "description": "把备份试还原到浏览器临时区，逐文件核对相对路径及 SHA-256。 输入 /lxrestoretest help 查看用法。"
+  }
+}

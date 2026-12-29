@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXIgnoredPathTrace · 文件漏搜与误报删除定位",
+    "description": "结合存在性、跟踪状态与忽略规则，区分真删除、被忽略和漏搜。 输入 /lxwhyhide help 查看用法。"
+  }
+}

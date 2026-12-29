@@ -9,7 +9,7 @@ test('all 100 normalized package payloads match the reviewed 0.4.1 source', asyn
   const index = createHash('sha256')
   for (const { id } of panels) {
     const pkg = JSON.parse(await source(id + '/package.json'))
-    assert.equal(pkg.version, collection.version)
+    assert.equal(pkg.version, '0.4.1')
     for (const file of [
       ...new Set([...pkg.files, 'LICENSE', 'package.json', 'README.md']),
     ].sort()) {
@@ -25,7 +25,7 @@ test('all 100 normalized package payloads match the reviewed 0.4.1 source', asyn
 })
 test('the new forty are separate builds with a clear input contract', async () => {
   assert.equal(panels.length, 100)
-  assert.equal(collection.version, '0.4.1')
+  assert.equal(collection.version, '0.5.0')
   const added = panels.slice(60)
   assert.equal(added.filter((p) => p.files).length, 28)
   assert.equal(added.filter((p) => p.skill).length, 6)
@@ -34,7 +34,7 @@ test('the new forty are separate builds with a clear input contract', async () =
     assert.equal(p.version, '0.4.0')
     assert.equal(!!p.tool, !!p.files)
     assert.ok(p.noInput || (p.example && p.hint.every(Boolean)))
-    assert.equal(JSON.parse(await source(p.id + '/package.json')).version, collection.version)
+    assert.equal(JSON.parse(await source(p.id + '/package.json')).version, '0.4.1')
     assert.ok((await source(p.id + '/README.md')).includes(p.id + '-0.4.1.tgz'))
     for (const k of ['title', 'action', 'heading', 'intro', 'limits', 'detail', 'retain']) {
       assert.match(p[k][1], /[\u3400-\u9fff]/u)
