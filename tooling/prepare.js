@@ -9,8 +9,8 @@ const json = (value) => JSON.stringify(value, null, 2) + '\n'
 import release from '../package.json' with { type: 'json' }
 const version = '0.3.0-rc.5 || 0.4.0-rc.1'
 export function packageVersion(p) {
-  // Panel versions describe the presentation contract. The release owns all package versions.
-  return release.version
+  // The first hundred archives remain pinned.
+  return p.version === '0.5.0' ? release.version : '0.4.1'
 }
 export async function make(panel) {
   const id = panel.id
@@ -22,7 +22,7 @@ export async function make(panel) {
   await put('src/client.js', artifact(panel))
   if (panel.reader) {
     const pkg = JSON.parse(await read(dest + 'package.json'))
-    await put('package.json', json({ ...pkg, version: release.version }))
+    await put('package.json', json({ ...pkg, version: packageVersion(panel) }))
     return
   }
   const modules = [

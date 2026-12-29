@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMcpBootLedger · MCP startup ledger",
+    "description": "Measure overlapping service startup intervals and separate instructions, catalogs and tool definitions. Use /lxmcpcost help."
+  }
+}

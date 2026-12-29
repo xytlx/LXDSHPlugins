@@ -1,14 +1,14 @@
 # LXDSHPlugins
 
-[简体中文](#简体中文) · [All downloads](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1) · [Offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/LXDSHPlugins.html) · [Checksums](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt) · [Test notes](docs/testing.md)
+[简体中文](#简体中文) · [New downloads](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.5.0) · [Offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/LXDSHPlugins.html) · [Checksums](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt) (01–100) / [101–120](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/SHA256SUMS.txt) · [Test notes](docs/testing.md) · [01–100](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1)
 
-**100 independent plugins for DeepSeek Harness Web on Windows.** Choose a task in the table, open its screenshots, then download that plugin’s `.tgz`. Collection v0.4.1 supports **DSH 0.3.0-rc.5** and **0.4.0-rc.1**. This is a community project by xytlx.
+**120 independent plugins for DeepSeek Harness Web on Windows.** Choose a task in the table, open its screenshots, then download that plugin’s `.tgz`. This collection supports **DSH 0.3.0-rc.5** and **0.4.0-rc.1**. This is a community project by xytlx.
 
-1. Keep the archive intact in a stable folder on the computer running DSH. Verify its SHA-256 against the [release list](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt).
+1. Keep the archive intact in a stable folder on the computer running DSH. Verify its SHA-256 against the [release list](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt) (01–100) / [101–120](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/SHA256SUMS.txt).
 2. In the Plugins page, install a third-party plugin from the archive’s absolute path, enable it, and restart the profile if requested.
 3. In a local project, send the command from the table. A panel will open above the composer. Choose **简体中文** or **English** there. English is the initial language.
 
-**Upgrading?** All 100 plugins are now at 0.4.1. Update only the ones you use. Back up the profile and your original downloads first. [Upgrade and rollback](docs/upgrade.md)
+**Upgrading?** 01–100 stay at 0.4.1. New packages 101–120 are at 0.5.0. Update only the ones you use. Back up the profile and your original downloads first. [Upgrade and rollback](docs/upgrade.md)
 
 **Browse in DSH.** If you already use custom plugin indexes, the [author index guide](https://github.com/xytlx/LXDSHPlugins/blob/market/INSTALL.md) explains how to search by command, check the pinned source and install one plugin with Git. This index is maintained separately from community review. You can always use the individual archives above.
 
@@ -22,9 +22,9 @@ Try [15 examples for the first 60 plugins](examples/README.md) or [24 new walkth
 
 [按实际问题选择插件及查看常见问题](README.zh-CN.md)
 
-**100 款插件各自安装，按需下载。** 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。点击插件名称查看中英文简介与实装截图，点击右侧 `.tgz` 获取该插件。也可以[下载离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/LXDSHPlugins.html)，双击打开后选择「简体中文」。
+**120 款插件各自安装，按需下载。** 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。点击插件名称查看中英文简介与实装截图，点击右侧 `.tgz` 获取该插件。也可以[下载离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/LXDSHPlugins.html)，双击打开后选择「简体中文」。
 
-1. 下载需要的 `.tgz`，放在运行 DSH 的电脑上，保留原包。可用 PowerShell 的 `Get-FileHash` 与[校验清单](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt)核对。
+1. 下载需要的 `.tgz`，放在运行 DSH 的电脑上，保留原包。可用 PowerShell 的 `Get-FileHash` 与[校验清单](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt) (01–100) / [101–120](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/SHA256SUMS.txt)核对。
 2. 在插件页选择安装第三方插件，填入这个文件的绝对路径。启用后按提示重启。请保留安装文件，后续包管理操作可能需要读取它。
 3. 打开本地项目，在会话中发送表中命令。面板出现在输入框上方。首次使用为英文，点击「简体中文」可立即切换。每款插件单独记住语言偏好。
 
@@ -32,13 +32,13 @@ Try [15 examples for the first 60 plugins](examples/README.md) or [24 new walkth
 
 例如，安装第 1 款后，将本仓库作为本地项目打开，发送 `/lxread open examples/long-line.json`，再发送 `/lxread next`。第二段应从完整的 🧭 字符开始，并读到文件结尾。
 
-[前两轮的 15 组示例](examples/README.md) · [新增的 24 组示例](examples/third/README.md) · [查看全部附件](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1) · [查看实测范围](docs/testing.md#简体中文) · [许可与依赖](RIGHTS.md)
+[前两轮的 15 组示例](examples/README.md) · [新增的 24 组示例](examples/third/README.md) · [第四轮附件](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.5.0) · [查看实测范围](docs/testing.md#简体中文) · [许可与依赖](RIGHTS.md)
 
 ## Plugin index · 插件与截图
 
-The [offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/LXDSHPlugins.html) lets you filter by task. Select **Round 3** for the 40 additions. Screenshots use synthetic examples. Supply your own project files or use the [sample inputs](examples/third/README.md).
+The [offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/LXDSHPlugins.html) lets you filter by task. Select **Round 4** for the 20 additions. Screenshots use synthetic examples. Supply your own project files or use the [sample inputs](examples/third/README.md).
 
-离线目录可按用途、名称或命令查找。勾选「第三轮」只看第 61 至 100 款。本版 100 款插件均为 0.4.1。截图使用合成样例，可从[新插件示例](examples/third/README.md)开始。
+离线目录可按用途、名称或命令查找。勾选「第四轮」只看第 101 至 120 款。截图使用合成样例，可从[新插件示例](examples/third/README.md)开始。
 
 ### 01–20 · Original collection / 首批精选
 
@@ -200,6 +200,33 @@ The [offline gallery](https://github.com/xytlx/LXDSHPlugins/releases/download/v0
 | 99 | <img src="docs/icons/lx-review-load-chart.png" width="24" height="24" alt=""> [代码评审工作量看板 · Review change volume](docs/lx-review-load-chart.md) | `/lxchurn help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-review-load-chart-0.4.1.tgz) |
 | 100 | <img src="docs/icons/lx-suite-outcome-diff.png" width="24" height="24" alt=""> [测试回归看板 · Test run comparison](docs/lx-suite-outcome-diff.md) | `/lxtestdiff help` | [`.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-suite-outcome-diff-0.4.1.tgz) |
 
+### 101–120 · Recovery and troubleshooting / 恢复与排障
+
+| No. | Plugin / 插件 | Command / 命令 | Download / 下载 |
+| --- | --- | --- | --- |
+| 101 | <img src="docs/icons/lx-catalog-source-ledger.png" width="24" height="24" alt=""> [多源目录缺项追踪 · Catalog reconciliation](docs/lx-catalog-source-ledger.md) | `/lxcattrace help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-catalog-source-ledger-0.5.0.tgz) |
+| 102 | <img src="docs/icons/lx-host-version-pairing.png" width="24" height="24" alt=""> [双宿主兼容选版单 · Two-host version picker](docs/lx-host-version-pairing.md) | `/lxpickver help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-host-version-pairing-0.5.0.tgz) |
+| 103 | <img src="docs/icons/lx-preset-three-way.png" width="24" height="24" alt=""> [预设三方迁移 · Three-way preset merge](docs/lx-preset-three-way.md) | `/lxweave help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-preset-three-way-0.5.0.tgz) |
+| 104 | <img src="docs/icons/lx-restore-trial.png" width="24" height="24" alt=""> [升级前备份还原演练 · Backup restore trial](docs/lx-restore-trial.md) | `/lxrestoretest help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-restore-trial-0.5.0.tgz) |
+| 105 | <img src="docs/icons/lx-mcp-boot-ledger.png" width="24" height="24" alt=""> [MCP 冷启动与常驻开销定位 · MCP startup ledger](docs/lx-mcp-boot-ledger.md) | `/lxmcpcost help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-mcp-boot-ledger-0.5.0.tgz) |
+| 106 | <img src="docs/icons/lx-drive-path-mender.png" width="24" height="24" alt=""> [Windows 交付链接批量修复 · Windows link repair](docs/lx-drive-path-mender.md) | `/lxdrivelink help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-drive-path-mender-0.5.0.tgz) |
+| 107 | <img src="docs/icons/lx-quote-anchor.png" width="24" height="24" alt=""> [改稿前原文引用复位 · Quote relocation](docs/lx-quote-anchor.md) | `/lxlinecite help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-quote-anchor-0.5.0.tgz) |
+| 108 | <img src="docs/icons/lx-focus-crop-sheet.png" width="24" height="24" alt=""> [超限长截图重点导出 · Screenshot focus sheets](docs/lx-focus-crop-sheet.md) | `/lxshotcrop help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-focus-crop-sheet-0.5.0.tgz) |
+| 109 | <img src="docs/icons/lx-asset-relink.png" width="24" height="24" alt=""> [丢失附件找回与重联 · Attachment relinker](docs/lx-asset-relink.md) | `/lxrelink help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-asset-relink-0.5.0.tgz) |
+| 110 | <img src="docs/icons/lx-transcript-rescue.png" width="24" height="24" alt=""> [损坏会话正文抢救 · Conversation rescue](docs/lx-transcript-rescue.md) | `/lxrescue help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-transcript-rescue-0.5.0.tgz) |
+| 111 | <img src="docs/icons/lx-skill-roster-triage.png" width="24" height="24" alt=""> [技能清单故障隔离 · Skill roster triage](docs/lx-skill-roster-triage.md) | `/lxskilltriage help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-skill-roster-triage-0.5.0.tgz) |
+| 112 | <img src="docs/icons/lx-update-remainder.png" width="24" height="24" alt=""> [插件更新失败续办单 · Update follow-up](docs/lx-update-remainder.md) | `/lxupdateplan help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-update-remainder-0.5.0.tgz) |
+| 113 | <img src="docs/icons/lx-handoff-excerpt-pack.png" width="24" height="24" alt=""> [超限长任务离线续作包 · Offline handoff](docs/lx-handoff-excerpt-pack.md) | `/lxhandoffkit help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-handoff-excerpt-pack-0.5.0.tgz) |
+| 114 | <img src="docs/icons/lx-run-recovery.png" width="24" height="24" alt=""> [定时任务失败补跑单 · Missed run recovery](docs/lx-run-recovery.md) | `/lxrecoverrun help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-run-recovery-0.5.0.tgz) |
+| 115 | <img src="docs/icons/lx-move-reconcile.png" width="24" height="24" alt=""> [跨盘迁移防覆盖与对账 · Workspace move audit](docs/lx-move-reconcile.md) | `/lxmovecheck help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-move-reconcile-0.5.0.tgz) |
+| 116 | <img src="docs/icons/lx-repo-pointer-walk.png" width="24" height="24" alt=""> [多仓工作树漏检与交付顺序 · Repository pointer review](docs/lx-repo-pointer-walk.md) | `/lxrepopins help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-repo-pointer-walk-0.5.0.tgz) |
+| 117 | <img src="docs/icons/lx-ignored-path-trace.png" width="24" height="24" alt=""> [文件漏搜与误报删除定位 · Search omission review](docs/lx-ignored-path-trace.md) | `/lxwhyhide help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-ignored-path-trace-0.5.0.tgz) |
+| 118 | <img src="docs/icons/lx-change-origin-bands.png" width="24" height="24" alt=""> [并发改动分离评审 · Concurrent edit review](docs/lx-change-origin-bands.md) | `/lxwhochanged help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-change-origin-bands-0.5.0.tgz) |
+| 119 | <img src="docs/icons/lx-snapshot-headroom.png" width="24" height="24" alt=""> [并发快照磁盘容量预演 · Snapshot capacity](docs/lx-snapshot-headroom.md) | `/lxspaceplan help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-snapshot-headroom-0.5.0.tgz) |
+| 120 | <img src="docs/icons/lx-retry-spend-trail.png" width="24" height="24" alt=""> [后台重复请求止损看板 · Background retry costs](docs/lx-retry-spend-trail.md) | `/lxretrywatch help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-retry-spend-trail-0.5.0.tgz) |
+
+The fourth round processes selected local inputs. No live monitoring or automatic writes to source files. 第四轮以主动选取的本地输入为准，诊断结果需要人工复核，不会自动写回原件。
+
 Select one of the six new skills from DSH only if you want a model-assisted workflow. Its local command also works independently. Dashboard filters narrow the visible rows while the totals still describe the full measured range.
 
 第 76 至 81 款各带一个可手动调用的技能。单独运行本地命令即可做检查，在 DSH 中另行调用技能才会进入模型辅助流程。仪表盘筛选只改变可见行，汇总仍以全部测量记录为准。
@@ -208,10 +235,10 @@ Select one of the six new skills from DSH only if you want a model-assisted work
 
 - Install individual `.tgz` files. The HTML attachment is a searchable guide. The source ZIP is for inspection and development. Each installed plugin is standalone.
 - Use trusted local projects and synthetic examples. File tools use the Host permission pipeline. A model can request installed file tools if the Host permits. Reports and file content may become part of session history or model input. Review the per-plugin guide before using sensitive material.
-- To remove a plugin, disable it on the Plugins page, uninstall it and restart if prompted. Clear saved plugin baselines first if you do not want them retained. Local preferences and previous session history may remain. To return to the previous collection, remove any newly installed plugins numbered 61–100. Back up your old profile before upgrading DSH. Earlier Hosts may reject data migrated by newer ones.
+- To remove a plugin, disable it on the Plugins page, uninstall it and restart if prompted. Clear saved plugin baselines first if you do not want them retained. Local preferences and previous session history may remain. To return to the previous collection, remove any newly installed plugins numbered 101–120. Back up your old profile before upgrading DSH. Earlier Hosts may reject data migrated by newer ones.
 - 安装文件是单款 `.tgz`。HTML 是离线说明，源码 ZIP 供检查和开发。各款均可单独安装。
 - 仅在可信本地项目使用。文件工具遵循宿主权限，允许时也可由助手调用。内容和结果可能进入会话历史或模型输入。请避开敏感文件和凭据。
-- 卸载前可先清除已保存的版本基线。在插件页停用、卸载并按提示重启。历史会话和本地偏好可能保留。回到上一合集只需移除新装的第 61 至 100 款。前 60 款沿用原包。升级 DSH 前请备份原配置。旧宿主可能无法读取新版迁移后的工作区和会话记录。
+- 卸载前可先清除已保存的版本基线。在插件页停用、卸载并按提示重启。历史会话和本地偏好可能保留。回到上一合集只需移除新装的第 101 至 120 款。前 100 款沿用原包。升级 DSH 前请备份原配置。旧宿主可能无法读取新版迁移后的工作区和会话记录。
 
 ## Development · 开发验证
 

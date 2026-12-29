@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSkillRosterTriage · 技能清单故障隔离",
+    "description": "在请求前检查技能清单提供者、重复标识与截断造成的 Unicode 断裂，附手动排障技能。 输入 /lxskilltriage help 查看用法。"
+  }
+}

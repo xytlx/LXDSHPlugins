@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXDrivePathMender · Windows link repair",
+    "description": "Repair malformed Windows paths in Markdown links while preserving code samples. Use /lxdrivelink help."
+  }
+}

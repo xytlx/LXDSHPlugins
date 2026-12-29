@@ -2,13 +2,14 @@ import assert from 'node:assert/strict'
 import { readFile, readdir } from 'node:fs/promises'
 import test from 'node:test'
 import panels from '../tooling/panels.json' with { type: 'json' }
+import additions from '../tooling/workshop/tools.json' with { type: 'json' }
 import { artifact } from '../tooling/web-dock.js'
 
 const file = (p) => new URL('../' + p, import.meta.url)
 const read = async (p) => readFile(file(p), 'utf8')
 test('one command and one independently installable package per catalog entry', async () => {
   assert.equal(panels.length, 100)
-  const ids = panels.map((d) => d.id)
+  const ids = panels.concat(additions).map((d) => d.id)
   assert.deepEqual((await readdir(file('packages/'))).sort(), ids.sort())
   for (const field of ['command', 'id', 'identity', 'path', 'tool']) {
     const keys = panels.map((d) => d[field]).filter(Boolean)

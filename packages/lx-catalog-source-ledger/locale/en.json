@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXCatalogSourceLedger · Catalog reconciliation",
+    "description": "Compare two catalog snapshots by package path to distinguish missing entries and old links. Use /lxcattrace help."
+  }
+}

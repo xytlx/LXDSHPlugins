@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXQuoteAnchor · 改稿前原文引用复位",
+    "description": "在新稿中重新定位原文区间，遇重复段落停止自动认领，导出可复制引用。 输入 /lxlinecite help 查看用法。"
+  }
+}

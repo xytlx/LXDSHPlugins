@@ -1,4 +1,25 @@
-# Test notes · v0.4.1
+# Test notes · v0.5.0
+
+[简体中文](#第四轮) · [Gallery and downloads](../README.md) · [Previous 100 packages](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1)
+
+The fourth round adds 20 independently installable packages. Packages 01–100 keep their original 0.4.1 archives. Windows validation uses isolated DSH Web 0.3.0-rc.5 and 0.4.0-rc.1 profiles with the same 20 tarballs on each Host. The 308 repository tests cover both the new tools and earlier packages.
+
+- Each Host ran 262 Web checks in Chrome. They include English first launch, manual language selection, synthetic input imports, reports, clipboard requests with a test sink, ZIP downloads and recovery from empty input. A synthetic 8,000-pixel-high image produced three masked crops and one masked overview. Screenshots show local examples.
+- Local Node.js 24 checks used separate source and backup volumes. Eight files matched, one was missing and one differed. All ten matched after correction. Same-directory and junction inputs were rejected. The compressed-log reader recovered 99 of 100 synthetic lines and rejected an incomplete compressed frame.
+- The commands use the built-in example only. Actual selected data stays in the client. Measurements and verdicts depend on the supplied inputs. No live account monitoring, automated retry, Git write, installation or background job is involved. Review results before using them. The restore companion requires trusted quiescent input and a separate empty scratch directory.
+- These tests cover Windows Web profiles. They do not establish support on other operating systems, additional host versions or real provider accounts. No private conversations or cloud endpoints were required.
+
+## 第四轮
+
+101 至 120 款各自打包，前 100 款保留 0.4.1。Windows 下分别在隔离的 DSH Web 0.3.0-rc.5 和 0.4.0-rc.1 上验证。仓库测试 308 项，每版宿主在 Chrome 验证 262 项交互，覆盖语言、导入、复制请求、导出和错误恢复。截图使用合成输入。8000 像素长图导出 3 张局部与 1 张概览，逐图检查遮挡。
+
+跨卷还原演练中 8 个文件相符、1 个缺失、1 个内容不同，补齐后 10 个全部相符。同目录及目录联接均被拒绝。压缩日志样例恢复了 99 条正文，拒绝压缩帧截断的文件。只在可信的静止副本上演练。
+
+命令演示仅用内置样本。个人数据通过面板主动选择。统计只反映输入证据，不监控在线账户，不自动补跑、写入 Git 或修改宿主配置。需人工核对输出。未验证其他操作系统、宿主版本或真实在线服务。
+
+---
+
+## Previous verification · v0.4.1
 
 [简体中文](#简体中文) · [Upgrade and rollback](upgrade.md) · [Examples](../examples/README.md) · [More examples](../examples/third/README.md)
 

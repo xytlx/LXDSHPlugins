@@ -23,3 +23,9 @@ This repository distributes original source, writing, fixtures, screenshots and 
 第三轮六套技能、对照逻辑、测试报告、补丁示例及演练均为本项目编写。预览使用生成的文件和模拟会话数据。Git、CODEOWNERS、Markdown、JUnit XML 与办公文件格式等名称用于说明输入范围。支持的语法子集以单款指南为准。
 
 产品名仅用于识别兼容环境。请只处理有权使用的资料，反馈问题时优先使用合成样例，避免提交私人文档、日志、服务地址或凭据。
+
+## Fourth round / 第四轮
+
+The recovery, reconciliation and local review tools, synthetic fixtures, SVG designs and ZIP writer are original contributions to this repository. Optional offline readers use Node.js built-ins. DSH and its runtime are provided separately. Only process files that you are entitled to use. The project does not distribute third-party conversations, attachments, fonts, model weights or live credentials.
+
+本轮恢复、对账与排障逻辑、模拟数据、图标和 ZIP 写入器由本项目编写。可选的离线读取器依赖本机 Node.js 内置功能。请仅处理已授权文件。发行包不含第三方会话、附件、字体、模型权重或真实凭据。

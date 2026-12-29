@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXChangeOriginBands · 并发改动分离评审",
+    "description": "用基准、路径和差异内容复核并发会话的改动归属，单列重叠和未知项。 输入 /lxwhochanged help 查看用法。"
+  }
+}

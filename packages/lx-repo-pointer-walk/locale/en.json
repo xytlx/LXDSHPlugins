@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRepoPointerWalk · Repository pointer review",
+    "description": "Check submodule pointers and missing nested repositories before parent commits. Use /lxrepopins help."
+  }
+}

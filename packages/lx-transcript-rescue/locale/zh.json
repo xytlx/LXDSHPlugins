@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXTranscriptRescue · 损坏会话正文抢救",
+    "description": "从损坏的 JSONL 副本分段抢救用户与助手正文，保留原始行号和损坏位置。 输入 /lxrescue help 查看用法。"
+  }
+}

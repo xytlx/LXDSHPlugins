@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXFocusCropSheet · 超限长截图重点导出",
+    "description": "圈选长截图重点区域，添加实色遮挡，按实际编码体积分批导出。 输入 /lxshotcrop help 查看用法。"
+  }
+}

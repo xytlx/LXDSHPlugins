@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMoveReconcile · 跨盘迁移防覆盖与对账",
+    "description": "多源目录合并前后核对目标，列出碰撞、差异与安全补件清单。 输入 /lxmovecheck help 查看用法。"
+  }
+}

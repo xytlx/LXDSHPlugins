@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSnapshotHeadroom · 并发快照磁盘容量预演",
+    "description": "根据实测单次快照和磁盘保留量，预演并发容量缺口及分批顺序。 输入 /lxspaceplan help 查看用法。"
+  }
+}

@@ -1,8 +1,8 @@
 # LXDSHPlugins · 中文上手指南
 
-[English](README.md) · [离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/LXDSHPlugins.html) · [整版下载页](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1) · [实测与局限](docs/testing.md#简体中文)
+[English](README.md) · [离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/LXDSHPlugins.html) · [第四轮下载页](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.5.0) · [实测与局限](docs/testing.md#简体中文) · [01–100](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1)
 
-本系列有 100 款独立插件。v0.4.1 针对 Windows 上的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1** 开发。先按实际问题试装一款。点击插件名查看面板实拍、详细参数与适用边界。
+本系列有 120 款独立插件。第四轮 针对 Windows 上的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1** 开发。先按实际问题试装一款。点击插件名查看面板实拍、详细参数与适用边界。
 
 [15 个可直接复现的例子](examples/README.md)覆盖文本、表格、插件配置、Git、翻译和 Markdown。跟着示例操作时请将源码目录作为本地项目打开。
 
@@ -12,11 +12,11 @@
 
 ## 已安装旧版
 
-100 款插件的版本均为 0.4.1，按需更新已装的插件即可。关闭 DSH 后备份配置和原始安装包，再按[升级及回退](docs/upgrade.md#简体中文)操作。
+第 1 至 100 款沿用 0.4.1，第 101 至 120 款使用 0.5.0，按需更新已装的插件即可。关闭 DSH 后备份配置和原始安装包，再按[升级及回退](docs/upgrade.md#简体中文)操作。
 
 ## 第一次安装
 
-1. 确认 DSH 版本。把表中所需的 `.tgz` 保存到运行 DSH 的电脑上，保留原文件及其位置。下载 [SHA256SUMS.txt](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt)，可在文件所在目录运行 `Get-FileHash .\lx-byte-selvedge-0.4.1.tgz`，将文件名换成自己的，核对对应行。
+1. 确认 DSH 版本。把表中所需的 `.tgz` 保存到运行 DSH 的电脑上，保留原文件及其位置。下载 [SHA256SUMS.txt](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt) (01–100) / [101–120](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/SHA256SUMS.txt)，可在文件所在目录运行 `Get-FileHash .\lx-byte-selvedge-0.4.1.tgz`，将文件名换成自己的，核对对应行。
 2. 在插件页选择安装第三方插件，填入本机这个压缩包的绝对路径。启用插件并按提示重启。HTML 文件双击后可查阅截图和命令，源码 ZIP 供开发者检查。
 3. 在本地项目的会话中发送表里的命令。面板显示在输入框上方。首次使用显示英文，选「简体中文」即可切换。语言偏好按插件分别保存。
 
@@ -24,7 +24,7 @@
 
 ## 按问题选择
 
-离线目录可按用途、名称或命令查找。勾选「第三轮」只看第 61 至 100 款。本版 100 款插件均为 0.4.1。截图使用合成样例，可从[新插件示例](examples/third/README.md)开始。
+离线目录可按用途、名称或命令查找。勾选「第四轮」只看第 101 至 120 款。截图使用合成样例，可从[新插件示例](examples/third/README.md)开始。
 
 ### 01–20 · 首批精选
 
@@ -186,6 +186,33 @@
 | 99 | [代码评审工作量看板](docs/lx-review-load-chart.md) | 大补丁需要先划分评审范围，按改动量安排阅读顺序。 | `/lxchurn help` | [安装包](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-review-load-chart-0.4.1.tgz) |
 | 100 | [测试回归看板](docs/lx-suite-outcome-diff.md) | 测试总数和失败数相同，也可能是旧用例恢复而新用例退化。 | `/lxtestdiff help` | [安装包](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-suite-outcome-diff-0.4.1.tgz) |
 
+### 101–120 · 第四轮独立插件
+
+| 编号 | 工具 | 任务 | 命令 | 下载 |
+| --- | --- | --- | --- | --- |
+| 101 | [多源目录缺项追踪](docs/lx-catalog-source-ledger.md) | 按插件子目录核对两份市场快照，区分缺项、旧链接与重复记录。 | `/lxcattrace help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-catalog-source-ledger-0.5.0.tgz) |
+| 102 | [双宿主兼容选版单](docs/lx-host-version-pairing.md) | 按两版宿主计算插件声明兼容交集，区分需分版安装和未知项。 | `/lxpickver help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-host-version-pairing-0.5.0.tgz) |
+| 103 | [预设三方迁移](docs/lx-preset-three-way.md) | 对照新旧默认值与本地设置，生成保留个人修改的预设草稿和冲突表。 | `/lxweave help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-preset-three-way-0.5.0.tgz) |
+| 104 | [升级前备份还原演练](docs/lx-restore-trial.md) | 把备份试还原到浏览器临时区，逐文件核对相对路径及 SHA-256。 | `/lxrestoretest help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-restore-trial-0.5.0.tgz) |
+| 105 | [MCP 冷启动与常驻开销定位](docs/lx-mcp-boot-ledger.md) | 按服务拆分 MCP 启动重叠区间、说明、目录和工具定义字节。 | `/lxmcpcost help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-mcp-boot-ledger-0.5.0.tgz) |
+| 106 | [Windows 交付链接批量修复](docs/lx-drive-path-mender.md) | 修订 Markdown 交付链接中误加的盘符前导斜杠，保留代码示例，导出逆向记录。 | `/lxdrivelink help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-drive-path-mender-0.5.0.tgz) |
+| 107 | [改稿前原文引用复位](docs/lx-quote-anchor.md) | 在新稿中重新定位原文区间，遇重复段落停止自动认领，导出可复制引用。 | `/lxlinecite help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-quote-anchor-0.5.0.tgz) |
+| 108 | [超限长截图重点导出](docs/lx-focus-crop-sheet.md) | 圈选长截图重点区域，添加实色遮挡，按实际编码体积分批导出。 | `/lxshotcrop help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-focus-crop-sheet-0.5.0.tgz) |
+| 109 | [丢失附件找回与重联](docs/lx-asset-relink.md) | 用内容摘要在备份中找回缺失附件，导出独立阅读目录。 | `/lxrelink help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-asset-relink-0.5.0.tgz) |
+| 110 | [损坏会话正文抢救](docs/lx-transcript-rescue.md) | 从损坏的 JSONL 副本分段抢救用户与助手正文，保留原始行号和损坏位置。 | `/lxrescue help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-transcript-rescue-0.5.0.tgz) |
+| 111 | [技能清单故障隔离](docs/lx-skill-roster-triage.md) | 在请求前检查技能清单提供者、重复标识与截断造成的 Unicode 断裂，附手动排障技能。 | `/lxskilltriage help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-skill-roster-triage-0.5.0.tgz) |
+| 112 | [插件更新失败续办单](docs/lx-update-remainder.md) | 核实批量升级后的实际加载版本，整理未生效项与回退来源。 | `/lxupdateplan help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-update-remainder-0.5.0.tgz) |
+| 113 | [超限长任务离线续作包](docs/lx-handoff-excerpt-pack.md) | 把选定的要求、文件和待办编成可直接粘贴到新会话的限长交接包。 | `/lxhandoffkit help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-handoff-excerpt-pack-0.5.0.tgz) |
+| 114 | [定时任务失败补跑单](docs/lx-run-recovery.md) | 按单次触发对账，为确认未执行的失败任务生成补跑草稿，剔除已补跑项。 | `/lxrecoverrun help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-run-recovery-0.5.0.tgz) |
+| 115 | [跨盘迁移防覆盖与对账](docs/lx-move-reconcile.md) | 多源目录合并前后核对目标，列出碰撞、差异与安全补件清单。 | `/lxmovecheck help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-move-reconcile-0.5.0.tgz) |
+| 116 | [多仓工作树漏检与交付顺序](docs/lx-repo-pointer-walk.md) | 按仓库层级核对子模块指针、未初始化项与缺失嵌套仓，导出交付次序。 | `/lxrepopins help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-repo-pointer-walk-0.5.0.tgz) |
+| 117 | [文件漏搜与误报删除定位](docs/lx-ignored-path-trace.md) | 结合存在性、跟踪状态与忽略规则，区分真删除、被忽略和漏搜。 | `/lxwhyhide help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-ignored-path-trace-0.5.0.tgz) |
+| 118 | [并发改动分离评审](docs/lx-change-origin-bands.md) | 用基准、路径和差异内容复核并发会话的改动归属，单列重叠和未知项。 | `/lxwhochanged help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-change-origin-bands-0.5.0.tgz) |
+| 119 | [并发快照磁盘容量预演](docs/lx-snapshot-headroom.md) | 根据实测单次快照和磁盘保留量，预演并发容量缺口及分批顺序。 | `/lxspaceplan help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-snapshot-headroom-0.5.0.tgz) |
+| 120 | [后台重复请求止损看板](docs/lx-retry-spend-trail.md) | 按会话归并后台重复失败，标出首次异常和已记录的用量覆盖率。 | `/lxretrywatch help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-retry-spend-trail-0.5.0.tgz) |
+
+The fourth round processes selected local inputs. No live monitoring or automatic writes to source files. 第四轮以主动选取的本地输入为准，诊断结果需要人工复核，不会自动写回原件。
+
 第 76 至 81 款各带一个可手动调用的技能。单独运行本地命令即可做检查，在 DSH 中另行调用技能才会进入模型辅助流程。仪表盘筛选只改变可见行，汇总仍以全部测量记录为准。
 
 ## 常见问题
@@ -193,7 +220,7 @@
 - **没有出现面板。** 核对版本、已启用的插件、当前 Web 配置和命令拼写。需要重启时先保存其他工作，再按宿主提示操作。
 - **文件检查被拒绝。** 请用可信本地项目里的普通文件和相对路径，先检查宿主权限、文件大小及格式。不要为了重试而放宽全局权限。
 - **可以处理机密文档吗？** 获准的助手可以调用部分文件工具。命令记录、内容或结果可能保留在会话中或进入模型输入。建议使用脱敏副本，避免读取账号凭据和私人资料。
-- **如何移除？** 若保存过插件版本基线，可先在对应插件里清除。到插件页停用、卸载，按提示重启。既有会话和本地设置可能保留。回到上一合集只需移除新装的第 61 至 100 款。前 60 款沿用原包。升级 DSH 前请备份原配置。旧宿主可能无法读取新版迁移后的工作区和会话记录。
+- **如何移除？** 若保存过插件版本基线，可先在对应插件里清除。到插件页停用、卸载，按提示重启。既有会话和本地设置可能保留。回到上一合集只需移除新装的第 101 至 120 款。前 100 款沿用原包。升级 DSH 前请备份原配置。旧宿主可能无法读取新版迁移后的工作区和会话记录。
 
 [反馈问题](https://github.com/xytlx/LXDSHPlugins/issues)时，请说明 DSH 版本、插件名和复现步骤。公开提交前务必去除私人信息，优先提供合成样例。
 

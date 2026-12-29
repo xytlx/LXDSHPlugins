@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXHostVersionPairing · 双宿主兼容选版单",
+    "description": "按两版宿主计算插件声明兼容交集，区分需分版安装和未知项。 输入 /lxpickver help 查看用法。"
+  }
+}

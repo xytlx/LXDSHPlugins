@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXUpdateRemainder · 插件更新失败续办单",
+    "description": "核实批量升级后的实际加载版本，整理未生效项与回退来源。 输入 /lxupdateplan help 查看用法。"
+  }
+}

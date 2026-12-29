@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXMcpBootLedger · MCP 冷启动与常驻开销定位",
+    "description": "按服务拆分 MCP 启动重叠区间、说明、目录和工具定义字节。 输入 /lxmcpcost help 查看用法。"
+  }
+}

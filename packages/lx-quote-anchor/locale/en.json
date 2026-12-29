@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXQuoteAnchor · Quote relocation",
+    "description": "Move a selected quote to its new line numbers only when its text remains unique. Use /lxlinecite help."
+  }
+}

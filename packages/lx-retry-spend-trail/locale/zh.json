@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRetrySpendTrail · 后台重复请求止损看板",
+    "description": "按会话归并后台重复失败，标出首次异常和已记录的用量覆盖率。 输入 /lxretrywatch help 查看用法。"
+  }
+}

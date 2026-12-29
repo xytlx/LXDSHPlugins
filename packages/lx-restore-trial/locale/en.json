@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXRestoreTrial · Backup restore trial",
+    "description": "Compare two folders through a temporary restore and check every file by SHA-256. Use /lxrestoretest help."
+  }
+}
