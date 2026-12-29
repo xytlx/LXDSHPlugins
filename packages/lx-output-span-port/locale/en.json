@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXOutputSpanPort · Remote result reader",
+    "description": "Capture one approved remote text result in memory and resume it in the same session. /lxspanport"
+  }
+}

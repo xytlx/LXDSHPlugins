@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXOutputSpanPort · 跨主机长输出续读",
+    "description": "明确授权后在内存保留一次远程文本结果，在同一会话分段取回。 /lxspanport"
+  }
+}

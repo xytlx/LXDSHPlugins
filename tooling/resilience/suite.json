@@ -1,0 +1,487 @@
+[
+  {
+    "no": "121",
+    "name": "LXScopeQuarantine",
+    "core": "ScopeQuarantine",
+    "zh": "Windows 清理误删防护",
+    "id": "lx-scope-quarantine",
+    "slug": "scope-quarantine",
+    "alt": "path-quarantine",
+    "near": "ScopeQuarantina",
+    "command": "lxguard",
+    "n": 121,
+    "identity": "LXScopeQuarantine",
+    "title": [
+      "Cleanup protection",
+      "清理误删防护"
+    ],
+    "desc": [
+      "Block PowerShell deletion before dispatch and move selected files into reversible local quarantine.",
+      "执行前阻止 PowerShell 删除，手动隔离和还原选定文件。"
+    ],
+    "inject": [
+      "commands",
+      "tools"
+    ],
+    "extra": [
+      "Hold.cs"
+    ],
+    "color": "#174ed7",
+    "glyph": "M32 12 49 19V30Q49 44 32 53Q15 44 15 30V19ZM24 31l6 6 11-12",
+    "fields": [
+      [
+        "value",
+        "PowerShell command",
+        "PowerShell 命令"
+      ]
+    ],
+    "actions": [
+      [
+        "scan",
+        "Check command",
+        "检查命令"
+      ],
+      [
+        "hold",
+        "Quarantine…",
+        "移入隔离区…"
+      ],
+      [
+        "restore",
+        "Restore…",
+        "还原文件…"
+      ]
+    ],
+    "states": {
+      "active": [
+        "Protection on",
+        "防护已开启"
+      ],
+      "blocked": [
+        "Blocked",
+        "已拦截"
+      ],
+      "clear": [
+        "No matching cleanup rule",
+        "未匹配清理规则"
+      ],
+      "remove": [
+        "File removal",
+        "删除文件"
+      ],
+      "dynamic": [
+        "Dynamic execution",
+        "动态执行"
+      ],
+      "home": [
+        "User home variable",
+        "用户主目录变量"
+      ],
+      "syntax": [
+        "Invalid syntax",
+        "语法错误"
+      ],
+      "invalid": [
+        "Cannot verify command",
+        "无法核实命令"
+      ]
+    }
+  },
+  {
+    "no": "122",
+    "name": "LXSessionReweave",
+    "core": "SessionReweave",
+    "zh": "损坏会话跨副本恢复",
+    "id": "lx-session-reweave",
+    "slug": "session-reweave",
+    "alt": "session-reweaver",
+    "near": "SessionReweaver",
+    "command": "lxreweave",
+    "n": 122,
+    "identity": "LXSessionReweave",
+    "inject": [
+      "commands"
+    ],
+    "extra": [
+      "choose.js"
+    ],
+    "title": [
+      "Session recovery",
+      "会话副本恢复"
+    ],
+    "desc": [
+      "Recover a continuous session from overlapping copies in a new folder and check it with DSH.",
+      "将同一会话的互补副本恢复到独立目录，用 DSH 验证。"
+    ],
+    "peers": [
+      "@deepseek-ai/dsh-session-persistence-jsonl"
+    ],
+    "color": "#5045cd",
+    "glyph": "M16 15h23v8M16 15v30h8M25 24h23v26H25ZM31 35h12M31 41h9",
+    "actions": [
+      [
+        "recover",
+        "Select session copies…",
+        "选择会话副本…"
+      ]
+    ],
+    "states": {
+      "ready": [
+        "Ready",
+        "就绪"
+      ],
+      "choose": [
+        "Choose 2–12 copies",
+        "请选择 2–12 份副本"
+      ],
+      "invalid": [
+        "Invalid or unreadable log",
+        "日志无效或不可读取"
+      ],
+      "validated": [
+        "Verified events",
+        "已验证事件数"
+      ],
+      "unverified": [
+        "Verification failed. Do not import.",
+        "未通过验证，请勿导入"
+      ],
+      "order": [
+        "Inconsistent event order",
+        "事件顺序异常"
+      ],
+      "changed": [
+        "Log changed while reading",
+        "读取时日志发生变化"
+      ],
+      "torn": [
+        "Incomplete record or turn",
+        "事件或回合不完整"
+      ],
+      "gap": [
+        "Missing events or insufficient overlap",
+        "事件缺失或重叠不足"
+      ],
+      "header": [
+        "Unsupported header or fork",
+        "缺少有效日志头或属于分叉会话"
+      ],
+      "size": [
+        "Maximum 64 MiB and 200,000 events",
+        "上限 64 MiB、20 万条事件"
+      ],
+      "conflict": [
+        "Different events at the same position",
+        "相同位置存在不同事件"
+      ],
+      "identity": [
+        "Session headers differ",
+        "会话身份不一致"
+      ]
+    }
+  },
+  {
+    "no": "123",
+    "name": "LXProfileSieveLab",
+    "core": "ProfileSieveLab",
+    "zh": "插件升级冲突复现",
+    "id": "lx-profile-sieve-lab",
+    "slug": "profile-sieve-lab",
+    "alt": "profile-sieve",
+    "near": "ProfileSieve",
+    "command": "lxtrial",
+    "n": 123,
+    "identity": "LXProfileSieveLab",
+    "inject": [
+      "commands"
+    ],
+    "extra": [
+      "trial.js",
+      "observer.js",
+      "choose.js"
+    ],
+    "title": [
+      "Upgrade trials",
+      "插件升级试验"
+    ],
+    "desc": [
+      "Reproduce plugin conflicts in temporary profiles. Isolate a failing group and retest the fix.",
+      "在临时配置复现升级冲突，缩小故障组合并复验修复。"
+    ],
+    "color": "#07427e",
+    "glyph": "M15 17h14v14H15ZM35 17h14v14H35ZM22 31v8h20v-8M32 39v11m-6 0h12",
+    "actions": [
+      [
+        "open",
+        "Open results…",
+        "打开试验结果…"
+      ],
+      [
+        "run",
+        "Start approved trial",
+        "运行已授权试验"
+      ],
+      [
+        "refresh",
+        "Refresh",
+        "刷新"
+      ]
+    ],
+    "states": {
+      "ordered": [
+        "Order matters",
+        "顺序影响结果"
+      ],
+      "running": [
+        "Testing in temporary profiles",
+        "正在临时配置中测试"
+      ],
+      "ready": [
+        "Plan authorized",
+        "已授权试验方案"
+      ],
+      "setup": [
+        "Select results or authorize a plan",
+        "请打开结果或授权试验方案"
+      ],
+      "healthy": [
+        "No regression observed",
+        "未观察到回归"
+      ],
+      "inconclusive": [
+        "Dependencies or environment need review",
+        "请先核查环境和依赖"
+      ],
+      "unstable": [
+        "Inconsistent results",
+        "复现不稳定"
+      ],
+      "baseline": [
+        "Baseline failed",
+        "基线未通过"
+      ],
+      "budget": [
+        "Trial limit reached",
+        "已达试验次数上限"
+      ],
+      "repaired": [
+        "Fix verified three times",
+        "修正组合通过三次"
+      ],
+      "isolated": [
+        "Conflict reproduced",
+        "已复现组合冲突"
+      ]
+    }
+  },
+  {
+    "no": "124",
+    "name": "LXReportParcelGate",
+    "core": "ReportParcelGate",
+    "zh": "定时报告可靠交付",
+    "id": "lx-report-parcel-gate",
+    "slug": "report-parcel-gate",
+    "alt": "report-parcel",
+    "near": "ReportParcel",
+    "command": "lxcommitreport",
+    "n": 124,
+    "identity": "LXReportParcelGate",
+    "inject": [
+      "commands"
+    ],
+    "extra": [
+      "choose.js"
+    ],
+    "title": [
+      "Report delivery",
+      "定时报告交付"
+    ],
+    "desc": [
+      "Check scheduled messages, completed turns and local files before publishing a whole report set.",
+      "核对定时投递、回合状态和本地文件后整套交付报告。"
+    ],
+    "color": "#006a67",
+    "glyph": "M17 13h20l10 10v28H17ZM36 14v11h10M24 36l6 6 10-10",
+    "actions": [
+      [
+        "deliver",
+        "Verify and publish",
+        "核验并交付"
+      ],
+      [
+        "current",
+        "Latest complete set",
+        "最新完整报告"
+      ]
+    ],
+    "states": {
+      "manual": [
+        "Manual delivery",
+        "手动交付"
+      ],
+      "auto": [
+        "Automatic delivery",
+        "自动交付"
+      ],
+      "busy": [
+        "Checking…",
+        "核验中…"
+      ],
+      "missing": [
+        "Check file names and required files",
+        "请核对清单和必需文件"
+      ],
+      "unsafe": [
+        "Choose a local folder without links",
+        "请选择不含链接的本地目录"
+      ],
+      "conflict": [
+        "This issue has different content",
+        "本期已有不同内容"
+      ],
+      "latest": [
+        "Latest complete set",
+        "最新完整报告"
+      ],
+      "empty": [
+        "No complete reports",
+        "尚无完整报告"
+      ],
+      "invalid": [
+        "Check the manifest and file types",
+        "请检查清单和文件类型"
+      ],
+      "published": [
+        "Report published",
+        "报告已交付"
+      ],
+      "stale": [
+        "Check the date and report text",
+        "请核对期次及正文"
+      ],
+      "changed": [
+        "File changed. Check the digest.",
+        "文件已变化，请核对摘要"
+      ],
+      "unconfirmed": [
+        "No matching completed run",
+        "未找到对应的已完成任务"
+      ],
+      "duplicate": [
+        "Already delivered",
+        "本期已交付"
+      ]
+    }
+  },
+  {
+    "no": "125",
+    "name": "LXOutputSpanPort",
+    "core": "OutputSpanPort",
+    "zh": "跨主机长输出续读",
+    "id": "lx-output-span-port",
+    "slug": "output-span-port",
+    "alt": "output-span-ports",
+    "near": "OutputSpanPorts",
+    "command": "lxspanport",
+    "n": 125,
+    "identity": "LXOutputSpanPort",
+    "inject": [
+      "commands",
+      "tools"
+    ],
+    "extra": [
+      "vault.js"
+    ],
+    "title": [
+      "Remote result reader",
+      "跨主机长输出续读"
+    ],
+    "desc": [
+      "Capture one approved remote text result in memory and resume it in the same session.",
+      "明确授权后在内存保留一次远程文本结果，在同一会话分段取回。"
+    ],
+    "peers": [
+      "@deepseek-ai/dsh-tools"
+    ],
+    "color": "#313da3",
+    "glyph": "M13 17h24v17H13ZM27 40v7h24V30h-8M20 23l5 3-5 3M33 40h11m-4-4 4 4-4 4",
+    "fields": [
+      [
+        "host",
+        "Remote host ID",
+        "远程主机 ID"
+      ],
+      [
+        "tool",
+        "Remote tool name",
+        "远程工具名"
+      ],
+      [
+        "query",
+        "Find text",
+        "查找原文"
+      ]
+    ],
+    "actions": [
+      [
+        "arm",
+        "Capture next result",
+        "授权保留下一次结果"
+      ],
+      [
+        "first",
+        "First page",
+        "首页"
+      ],
+      [
+        "next",
+        "Next page",
+        "下页"
+      ],
+      [
+        "find",
+        "Find",
+        "查找"
+      ],
+      [
+        "clear",
+        "Clear",
+        "清除"
+      ]
+    ],
+    "states": {
+      "armed": [
+        "Waiting for one result · 5 min",
+        "等待一次结果 · 5 分钟"
+      ],
+      "empty": [
+        "No result saved",
+        "无已保存结果"
+      ],
+      "miss": [
+        "No match",
+        "未找到"
+      ],
+      "end": [
+        "End of result",
+        "已到末尾"
+      ],
+      "page": [
+        "Result",
+        "结果"
+      ],
+      "ready": [
+        "Saved in memory",
+        "已保存在内存"
+      ],
+      "invalid": [
+        "Enter a host ID and a tool name",
+        "请输入主机 ID 和工具名"
+      ],
+      "declined": [
+        "Result unavailable",
+        "结果不可用"
+      ]
+    }
+  }
+]

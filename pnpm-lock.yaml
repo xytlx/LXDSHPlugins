@@ -110,6 +110,8 @@ importers:
 
   packages/lx-output-margin: {}
 
+  packages/lx-output-span-port: {}
+
   packages/lx-page-gutter-lens: {}
 
   packages/lx-patch-mode-audit: {}
@@ -117,6 +119,8 @@ importers:
   packages/lx-patch-recross: {}
 
   packages/lx-profile-roster: {}
+
+  packages/lx-profile-sieve-lab: {}
 
   packages/lx-quote-bearing: {}
 
@@ -129,6 +133,8 @@ importers:
   packages/lx-reminder-outcome-trace: {}
 
   packages/lx-reply-wait-chart: {}
+
+  packages/lx-report-parcel-gate: {}
 
   packages/lx-repro-case-kit: {}
 
@@ -157,6 +163,10 @@ importers:
   packages/lx-schedule-status-board: {}
 
   packages/lx-schema-type-check: {}
+
+  packages/lx-scope-quarantine: {}
+
+  packages/lx-session-reweave: {}
 
   packages/lx-session-seams: {}
 

@@ -90,7 +90,7 @@ function renderList() {
         .join(' ')
         .toLowerCase()
       if (
-        (recent.checked && p.round !== 4) ||
+        (recent.checked && p.round !== 5) ||
         p.category !== group ||
         !words.every((w) => txt.includes(w))
       )
@@ -181,7 +181,7 @@ function render() {
   link($('#sums'), releaseBase(p.version) + 'SHA256SUMS.txt')
   link($('#download'), releaseBase(p.version) + p.name)
   $('#manual').textContent = t('Full guide ↗', '完整说明 ↗')
-  link($('#manual'), root + '/blob/v0.5.0/packages/' + p.id + '/README.md')
+  link($('#manual'), root + '/blob/v0.6.0/packages/' + p.id + '/README.md')
   $('code').textContent = '/' + p.command + ' help'
   $('#copy').textContent = t('Copy command', '复制命令')
   capture()
@@ -228,8 +228,8 @@ function draw() {
   document.documentElement.lang = t('en', 'zh-CN')
   document.title = t('Plugin library', '插件目录') + ' · LXDSHPlugins'
   $('#subtitle').textContent = t(
-    'Independent plugins · DSH Web 0.3.0-rc.5 / 0.4.0-rc.1 · Windows',
-    '独立插件 · DSH Web 0.3.0-rc.5 / 0.4.0-rc.1 · Windows',
+    'Independent plugins · DSH Web · Windows',
+    '独立插件 · DSH Web · Windows',
   )
   $('#language').setAttribute('aria-label', t('Language', '语言'))
   $('#panels').setAttribute('aria-label', t('Plugins', '插件'))
@@ -243,7 +243,7 @@ function draw() {
     '未找到插件。请改用命令或较短的关键词。',
   )
   $('#jump').textContent = t('Go to plugin details', '跳至插件详情')
-  $('#added').textContent = t('Round 4', '第四轮')
+  $('#added').textContent = t('Round 5', '第五轮')
   filter.setAttribute('aria-label', t('Category', '分类'))
   const selectedGroup = filter.value || 'all'
   filter.replaceChildren(

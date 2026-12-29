@@ -9,7 +9,8 @@ const file = (p) => new URL('../' + p, import.meta.url)
 const read = async (p) => readFile(file(p), 'utf8')
 test('one command and one independently installable package per catalog entry', async () => {
   assert.equal(panels.length, 100)
-  const ids = panels.concat(additions).map((d) => d.id)
+  const fifth=JSON.parse(await read('tooling/resilience/suite.json'))
+  const ids = panels.concat(additions,fifth).map((d) => d.id)
   assert.deepEqual((await readdir(file('packages/'))).sort(), ids.sort())
   for (const field of ['command', 'id', 'identity', 'path', 'tool']) {
     const keys = panels.map((d) => d[field]).filter(Boolean)

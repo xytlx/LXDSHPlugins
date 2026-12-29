@@ -25,7 +25,7 @@ test('all 100 normalized package payloads match the reviewed 0.4.1 source', asyn
 })
 test('the new forty are separate builds with a clear input contract', async () => {
   assert.equal(panels.length, 100)
-  assert.equal(collection.version, '0.5.0')
+  assert.equal(collection.version, '0.6.0')
   const added = panels.slice(60)
   assert.equal(added.filter((p) => p.files).length, 28)
   assert.equal(added.filter((p) => p.skill).length, 6)

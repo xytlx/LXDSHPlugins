@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSessionReweave · 会话副本恢复",
+    "description": "将同一会话的互补副本恢复到独立目录，用 DSH 验证。 /lxreweave"
+  }
+}

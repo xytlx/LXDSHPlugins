@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScopeQuarantine · Cleanup protection",
+    "description": "Block PowerShell deletion before dispatch and move selected files into reversible local quarantine. /lxguard"
+  }
+}

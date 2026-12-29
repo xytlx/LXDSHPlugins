@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXScopeQuarantine · 清理误删防护",
+    "description": "执行前阻止 PowerShell 删除，手动隔离和还原选定文件。 /lxguard"
+  }
+}
