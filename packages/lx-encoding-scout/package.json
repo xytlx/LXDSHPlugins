@@ -1,6 +1,6 @@
 {
   "name": "lx-encoding-scout",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Detect invalid byte sequences, mixed line endings and replacement characters before text import.",
   "author": "xytlx",

@@ -1,6 +1,6 @@
 # LXExemptionShelf · Version exemption inventory / 插件版本豁免清点
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-exemption-shelf-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-exemption-shelf/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-exemption-shelf-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-exemption-shelf/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Shows up to 16 version pairs reported by the plugin manager. Hidden or unavailab
 
 从插件管理服务返回的数据中最多展示 16 对版本。不可见记录不推断。命中包版本不代表兼容或安全，不展示告警正文和安装地址。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -1,6 +1,6 @@
 # LXCallRefrain · Repeated tool sequences / 重复工具序列定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-call-refrain-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-call-refrain/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-call-refrain-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-call-refrain/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Looks
 
 限本会话最近 2,048 条事件，排除分支继承记录。在同一回合寻找由 1 到 12 个工具名组成且连续出现至少三轮的序列。优先最短周期，跳过重叠段。参数不同可能造成正常重复。不阻止调用，不认定死循环。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

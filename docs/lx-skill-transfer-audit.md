@@ -1,6 +1,6 @@
 # LXSkillTransferAudit · Skill migration review / 技能迁移复核包
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-skill-transfer-audit-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-skill-transfer-audit/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-skill-transfer-audit-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-skill-transfer-audit/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

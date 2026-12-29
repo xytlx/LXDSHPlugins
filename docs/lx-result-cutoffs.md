@@ -1,6 +1,6 @@
 # LXResultCutoffs · Truncated tool results / 工具输出截断追踪
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-result-cutoffs-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-result-cutoffs/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-result-cutoffs-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-result-cutoffs/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

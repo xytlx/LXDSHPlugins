@@ -1,6 +1,6 @@
 # LXMathSpanAudit · Math delimiter review / Markdown 公式边界
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-math-span-audit-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-math-span-audit/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-math-span-audit-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-math-span-audit/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ UTF-8 up to 2 MiB and 60,000 lines. Skips fenced code, indented code and single-
 
 UTF-8 限 2 MiB、6 万行。跳过围栏代码、缩进代码和单行代码跨度。启发式提示可能误报。跨行行内代码与复杂嵌套请人工核对。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

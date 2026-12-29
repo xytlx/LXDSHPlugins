@@ -1,6 +1,6 @@
 {
   "name": "lx-suite-outcome-diff",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare JUnit outcomes by suite, class and case and review regressions before rerunning tests.",
   "author": "xytlx",

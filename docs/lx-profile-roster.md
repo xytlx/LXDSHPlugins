@@ -1,6 +1,6 @@
 # LXProfileRoster · Profile selection audit / 配置启用清单核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-profile-roster-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-profile-roster/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-profile-roster-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-profile-roster/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ At most 1 MiB of UTF-8 JSON per file, 3,000 selections and 5,000 dependency name
 
 每份 UTF-8 JSON 最多 1 MiB、3,000 个选择和 5,000 个依赖名。按共同项比较相对顺序。内置包未列依赖也可能正常。本插件不读取运行中的 DSH 配置。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

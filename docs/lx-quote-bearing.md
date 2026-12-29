@@ -1,6 +1,6 @@
 # LXQuoteBearing · Quotation locator / 原话回查定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-quote-bearing-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-quote-bearing/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-quote-bearing-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-quote-bearing/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Searc
 
 限本会话最近 2,048 条事件，排除分支继承记录。仅查用户与助手正文，区分大小写。短语最多 256 个字符，正文总预算 2 Mi 字符。按不重叠命中计数，展示 16 处位置。列按 Unicode 码点计算，不代表显示宽度或字形簇。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

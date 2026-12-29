@@ -1,6 +1,6 @@
 {
   "name": "lx-call-pair-audit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Locate missing, duplicate and out-of-order call receipts without showing their contents.",
   "author": "xytlx",

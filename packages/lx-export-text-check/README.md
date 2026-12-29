@@ -6,7 +6,7 @@ Compare original text with an extracted export and locate the first meaningful c
 
 ### Try it in DSH Web
 
-1. On Windows with DSH **0.3.0-rc.5** or **0.4.0-rc.1**, keep the downloaded `lx-export-text-check-0.3.0.tgz` intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.
+1. On Windows with DSH **0.3.0-rc.5** or **0.4.0-rc.1**, keep the downloaded `lx-export-text-check-0.4.1.tgz` intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.
 2. In a local project, send `/lxfidelity help`. The result panel opens above the composer. Enter the requested input and choose **Compare**.
 3. Use **English** or **简体中文** in the panel. The command equivalents are `/lxfidelity en` and `/lxfidelity zh-CN`. The first run uses English. If the preference cannot be saved it lasts until reload.
 
@@ -17,6 +17,8 @@ Example command. Replace the sample with your own input.
 ```
 
 Up to 2 MiB per file. Reports byte-order-mark, line-ending, whitespace-only and content differences. Positions count Unicode code points from 1 after normalizing line breaks. For content comparisons the first differing non-whitespace code points are located separately. Whitespace changes may still matter. Extract the text first. Layout, images, PDFs and OCR are outside this check.
+
+Copy report copies the current result only when selected.
 
 The agent can also use `lx_fidelity_check` with one string field, `input`. This uses the active Host tool pipeline. Use trusted local projects and relative paths only. Links, parent traversal, remote execution targets and unverifiable file versions are refused. This is not protection against all concurrent replacements or hard links.
 
@@ -30,7 +32,7 @@ If the check fails, review the input, permissions and size limits, then try agai
 
 ### 安装与使用
 
-1. 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。保留原始 `lx-export-text-check-0.3.0.tgz`。在插件页用绝对路径安装第三方插件并启用，按提示重启。
+1. 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。保留原始 `lx-export-text-check-0.4.1.tgz`。在插件页用绝对路径安装第三方插件并启用，按提示重启。
 2. 打开本地项目，发送 `/lxfidelity help`。输入框上方会显示面板。按提示填写参数后点击「核对」。
 3. 首次启动为英文。点击「简体中文」或「English」手动切换，也可以发送 `/lxfidelity zh-CN` 或 `/lxfidelity en`。偏好保存在当前配置，保存失败时只在本次启用期间生效。
 
@@ -41,6 +43,8 @@ If the check fails, review the input, permissions and size limits, then try agai
 ```
 
 每份最多 2 MiB。区分 BOM、换行、空白和内容变化。统一换行后按 Unicode 码点从 1 计数，内容差异分别定位两边首个不同的非空白字符。空白变化也可能影响含义。请先提取文本，不核验版面、图片、PDF 本体或 OCR 准确性。
+
+仅在点击「复制报告」时写入当前结果。
 
 助手也可以调用 `lx_fidelity_check`，参数 `input` 为字符串。通过宿主工具权限管线，只使用可信本地项目和相对路径。拒绝链接、上级目录、远端主机和元数据无法核实的文件。不能排除全部并发替换或硬链接别名。
 

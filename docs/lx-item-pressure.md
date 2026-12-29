@@ -1,6 +1,6 @@
 # LXItemPressure · Request item budget / 请求条目预算
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-item-pressure-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-item-pressure/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-item-pressure-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-item-pressure/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Counts the current DSH message projection, up to 50,000 messages or 250,000 bloc
 
 只统计 DSH 当前消息投影，最多 50,000 条消息或 250,000 个内容块。上游适配器可能合并、展开或省略条目。仅作预估，与 token 预算独立。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

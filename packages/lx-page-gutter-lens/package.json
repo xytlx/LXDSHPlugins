@@ -1,6 +1,6 @@
 {
   "name": "lx-page-gutter-lens",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check DOCX page geometry by section and find invalid paper sizes, margins and usable regions.",
   "author": "xytlx",

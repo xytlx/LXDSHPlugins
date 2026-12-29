@@ -1,6 +1,6 @@
 {
   "name": "lx-cell-cache-lens",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Locate missing, blank and error results for spreadsheet formulas without recalculating the workbook.",
   "author": "xytlx",

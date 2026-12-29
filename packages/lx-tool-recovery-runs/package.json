@@ -1,6 +1,6 @@
 {
   "name": "lx-tool-recovery-runs",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Find runs of tool failures and the next recorded success for the same tool.",
   "author": "xytlx",

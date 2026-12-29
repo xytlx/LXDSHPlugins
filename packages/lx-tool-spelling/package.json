@@ -1,6 +1,6 @@
 {
   "name": "lx-tool-spelling",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Suggest close spellings for a tool name using only the current direct tool list.",
   "author": "xytlx",

@@ -1,6 +1,6 @@
 {
   "name": "lx-slide-edge-audit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Find off-slide and partially clipped objects using saved presentation geometry.",
   "author": "xytlx",

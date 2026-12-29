@@ -1,6 +1,6 @@
 {
   "name": "lx-markup-loss-check",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Locate possible raw tags, hard breaks and emphasis that may render unexpectedly.",
   "author": "xytlx",

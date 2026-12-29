@@ -1,6 +1,6 @@
 # LXOfficeTethers · Office link dependencies / 办公文件外链与缺件
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-office-tethers-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-office-tethers/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-office-tethers-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-office-tethers/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Word 文档缺一张内部图片，另有一张外链图片和一条普通超链
 
 最多 6 万条关系。按归档清单核对内部目标。外链按类型统计，不访问网址，也不输出目标字符串。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

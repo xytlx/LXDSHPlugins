@@ -59,9 +59,14 @@ export function createUserCommand(d, languageStore, perform) {
       return format(report(message, [d.intro]))
     }
     if (!agent) return fail('Open a project session first.', '请先打开一个项目会话。')
+    const rememberFailure = (en, zh) => {
+      const message = report([en, zh])
+      reports.set(agent, { report: message, error: true, until: Date.now() + 600000 })
+      return format(message, true)
+    }
     if (raw === 'show') {
       const cached = reports.get(agent)
-      return cached && Date.now() < cached.until ? format(cached.report) : help()
+      return cached && Date.now() < cached.until ? format(cached.report, cached.error) : help()
     }
     const [, op, arg = ''] = /^([a-z]+)(?:[ \t]+(.+))?$/u.exec(raw) || []
     const extra = d.extra?.some(([key]) => key === op)
@@ -72,7 +77,7 @@ export function createUserCommand(d, languageStore, perform) {
       (extra && arg) ||
       (!extra && ((!arg && !d.allowEmpty) || (arg && d.noInput)))
     )
-      return fail(
+      return rememberFailure(
         'Use /' + d.command + ' help to check the arguments.',
         '参数有误，请输入 /' + d.command + ' help 查看用法。',
       )
@@ -86,9 +91,10 @@ export function createUserCommand(d, languageStore, perform) {
       reports.set(agent, { report: result, until: Date.now() + 600000 })
       return format(result)
     } catch (e) {
-      if (signal.aborted) return fail('Cancelled. Retry when ready.', '操作已取消，需要时请重试。')
-      if (e instanceof CheckError) return fail(...e.copy)
-      return fail(
+      if (signal.aborted)
+        return rememberFailure('Cancelled. Retry when ready.', '操作已取消，需要时请重试。')
+      if (e instanceof CheckError) return rememberFailure(...e.copy)
+      return rememberFailure(
         'Unable to check. Verify the input, access and available services.',
         '无法检查。请核对输入、权限和当前服务。',
       )

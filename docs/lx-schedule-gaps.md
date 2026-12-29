@@ -1,6 +1,6 @@
 # LXScheduleGaps · Scheduled delivery gaps / 定时投递缺口核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-schedule-gaps-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-schedule-gaps/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-schedule-gaps-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-schedule-gaps/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 1 MiB and 5,000 ISO 8601 timestamps on each side. Seconds and a zone are r
 
 文件不超过 1 MiB，每侧最多 5,000 个带秒与时区的 ISO 时间。行号从 1 起算。按时间排序，在前后 0–86,400 秒容差内取最早可用回执，以配对数为先，不保证时间距离最小。重复行分别计数。不创建或补跑任务。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -1,6 +1,6 @@
 {
   "name": "lx-branch-retention",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Review branch retention reasons before removing a worktree or branch.",
   "author": "xytlx",

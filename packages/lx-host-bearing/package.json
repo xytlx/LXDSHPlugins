@@ -1,6 +1,6 @@
 {
   "name": "lx-host-bearing",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check whether this session still points to the original project and identify the execution host.",
   "author": "xytlx",

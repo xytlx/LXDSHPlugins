@@ -1,6 +1,6 @@
 # LXModelRoutePair · Model route check / 当前与默认模型核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-model-route-pair-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-model-route-pair/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-model-route-pair-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-model-route-pair/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Reads the selected provider and model identifiers from the session and DSH defau
 
 从会话和 DSH 默认配置读取提供方与模型名，隐藏网址和可疑标识。自定义名称也可能涉及隐私。不发请求、不读凭证、不切换模型，不验证网络连通性或实际后端。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

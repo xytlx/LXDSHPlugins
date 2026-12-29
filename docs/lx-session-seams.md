@@ -1,6 +1,6 @@
 # LXSessionSeams · Session log check / 会话日志连续性检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-session-seams-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-session-seams/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-session-seams-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-session-seams/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 8 MiB or 100,000 physical lines. Checks the common DSH format 4 header, ev
 
 上限 8 MiB 或 10 万个物理行。核对 DSH 格式 4 的常用头字段、事件外层结构、从 0 连续的序号和行末 LF。不检验事件正文、恢复语义、格式迁移和压缩日志。未发现异常不保证可恢复。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

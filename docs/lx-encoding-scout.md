@@ -1,6 +1,6 @@
 # LXEncodingScout · Encoding and line endings / 文本编码与换行诊断
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-encoding-scout-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-encoding-scout/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-encoding-scout-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-encoding-scout/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 4 MiB. Tests UTF-8 and BOM-marked UTF-16. A first invalid sequence is repo
 
 上限 4 MiB。严格检查 UTF-8 和有 BOM 的 UTF-16。无效序列标注首个异常序列起始字节。UTF-32 仅识别 BOM。字节有效不能证明原始编码，不转码、不覆盖文件。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

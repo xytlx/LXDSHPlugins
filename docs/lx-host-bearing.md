@@ -1,6 +1,6 @@
 # LXHostBearing · Host and folder check / 执行主机与目录核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-host-bearing-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-host-bearing/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-host-bearing-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-host-bearing/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Reads the DSH session and working directory service. Compares path spelling with
 
 读取会话与工作目录服务，Windows 路径统一分隔符后按文本比较。仅显示目录末级名称，不判断远端挂载映射或目录是否真实存在。不联网、不扫描、不执行命令。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -1,6 +1,6 @@
 {
   "name": "lx-office-tethers",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Separate missing Office parts, linked media and ordinary hyperlinks without opening any external target.",
   "author": "xytlx",

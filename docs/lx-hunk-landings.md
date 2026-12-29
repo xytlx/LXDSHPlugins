@@ -1,6 +1,6 @@
 # LXHunkLandings · Patch position check / 补丁落点核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-hunk-landings-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-hunk-landings/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-hunk-landings-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-hunk-landings/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ UTF-8 patch up to 1 MiB and target up to 2 MiB. Exact independent matches of old
 
 UTF-8 补丁限 1 MiB，原文限 2 MiB。逐段独立精确匹配旧行，核对文件末尾换行。最多 500 段、15 万行，核对规模限两者乘积 800 万。不应用补丁，不模拟片段间重叠。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

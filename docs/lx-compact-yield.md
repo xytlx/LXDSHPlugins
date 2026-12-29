@@ -1,6 +1,6 @@
 # LXCompactYield · Compaction results / 上下文压缩复盘
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-compact-yield-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-compact-yield/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-compact-yield-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-compact-yield/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Check
 
 限本会话最近 2,048 条事件，排除分支继承记录。最多检查 150,000 条覆盖记录。重复覆盖可能正常。覆盖 token 的估计值不能代替费用、输出长度或净节省量。不会触发压缩。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

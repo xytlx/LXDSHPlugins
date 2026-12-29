@@ -33,7 +33,7 @@ export default {
   "noInput": true,
   "allowEmpty": true,
   "history": true,
-  "tone": "#475634",
+  "tone": "#206248",
   "path": "M4 11V8a3 3 0 0 1 3-3h11l-3-3m3 3-3 3M20 13v3a3 3 0 0 1-3 3H6l3 3m-3-3 3-3M8 12h2m4 0h2",
   "detail": [
     "Inspect the shortest repeating pattern and follow its first event. Arguments remain private.",

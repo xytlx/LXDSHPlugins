@@ -1,6 +1,6 @@
 # LXJsonFieldShifts · Response shape changes / 接口字段变化对照
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-json-field-shifts-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-json-field-shifts/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-json-field-shifts-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-json-field-shifts/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

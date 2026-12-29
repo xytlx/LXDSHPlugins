@@ -1,6 +1,6 @@
 # LXCacheTurnpoints · Cache hit drops / 缓存命中突降定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-cache-turnpoints-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-cache-turnpoints/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-cache-turnpoints-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-cache-turnpoints/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 own events. Divide cache reads by total input including fres
 
 仅核对本会话最近 2,048 条自身事件。分母为未缓存输入、缓存读写合计，也可由已报总量减输出得到。缺少可靠计数或切换路由时中止比较。下降不代表已知原因。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

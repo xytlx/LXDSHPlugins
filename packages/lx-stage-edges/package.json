@@ -1,6 +1,6 @@
 {
   "name": "lx-stage-edges",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Separate partially staged paths, unresolved conflicts and untracked files in a saved Git status list.",
   "author": "xytlx",

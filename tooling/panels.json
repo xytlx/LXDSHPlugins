@@ -163,7 +163,7 @@
     ],
     "example": "\"D:/Apps/Harness\"",
     "path": "M3 6h7l2 2h9v12H3zM12 10v4m0 3v.1",
-    "tone": "#7a4b26",
+    "tone": "#513990",
     "requires": [
       "workingDirectory"
     ],
@@ -425,7 +425,7 @@
     "example": "report.md | plot.png",
     "files": true,
     "path": "M5 3h14v18l-3-2-4 2-4-2-3 2zM8 7h8m-8 4h4m-3 4 2 2 5-5",
-    "tone": "#735034",
+    "tone": "#155383",
     "detail": [
       "Check a list separated by |, then save it. Check the same list again to compare.",
       "用 | 分隔文件。先检查并保存本次清单，交付时再检查同一组文件。"
@@ -577,7 +577,7 @@
       "jobs"
     ],
     "path": "M12 4a8 8 0 1 0 8 8M12 8v5l4 2M16 3h5v5m-5 0 5-5",
-    "tone": "#834825",
+    "tone": "#304991",
     "detail": [
       "Review running, stopping and ended jobs. Verify unknown exit codes before leaving.",
       "核对运行中、停止中与已结束的作业。离开前请复核未知退出码。"
@@ -890,7 +890,7 @@
     "example": "reference.pptx | draft.pptx",
     "files": true,
     "path": "M3 4h18v13H3zM7 8h5v5H7zM15 8h3m-3 4h3M12 17v4m-4 0h8",
-    "tone": "#884636",
+    "tone": "#276453",
     "detail": [
       "Enter two .pptx paths separated by |. Compare slides by display order and shapes by ID.",
       "用 | 分隔两份 .pptx。按演示顺序对齐页码，按形状 ID 核对变化。"
@@ -1070,7 +1070,7 @@
     ],
     "example": "soil density",
     "history": true,
-    "tone": "#82432b",
+    "tone": "#0c6081",
     "path": "M3 5h5v5H4l2 3m5-8h5v5h-4l2 3M19 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-1 3 3 2",
     "detail": [
       "Enter a phrase. Matches that differ only in spaces or line breaks get their own label.",
@@ -1205,7 +1205,7 @@
     "noInput": true,
     "allowEmpty": true,
     "history": true,
-    "tone": "#85435c",
+    "tone": "#583c91",
     "path": "M3 5h18v11H3zM3 6l9 6 9-6M10 19l2 2 3-3m1 1 2 2 3-3",
     "detail": [
       "See unpaired and repeated receipts by event number without opening the message body.",
@@ -1250,7 +1250,7 @@
     "noInput": true,
     "allowEmpty": true,
     "history": true,
-    "tone": "#475634",
+    "tone": "#206248",
     "path": "M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4",
     "detail": [
       "Read the latest visible revision for each task and use @ to locate the event.",
@@ -1430,7 +1430,7 @@
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
     "example": "4096 | 32000 | 8192",
-    "tone": "#82432b",
+    "tone": "#0c6081",
     "path": "M4 5v14M20 5v14M5 12h14M9 8l-4 4 4 4m6-8 4 4-4 4",
     "detail": [
       "Enter a token target. Optionally add the window and output cap separated by |.",
@@ -1565,7 +1565,7 @@
     "noInput": true,
     "allowEmpty": true,
     "history": true,
-    "tone": "#85435c",
+    "tone": "#583c91",
     "path": "M20 10V4H4v16h8M5 17l6-6 4 4M8 8h1m9 5v8m-3-3 3 3 3-3",
     "detail": [
       "Read the one-based image number before deciding which image to attach again.",
@@ -1610,7 +1610,7 @@
     "noInput": true,
     "allowEmpty": true,
     "history": true,
-    "tone": "#475634",
+    "tone": "#206248",
     "path": "M4 11V8a3 3 0 0 1 3-3h11l-3-3m3 3-3 3M20 13v3a3 3 0 0 1-3 3H6l3 3m-3-3 3-3M8 12h2m4 0h2",
     "detail": [
       "Inspect the shortest repeating pattern and follow its first event. Arguments remain private.",
@@ -1801,7 +1801,7 @@
     "example": "extension.tgz",
     "files": true,
     "tool": "lx_bundle_envelope",
-    "tone": "#82432b",
+    "tone": "#0c6081",
     "path": "M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7 5l9 5m-2 6 2 2 3-4",
     "detail": [
       "Use a local copy. The check inspects headers and package.json without extracting files to disk.",
@@ -1948,7 +1948,7 @@
     "example": "schedule.json | 300",
     "files": true,
     "tool": "lx_schedule_gaps",
-    "tone": "#85435c",
+    "tone": "#583c91",
     "path": "M3 5h18v15H3zM7 3v5m10-5v5M3 10h18M7 15h2m3 0h1m3 0h1",
     "detail": [
       "Use JSON with planned and received arrays. Add | and a tolerance in seconds, default 300.",
@@ -2004,7 +2004,7 @@
     "example": "research.code-workspace",
     "files": true,
     "tool": "lx_root_nest_lens",
-    "tone": "#475634",
+    "tone": "#206248",
     "path": "M3 8V4h7l3 3h8v8M3 8h8v6H3zM7 14v5h6m0-3h8v6h-8z",
     "detail": [
       "Enter a .code-workspace file. The report points to rows in the folders list.",
@@ -2221,7 +2221,7 @@
     "example": "untracked.txt",
     "files": true,
     "tool": "lx_snapshot_weight",
-    "tone": "#82432b",
+    "tone": "#0c6081",
     "path": "M3 6h7l2 2h9v12H3zM7 16v-2m5 2v-4m5 4v-6",
     "detail": [
       "Supply one project-relative path per line. Only metadata is read for listed files.",
@@ -2388,7 +2388,7 @@
     "example": "v1.diff | v2.diff",
     "files": true,
     "tool": "lx_patch_recross",
-    "tone": "#85435c",
+    "tone": "#583c91",
     "path": "M3 4h7v16H3zM14 4h7v16h-7zM5 9h3m8 6h3M8 12h8m-2-2 2 2-2 2",
     "detail": [
       "Enter two unified diffs in revision order. File names and counts are shown without the patch content.",
@@ -2450,7 +2450,7 @@
     "example": "en.json | zh-CN.json",
     "files": true,
     "tool": "lx_locale_stitch",
-    "tone": "#475634",
+    "tone": "#206248",
     "path": "M3 5h8M7 3v2m2 1c-1 6-3 8-6 9m2-7 5 6M12 20l4-12 5 12m-8-4h7",
     "detail": [
       "Enter the reference first. Paths use JSON Pointer escaping and array indices start at zero.",
@@ -2675,7 +2675,7 @@
     "example": "talk.pptx",
     "files": true,
     "tool": "lx_deck_disclosure",
-    "tone": "#82432b",
+    "tone": "#0c6081",
     "path": "M3 4h18v12H3zM12 16v5m-4 0h8M6 10q6-7 12 0-6 7-12 0M5 18 19 3",
     "detail": [
       "Enter a presentation before sharing it. Review hidden pages and note-bearing shapes in slide order.",
@@ -2844,7 +2844,7 @@
     "example": "article.md",
     "files": true,
     "tool": "lx_image_aliases",
-    "tone": "#85435c",
+    "tone": "#583c91",
     "path": "M3 5h13v14H3zM4 16l4-5 4 4 3-2M18 8h3v8h-3M7 8h1",
     "detail": [
       "Enter a Markdown file. Copy suggested inline replacements without editing the original.",
@@ -2899,7 +2899,7 @@
     "example": "source.txt | pasted.txt",
     "files": true,
     "tool": "lx_copy_frontier",
-    "tone": "#475634",
+    "tone": "#206248",
     "path": "M9 4h11v13h-3M4 8h11v13H4zM4 15h3m3 0h2m3 0h4M8 11h3",
     "detail": [
       "Save the pasted text in a separate project file. Enter the source first. Clipboard access is unnecessary.",
@@ -3055,7 +3055,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7c4930",
+    "tone": "#254994",
     "path": "M4 5h7v6H4zm9 8h7v6h-7zM11 8h6v2m-4 6H7v-2",
     "detail": [
       "Match by call ID within each turn and check the step. Calls may return out of order.",
@@ -3162,7 +3162,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#4b6333",
+    "tone": "#235a40",
     "path": "M3 5h7v14H3zm11 0h7v14h-7zM3 10h18M7 14h10",
     "detail": [
       "Enter both headers exactly. Review repeated keys by row number before starting a large join.",
@@ -3329,7 +3329,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7b3c58",
+    "tone": "#653998",
     "path": "M4 6h16v14H4zM4 11h16M10 6v14m4-17h3v5h-3z",
     "detail": [
       "Count tables from one. Choose Copy data and paste as plain text. Check dates and long numbers in the destination.",
@@ -3445,7 +3445,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#775120",
+    "tone": "#3e458d",
     "path": "M4 4v16m0-13h5m-5 6h8m-8 6h5m4-12h7m-4 6h4m-7 6h7",
     "detail": [
       "Copy the generated outline. Check duplicate headings and link suggestions against the target renderer.",
@@ -3618,7 +3618,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7c4930",
+    "tone": "#254994",
     "path": "M3 4h18v16H3zM3 9h18M9 4v16m3-8h6m-6 4h4",
     "detail": [
       "Use the sheet number and address to narrow the output. Omit the second field to scan all sheets. Cell text appears in the result.",
@@ -3735,7 +3735,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#4b6333",
+    "tone": "#235a40",
     "path": "M5 3h10v14l-5-3-5 3zM11 20h9V9m-3 3 3-3 2 3",
     "detail": [
       "Look up the reported target in the bookmarks dialog. Refresh fields after reviewing ambiguous names.",
@@ -3919,7 +3919,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7b3c58",
+    "tone": "#653998",
     "path": "M5 4h14M8 4v7l-4 8h16l-4-8V4M7 14h10m-6-5h2",
     "detail": [
       "Use a result column with pass or fail and one column per condition. Repeat matched conditions. Do not include a unique run ID.",
@@ -4045,7 +4045,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#775120",
+    "tone": "#3e458d",
     "path": "M8 5H4v6h5v4l-4 3m14-13h-4v6h5v4l-4 3M9 20h6",
     "detail": [
       "Use columns id, start, end and quote. Line numbers start at one and include both endpoints. Provide the whole cited span.",
@@ -4228,7 +4228,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7c4930",
+    "tone": "#254994",
     "path": "M3 4h11v8H3zM8 12v5h4m2-2h7v5h-7zM6 8h5m7-3v5",
     "detail": [
       "Enter the exact model ID. Check turns with multiple routes and deliveries without a subsequent model record.",
@@ -4337,7 +4337,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#4b6333",
+    "tone": "#235a40",
     "path": "M5 5h14v16H5zM9 3h6v4H9zm-1 9 2 2 5-5m-6 9h6",
     "detail": [
       "Include path and marker columns. Leave the marker empty for a nonempty file check. Only use a trusted manifest.",
@@ -4502,7 +4502,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7b3c58",
+    "tone": "#653998",
     "path": "M4 5h6M4 10h4m-4 5h6m4-6h6m-6 5h6m-6 5h6M9 7l4 4-4 4",
     "detail": [
       "Enter a path relative to the repository and comma-separated original line numbers. Re-anchor removed lines manually.",
@@ -4618,7 +4618,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#775120",
+    "tone": "#3e458d",
     "path": "M12 3l9 5v9l-9 4-9-4V8zM3 8l9 5 9-5m-9 5v8M8 6l9 5",
     "detail": [
       "Compare the declared manifests in base and proposed order. Look into source changes before installing packages.",
@@ -4789,7 +4789,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7c4930",
+    "tone": "#254994",
     "path": "M6 4a2 2 0 1 1 0 4 2 2 0 1 1 0-4m0 4v10m0-5h6a5 5 0 0 0 5-5m-2-4h4v4h-4zM4 18h4v3H4z",
     "detail": [
       "Export a tab-separated inventory as shown in Help. Check upstream and worktree status first. Paths are hidden.",
@@ -4904,7 +4904,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#4b6333",
+    "tone": "#235a40",
     "path": "M12 5a8 8 0 1 1-.01 0M9 2h6m-3 0v3m0 8 4-4M4 13h3",
     "detail": [
       "Enter milliseconds. A wait exactly on the budget is within it. Look for missing or retried steps before drawing conclusions.",
@@ -5079,7 +5079,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#7b3c58",
+    "tone": "#653998",
     "path": "M4 5h16v15H4zM8 3v4m8-4v4M4 10h16M8 14h2m4 0h2M8 17h2",
     "detail": [
       "Use the status controls to narrow the list. Task numbers refer to this scan and change when the host list changes.",
@@ -5202,7 +5202,7 @@
       "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
       "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
     ],
-    "tone": "#775120",
+    "tone": "#3e458d",
     "path": "M4 4h16v16H4zM7 9l2 2 3-4m2 2h3M7 14l3 3m0-3-3 3m7-2h3",
     "detail": [
       "Export one JUnit XML report per run. Use the status filter to separate new failures, recoveries, skips and missing cases.",

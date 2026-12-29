@@ -1,6 +1,6 @@
 # LXScheduleStatusBoard · Automation inventory / 自动化任务总览
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-schedule-status-board-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-schedule-status-board/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-schedule-status-board-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-schedule-status-board/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

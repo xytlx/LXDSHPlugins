@@ -1,6 +1,6 @@
 {
   "name": "lx-exemption-shelf",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare saved plugin version exemptions with the versions found in the current DSH profile.",
   "author": "xytlx",

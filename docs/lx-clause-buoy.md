@@ -1,6 +1,6 @@
 # LXClauseBuoy · Constraint retention / 压缩约束保真
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-clause-buoy-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-clause-buoy/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-clause-buoy-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-clause-buoy/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Each 
 
 限本会话最近 2,048 条事件，排除分支继承记录。每条短语上限 160 个字符，区分大小写。核对用户正文及最多 6 次有覆盖证据的摘要，文本总预算 2 Mi 字符。未逐字命中不表示约束失效，不会恢复上下文。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

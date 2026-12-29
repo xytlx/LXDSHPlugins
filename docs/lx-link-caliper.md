@@ -1,6 +1,6 @@
 # LXLinkCaliper · Delivery link check / 交付链接体检
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-link-caliper-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-link-caliper/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-link-caliper-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-link-caliper/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 1 MiB of UTF-8 Markdown and 80 inline local links. Line references use #L1
 
 最多检查 1 MiB 的 UTF-8 Markdown 和 80 个行内本地链接。行号格式为 #L12 或 #L12-L20，目标文件上限 2 MiB。不可读、不安全和超限目标需复核。面向常用行内链接，不覆盖所有 Markdown 语法。不会打开链接，也不验证其他应用的实际跳转。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

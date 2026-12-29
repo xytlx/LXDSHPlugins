@@ -1,6 +1,6 @@
 {
   "name": "lx-item-pressure",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Count active messages and content blocks separately against a chosen item limit.",
   "author": "xytlx",

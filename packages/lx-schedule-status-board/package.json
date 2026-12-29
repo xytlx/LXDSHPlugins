@@ -1,6 +1,6 @@
 {
   "name": "lx-schedule-status-board",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "See active, paused and ended schedules by status and target without reading prompt text into the report.",
   "author": "xytlx",

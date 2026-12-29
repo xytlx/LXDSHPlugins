@@ -1,6 +1,6 @@
 # LXPatchRecross · Patch revision review / 两版补丁复核
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-patch-recross-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-patch-recross/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-patch-recross-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-patch-recross/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 2 MiB, 500 paths, 500 hunks and 70,000 lines per UTF-8 patch. Compares ord
 
 两份 UTF-8 补丁各限 2 MiB、500 个路径、500 段和 7 万行。按顺序核对增删内容，忽略未改动上下文。二进制与只有元数据的条目需人工核对。不推测重命名。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

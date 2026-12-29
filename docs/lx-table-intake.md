@@ -1,6 +1,6 @@
 # LXTableIntake · Table intake check / 表格导入体检
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-table-intake-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-table-intake/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-table-intake-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-table-intake/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 2 MiB and 100,000 records. Delimiter is inferred from the first record, wi
 
 最多 2 MiB、10 万条记录。按首条记录推测逗号、制表符或分号，参考 .tsv 后缀。首行为表头，双引号包裹字段，连续两个双引号表示转义。疑似公式供人工核查，排除带符号的常规十进制数，不执行内容。仅展示位置与计数。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

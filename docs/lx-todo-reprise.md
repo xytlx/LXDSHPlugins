@@ -1,6 +1,6 @@
 # LXTodoReprise · Unfinished task changes / 待办断点比对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-todo-reprise-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-todo-reprise/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-todo-reprise-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-todo-reprise/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Match
 
 限本会话最近 2,048 条事件，排除分支继承记录。按完全相同的待办内容匹配，优先对应状态未变项。改名可能表现为先删后加，同文条目会标明。每份快照最多 2,000 项，每项最多 4,096 个字符。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

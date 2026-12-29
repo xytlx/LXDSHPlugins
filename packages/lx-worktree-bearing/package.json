@@ -1,6 +1,6 @@
 {
   "name": "lx-worktree-bearing",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Map a path to the deepest matching worktree in a saved listing and identify branch, lock and prune flags.",
   "author": "xytlx",

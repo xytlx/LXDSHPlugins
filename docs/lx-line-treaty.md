@@ -1,6 +1,6 @@
 # LXLineTreaty · Line-ending policy conflicts / 换行规则冲突核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-line-treaty-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-line-treaty/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-line-treaty-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-line-treaty/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Target up to 4 MiB. Each root rule file up to 128 KiB and 4,096 lines. Supports 
 
 目标限 4 MiB。两份根规则各限 128 KiB、4,096 行。支持简单的 *、**、? 和 EditorConfig 花括号枚举。嵌套、全局、大小写折叠和平台默认规则请另查。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

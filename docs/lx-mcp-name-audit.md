@@ -1,6 +1,6 @@
 # LXMcpNameAudit · MCP name check / MCP 工具重名检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-mcp-name-audit-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-mcp-name-audit/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-mcp-name-audit-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-mcp-name-audit/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 512 KiB, 200 server rows and 2,000 tool names. Only server and tools field
 
 上限 512 KiB、200 行服务和 2000 个工具名。只接受 server 和 tools 两个字段。来源编号为从 1 开始的「服务序号.工具序号」。按 DSH 0.3.0-rc.5 / 0.4.0-rc.1 规则推导名称，需规范化时附加 12 位十六进制后缀。不需要凭据，不连接、调用或查询已有注册。服务名限 1 至 32 位英文字母、数字、下划线或连字符。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

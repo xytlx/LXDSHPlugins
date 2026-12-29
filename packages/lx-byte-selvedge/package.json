@@ -1,6 +1,6 @@
 {
   "name": "lx-byte-selvedge",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Read one bounded UTF-8 segment at a time and resume inside a long line in DeepSeek Harness.",
   "author": "xytlx",
@@ -37,7 +37,10 @@
     "client": {
       "platform": "web",
       "immediately": true,
-      "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-commands"]
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
     },
     "bundle": {
       "patch": "./cordis.patch.yml"

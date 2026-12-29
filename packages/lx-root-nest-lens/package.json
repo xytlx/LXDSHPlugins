@@ -1,6 +1,6 @@
 {
   "name": "lx-root-nest-lens",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Preview duplicate, nested, variable and remote roots in a local VS Code workspace file.",
   "author": "xytlx",

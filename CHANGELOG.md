@@ -1,5 +1,13 @@
 # LXDSHPlugins
 
+## v0.4.1
+
+- All 100 packages now use version 0.4.1. Command names and both supported Host versions remain unchanged.
+- Cancel an IME candidate with Escape without closing the panel. The original 20 panels now offer explicit copy. The reader copies only the current text segment.
+- Switching languages after a rejected command no longer restores an older successful report in the first series.
+- Dashboard bars compare like units. Percentages retain a 100% baseline. Missing measurements have a dashed rail. Chart marks use Okabe–Ito blue or sky blue with numeric labels. Updated panel and icon colors.
+- 100 个包统一为 0.4.1。保留两版宿主和原有命令。中文组字时按 Esc 可取消候选。第一批插件增加手动复制，续读只复制本段正文。修复参数错误后切换语言可能显示上次成功结果的问题。仪表盘按单位分别计算刻度，明确标示零和缺测值，调整面板和图标配色。
+
 ## v0.4.0
 
 - Choose from 100 independent plugins. The 40 additions cover tool results and data, document inspection, six skill packs, automation checks, Git review and seven dashboards.

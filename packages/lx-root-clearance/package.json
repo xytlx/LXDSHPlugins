@@ -1,6 +1,6 @@
 {
   "name": "lx-root-clearance",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check whether the project or DSH data folder sits inside an installation directory.",
   "author": "xytlx",

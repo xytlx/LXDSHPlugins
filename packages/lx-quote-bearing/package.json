@@ -1,6 +1,6 @@
 {
   "name": "lx-quote-bearing",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Locate a quote by turn, event, text block, line and column in the active conversation.",
   "author": "xytlx",

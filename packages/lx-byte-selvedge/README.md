@@ -4,9 +4,9 @@
 
 ## Install and try
 
-Use the Windows Web profile in DeepSeek Harness **0.3.0-rc.5** or **0.4.0-rc.1**. Other Host versions are outside this build's declared range. Keep the `.tgz` intact.
+Use the Windows Web profile in DeepSeek Harness **0.3.0-rc.5** or **0.4.0-rc.1**. Other Host versions are outside this build's declared range. Keep the `.tgz` intact. Use **Copy segment** for the current text without progress labels or cursor. 点「复制本段」只复制当前正文，不含进度与续读凭据。
 
-1. Open the Plugins page and choose the option to install a third-party plugin. Enter the absolute path of `lx-byte-selvedge-0.3.0.tgz` on the machine running the Host. Check the package name and enable it. Restart the profile if requested.
+1. Open the Plugins page and choose the option to install a third-party plugin. Enter the absolute path of `lx-byte-selvedge-0.4.1.tgz` on the machine running the Host. Check the package name and enable it. Restart the profile if requested.
 2. In a local project, send `/lxread help`. A panel opens above the Web composer, including in a new session. Enter a project-relative path, choose **Open**, then **Next segment**. Language buttons switch between English and 简体中文. You can also use `/lxread zh-CN` and `/lxread en`. Closing the panel hides it. Stopping forgets the reading position.
 3. Try the commands below. Replace the example path with a UTF-8 text file inside the project. Spaces need no quotes. Each command requests just one page.
 
@@ -18,7 +18,7 @@ Use the Windows Web profile in DeepSeek Harness **0.3.0-rc.5** or **0.4.0-rc.1**
 
 The first page starts at byte zero. The displayed range includes its first byte and excludes the end. Use `next` until you see “End of file”. The `stop` command clears the manual reading position. It cannot erase text already in the session. Opening a different file clears the previous position even if the new request fails.
 
-If the matching DSH CLI is installed, the Web profile also accepts `dsh plugin --profile web add ./lx-byte-selvedge-0.3.0.tgz`. Use the archive's real path. A local tarball must stay available for package-manager operations. Keep a copy until you uninstall.
+If the matching DSH CLI is installed, the Web profile also accepts `dsh plugin --profile web add ./lx-byte-selvedge-0.4.1.tgz`. Use the archive's real path. A local tarball must stay available for package-manager operations. Keep a copy until you uninstall.
 
 ## Agent use
 

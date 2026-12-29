@@ -32,7 +32,7 @@ export default {
   "example": "source.txt | pasted.txt",
   "files": true,
   "tool": "lx_copy_frontier",
-  "tone": "#475634",
+  "tone": "#206248",
   "path": "M9 4h11v13h-3M4 8h11v13H4zM4 15h3m3 0h2m3 0h4M8 11h3",
   "detail": [
     "Save the pasted text in a separate project file. Enter the source first. Clipboard access is unnecessary.",

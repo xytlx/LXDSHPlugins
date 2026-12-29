@@ -1,6 +1,6 @@
 # LXTeamBlockMap · Team task dependencies / 任务依赖排查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-team-block-map-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-team-block-map/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-team-block-map-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-team-block-map/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Versi
 
 限本会话最近 2,048 条事件，排除分支继承记录。只检查第二版团队事件。上限为 1,000 个任务、16,000 条依赖和 200 万次遍历步骤。可开始只表示可见依赖满足，已删除或未见的前置任务需另查。不会调度或改动任务，不判断写入范围。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

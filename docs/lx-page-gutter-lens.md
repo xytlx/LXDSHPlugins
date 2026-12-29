@@ -1,6 +1,6 @@
 # LXPageGutterLens · Word page geometry / Word 页面尺寸体检
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-page-gutter-lens-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-page-gutter-lens/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-page-gutter-lens-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-page-gutter-lens/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ A4 文档由纵向切换为横向，正文可用区域随之变化。
 
 最多 500 节。按标准缇值、页边距和装订线核算，继承设置标为未知。不模拟排版引擎或打印机边界。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

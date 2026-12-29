@@ -1,6 +1,6 @@
 # LXConflictSeams · Merge conflict map / 合并冲突分段
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-conflict-seams-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-conflict-seams/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-conflict-seams-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-conflict-seams/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ UTF-8 up to 2 MiB and 150,000 lines. Markers start in column one with a run of a
 
 UTF-8 文本限 2 MiB、15 万行。匹配行首连续至少三个相同标记字符。示例、注释与普通文本中相似写法需人工核对。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#775120",
+  "tone": "#3e458d",
   "path": "M4 4h16v16H4zM7 9l2 2 3-4m2 2h3M7 14l3 3m0-3-3 3m7-2h3",
   "detail": [
     "Export one JUnit XML report per run. Use the status filter to separate new failures, recoveries, skips and missing cases.",

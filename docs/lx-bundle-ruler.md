@@ -1,6 +1,6 @@
 # LXBundleRuler · Plugin change report / 插件升级前后核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-bundle-ruler-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-bundle-ruler/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-bundle-ruler-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-bundle-ruler/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -42,4 +42,4 @@ Save replaces the previous baseline for this DSH profile. Clear deletes the base
 
 保存会替换当前配置的旧基线，清除会删除基线。不会安装、更新或回滚其他插件。非标准版本只报告变化，不猜测升降方向。基线只含包名、版本和启用状态。如不需保留，请先清除再卸载。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

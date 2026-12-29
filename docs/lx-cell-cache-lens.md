@@ -1,6 +1,6 @@
 # LXCellCacheLens · Spreadsheet formula results / 表格公式缓存核查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-cell-cache-lens-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-cell-cache-lens/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-cell-cache-lens-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-cell-cache-lens/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 256 sheets and 400,000 cells. Checks explicit formulas including shared en
 
 最多 256 张表、40 万个单元格。检查显式公式和共享公式项，缓存为零视为有值。缓存存在仍可能需要复算。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

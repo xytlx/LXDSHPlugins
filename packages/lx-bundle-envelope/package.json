@@ -1,6 +1,6 @@
 {
   "name": "lx-bundle-envelope",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Inspect a local plugin archive for missing DSH entries and declared build or install scripts.",
   "author": "xytlx",

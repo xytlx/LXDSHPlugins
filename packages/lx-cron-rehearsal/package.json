@@ -1,6 +1,6 @@
 {
   "name": "lx-cron-rehearsal",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Preview the next five scheduled times in a chosen time zone and UTC.",
   "author": "xytlx",

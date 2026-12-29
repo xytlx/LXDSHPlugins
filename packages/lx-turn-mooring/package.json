@@ -1,6 +1,6 @@
 {
   "name": "lx-turn-mooring",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Find interrupted turns, missing endings and replies without visible text.",
   "author": "xytlx",

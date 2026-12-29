@@ -32,7 +32,7 @@ export default {
   "example": "extension.tgz",
   "files": true,
   "tool": "lx_bundle_envelope",
-  "tone": "#82432b",
+  "tone": "#0c6081",
   "path": "M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10M7 5l9 5m-2 6 2 2 3-4",
   "detail": [
     "Use a local copy. The check inspects headers and package.json without extracting files to disk.",

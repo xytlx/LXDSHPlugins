@@ -1,6 +1,6 @@
 # LXBookmarkFieldCheck · Word cross-references / Word 交叉引用核查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-bookmark-field-check-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-bookmark-field-check/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-bookmark-field-check-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-bookmark-field-check/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

@@ -1,6 +1,6 @@
 # LXLocaleStitch · Translation key parity / 双语资源缺项核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-locale-stitch-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-locale-stitch/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-locale-stitch-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-locale-stitch/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 2 MiB per UTF-8 file, 60,000 entries and 64 levels. Checks simple braces, 
 
 UTF-8 文件各限 2 MiB，共限 6 万项、64 层。核对简单花括号、双花括号与常用 printf 格式。重复键按末值处理。不评价译文质量，不完整解析 ICU。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

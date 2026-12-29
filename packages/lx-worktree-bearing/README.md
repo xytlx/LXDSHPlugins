@@ -6,7 +6,7 @@ Map a path to the deepest matching worktree in a saved listing and identify bran
 
 ### Try it in DSH Web
 
-1. On Windows with DSH **0.3.0-rc.5** or **0.4.0-rc.1**, keep the downloaded `lx-worktree-bearing-0.3.0.tgz` intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.
+1. On Windows with DSH **0.3.0-rc.5** or **0.4.0-rc.1**, keep the downloaded `lx-worktree-bearing-0.4.1.tgz` intact. In Plugins, install it as a third-party package using its absolute path. Enable it and restart the profile if requested.
 2. In a local project, send `/lxworktrees help`. The result panel opens above the composer. Enter the requested input and choose **Find worktree**.
 3. Use **English** or **简体中文** in the panel. The command equivalents are `/lxworktrees en` and `/lxworktrees zh-CN`. The first run uses English. If the preference cannot be saved it lasts until reload.
 
@@ -38,7 +38,7 @@ If the check fails, review the input, permissions and size limits, then try agai
 
 ### 安装与使用
 
-1. 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。保留原始 `lx-worktree-bearing-0.3.0.tgz`。在插件页用绝对路径安装第三方插件并启用，按提示重启。
+1. 适用于 Windows 的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1**。保留原始 `lx-worktree-bearing-0.4.1.tgz`。在插件页用绝对路径安装第三方插件并启用，按提示重启。
 2. 打开本地项目，发送 `/lxworktrees help`。输入框上方会显示面板。按提示填写参数后点击「查归属」。
 3. 首次启动为英文。点击「简体中文」或「English」手动切换，也可以发送 `/lxworktrees zh-CN` 或 `/lxworktrees en`。偏好保存在当前配置，保存失败时只在本次启用期间生效。
 

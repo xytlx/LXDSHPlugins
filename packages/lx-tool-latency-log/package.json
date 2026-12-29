@@ -1,6 +1,6 @@
 {
   "name": "lx-tool-latency-log",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Rank completed tool calls by cumulative time and count failures in the current session.",
   "author": "xytlx",

@@ -1,6 +1,6 @@
 {
   "name": "lx-team-relay-ledger",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check team delivery receipts against queued messages and their intended targets.",
   "author": "xytlx",

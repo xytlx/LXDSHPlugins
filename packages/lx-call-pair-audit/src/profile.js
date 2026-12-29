@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#7c4930",
+  "tone": "#254994",
   "path": "M4 5h7v6H4zm9 8h7v6h-7zM11 8h6v2m-4 6H7v-2",
   "detail": [
     "Match by call ID within each turn and check the step. Calls may return out of order.",

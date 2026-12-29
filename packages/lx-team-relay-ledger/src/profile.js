@@ -33,7 +33,7 @@ export default {
   "noInput": true,
   "allowEmpty": true,
   "history": true,
-  "tone": "#85435c",
+  "tone": "#583c91",
   "path": "M3 5h18v11H3zM3 6l9 6 9-6M10 19l2 2 3-3m1 1 2 2 3-3",
   "detail": [
     "See unpaired and repeated receipts by event number without opening the message body.",

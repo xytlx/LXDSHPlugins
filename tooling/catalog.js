@@ -20,7 +20,7 @@ if (panels.length !== 100 || categories.length !== panels.length || scenes.lengt
 for (const [i, p] of panels.entries()) {
   const id = p.id
   const version = JSON.parse(await str('packages/' + id + '/package.json')).version
-  if (version !== (i < 60 ? '0.3.0' : release)) throw Error('Unexpected version for ' + id)
+  if (version !== release) throw Error('Unexpected version for ' + id)
   const name = id + '-' + version + '.tgz'
   const base = 'docs/screenshots/' + id + '/'
   const load = (prefix) =>
@@ -127,7 +127,7 @@ for (const [i, p] of panels.entries()) {
         ]
       : []),
     'Windows · DSH Web ' +
-      (i < 60 ? '0.3.0-rc.5' : '0.4.0-rc.1') +
+      '0.4.0-rc.1' +
       ' · Synthetic local samples / 合成本地样例',
     '',
   ]

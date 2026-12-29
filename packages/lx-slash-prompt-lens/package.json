@@ -1,6 +1,6 @@
 {
   "name": "lx-slash-prompt-lens",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Preview stand-alone slash tokens in a draft against visible skill names.",
   "author": "xytlx",

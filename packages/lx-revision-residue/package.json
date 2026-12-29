@@ -1,6 +1,6 @@
 {
   "name": "lx-revision-residue",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Count unresolved tracked edits and comment anchors without showing names or text.",
   "author": "xytlx",

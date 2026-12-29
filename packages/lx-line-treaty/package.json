@@ -1,6 +1,6 @@
 {
   "name": "lx-line-treaty",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare root EditorConfig and Git line-ending rules against the actual line breaks of one UTF-8 file.",
   "author": "xytlx",

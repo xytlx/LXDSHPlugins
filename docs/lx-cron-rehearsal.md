@@ -1,6 +1,6 @@
 # LXCronRehearsal · Schedule preview / 定时规则时区预演
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-cron-rehearsal-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-cron-rehearsal/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-cron-rehearsal-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-cron-rehearsal/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Uses the installed DSH time library. Supports the Host’s numeric five-field Cr
 
 调用本机 DSH 时间库，支持宿主的五段数字 Cron 与 UTC 或地区/城市时区。遇夏令时跳过不存在的时间，重复时刻取较早的一次。只预演日历匹配，不创建任务、不预测实际延迟、配额和漏跑。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

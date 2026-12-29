@@ -1,6 +1,6 @@
 {
   "name": "lx-skill-packing-list",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check a SKILL.md file for missing metadata and local resources before installation.",
   "author": "xytlx",

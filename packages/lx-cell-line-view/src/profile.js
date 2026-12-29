@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#7c4930",
+  "tone": "#254994",
   "path": "M3 4h18v16H3zM3 9h18M9 4v16m3-8h6m-6 4h4",
   "detail": [
     "Use the sheet number and address to narrow the output. Omit the second field to scan all sheets. Cell text appears in the result.",

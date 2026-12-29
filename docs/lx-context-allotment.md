@@ -1,6 +1,6 @@
 # LXContextAllotment · Context breakdown / 上下文占用拆解
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-context-allotment-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-context-allotment/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-context-allotment-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-context-allotment/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Reads DSH token-meter prices and event categories only. The uncategorized remain
 
 只使用 DSH tokenMeter 的计量值和事件类别。未归类量可能包括工具声明和上次用量基线的差额。切换路由或改动上下文可能改变估算。不能用于计算剩余额度或费用。宿主无法测量时明示限制。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

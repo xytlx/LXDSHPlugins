@@ -33,7 +33,7 @@ export default {
   "noInput": true,
   "allowEmpty": true,
   "history": true,
-  "tone": "#85435c",
+  "tone": "#583c91",
   "path": "M20 10V4H4v16h8M5 17l6-6 4 4M8 8h1m9 5v8m-3-3 3 3 3-3",
   "detail": [
     "Read the one-based image number before deciding which image to attach again.",

@@ -32,7 +32,7 @@ export default {
   "example": "untracked.txt",
   "files": true,
   "tool": "lx_snapshot_weight",
-  "tone": "#82432b",
+  "tone": "#0c6081",
   "path": "M3 6h7l2 2h9v12H3zM7 16v-2m5 2v-4m5 4v-6",
   "detail": [
     "Supply one project-relative path per line. Only metadata is read for listed files.",
