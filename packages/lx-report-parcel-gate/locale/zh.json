@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReportParcelGate · 定时报告交付",
+    "description": "核对定时投递、回合状态和本地文件后整套交付报告。 /lxcommitreport"
+  }
+}

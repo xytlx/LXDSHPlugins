@@ -1,0 +1,18 @@
+@{font:15px/1.5 system-ui,"Microsoft YaHei",sans-serif;color:#112858;background:white;max-height:min(65vh,595px);border:1px solid #b4ccec;border-radius:14px;overflow:auto;box-shadow:0 8px 25px #061f5510;box-sizing:border-box}
+@ .heading,@ .actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+@ .heading{position:sticky;top:0;padding:12px 18px;background:#f1f6ff;border-bottom:1px solid #c7daf9;z-index:1}
+@ .heading strong{font-size:18px;flex:1;min-width:180px}
+@ .body{padding:16px 18px}
+@ button{font:inherit;cursor:pointer;min-height:35px;padding:5px 12px;border:1px solid #adc4ed;color:#153974;background:white;border-radius:8px}
+@ button:hover{border-color:#1156de}
+@ button:focus-visible,@ input:focus,@ textarea:focus{outline:2px solid #365fde;outline-offset:2px}
+@ button[aria-pressed=true]{background:#dfebff;color:#183f99;border-color:#85ade9}
+@ button.main{background:#184fd7;color:white;border-color:#184fd7;font-weight:600}
+@ button:disabled{opacity:.6;cursor:progress}
+@ label{display:block;margin-bottom:14px;font-weight:600}
+@ textarea,@ input,@ pre{background:#f8faff;border-radius:8px;border:1px solid #b3c9ef;display:block;font:15px/1.5 Consolas,monospace;width:100%;padding:9px;margin-top:6px;box-sizing:border-box;color:#0e2150}
+@ textarea{min-height:88px;resize:vertical}
+@ pre{overflow:auto;max-height:240px;white-space:pre-wrap;overflow-wrap:anywhere}
+@ .result:not(:empty){margin-top:14px;font-weight:600;color:#163a85}
+@ ol{margin:6px 0;padding-left:22px;overflow-wrap:anywhere}
+@ li{padding:5px 0;border-bottom:1px solid #dfebff}

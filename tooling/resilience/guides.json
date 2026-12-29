@@ -1,0 +1,132 @@
+[
+  {
+    "identity": "LXScopeQuarantine",
+    "title": [
+      "Cleanup protection",
+      "清理误删防护"
+    ],
+    "id": "lx-scope-quarantine",
+    "command": "lxguard",
+    "verb": "help",
+    "intro": [
+      "Block PowerShell deletion before dispatch and move selected files into reversible local quarantine.",
+      "执行前阻止 PowerShell 删除，手动隔离和还原选定文件。"
+    ],
+    "detail": [
+      "Review the file list in the local Windows dialog.",
+      "在 Windows 本机窗口核对文件清单。"
+    ],
+    "limits": [
+      "Only local Windows PowerShell calls are checked. Arbitrary scripts and external programs are outside the guarantee.",
+      "只检查 Windows 本机 PowerShell 调用，无法覆盖任意脚本和外部程序。"
+    ],
+    "retain": [
+      "Held files remain in the project until restored.",
+      "隔离文件保存在项目内，需手动还原。"
+    ]
+  },
+  {
+    "identity": "LXSessionReweave",
+    "title": [
+      "Session recovery",
+      "会话副本恢复"
+    ],
+    "id": "lx-session-reweave",
+    "command": "lxreweave",
+    "verb": "help",
+    "intro": [
+      "Recover a continuous session from overlapping copies in a new folder and check it with DSH.",
+      "将同一会话的互补副本恢复到独立目录，用 DSH 验证。"
+    ],
+    "detail": [
+      "Pick two to twelve copies with exact event overlaps.",
+      "选择 2 至 12 份事件重叠的会话副本。"
+    ],
+    "limits": [
+      "Standalone, unambiguous V4 JSONL histories only. No attachments.",
+      "只处理可唯一衔接的 V4 独立日志，不恢复附件。"
+    ],
+    "retain": [
+      "The output is a separate copy.",
+      "结果单独保存。"
+    ]
+  },
+  {
+    "identity": "LXProfileSieveLab",
+    "title": [
+      "Upgrade trials",
+      "插件升级试验"
+    ],
+    "id": "lx-profile-sieve-lab",
+    "command": "lxtrial",
+    "verb": "help",
+    "intro": [
+      "Reproduce plugin conflicts in temporary profiles. Isolate a failing group and retest the fix.",
+      "在临时配置复现升级冲突，缩小故障组合并复验修复。"
+    ],
+    "detail": [
+      "Approve a local plan and compare trusted packages in temporary profiles.",
+      "授权本地试验方案，在临时配置中比较可信插件。"
+    ],
+    "limits": [
+      "This executes code. Test trusted bundles only. Results depend on the plan and command probes.",
+      "试验会运行代码，只可使用可信插件。结论限本次方案与命令检查。"
+    ],
+    "retain": [
+      "The test report is saved beside the plan.",
+      "试验报告保存在方案旁。"
+    ]
+  },
+  {
+    "identity": "LXReportParcelGate",
+    "title": [
+      "Report delivery",
+      "定时报告交付"
+    ],
+    "id": "lx-report-parcel-gate",
+    "command": "lxcommitreport",
+    "verb": "help",
+    "intro": [
+      "Check scheduled messages, completed turns and local files before publishing a whole report set.",
+      "核对定时投递、回合状态和本地文件后整套交付报告。"
+    ],
+    "detail": [
+      "Choose a local folder with a rule and the required report files.",
+      "选择包含规则和报告文件的本地目录。"
+    ],
+    "limits": [
+      "Local file delivery only. The first report must include the scheduled UTC date.",
+      "只交付到本机目录。正文需含调度的 UTC 日期。"
+    ],
+    "retain": [
+      "Complete sets are kept separately.",
+      "完整报告分期保留。"
+    ]
+  },
+  {
+    "identity": "LXOutputSpanPort",
+    "title": [
+      "Remote result reader",
+      "跨主机长输出续读"
+    ],
+    "id": "lx-output-span-port",
+    "command": "lxspanport",
+    "verb": "help",
+    "intro": [
+      "Capture one approved remote text result in memory and resume it in the same session.",
+      "明确授权后在内存保留一次远程文本结果，在同一会话分段取回。"
+    ],
+    "detail": [
+      "Enter the exact host ID and tool name before capture.",
+      "授权之前填入准确的主机 ID 和工具名。"
+    ],
+    "limits": [
+      "Full plain text must reach the host. No access to arbitrary remote paths.",
+      "需有完整纯文本抵达宿主，不访问任意远程路径。"
+    ],
+    "retain": [
+      "A session holds one result in memory for ten minutes.",
+      "每个会话只在内存保存一份结果十分钟。"
+    ]
+  }
+]

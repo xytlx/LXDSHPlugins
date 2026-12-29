@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXSessionReweave · Session recovery",
+    "description": "Recover a continuous session from overlapping copies in a new folder and check it with DSH. /lxreweave"
+  }
+}

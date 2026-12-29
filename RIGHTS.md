@@ -29,3 +29,7 @@ This repository distributes original source, writing, fixtures, screenshots and 
 The recovery, reconciliation and local review tools, synthetic fixtures, SVG designs and ZIP writer are original contributions to this repository. Optional offline readers use Node.js built-ins. DSH and its runtime are provided separately. Only process files that you are entitled to use. The project does not distribute third-party conversations, attachments, fonts, model weights or live credentials.
 
 本轮恢复、对账与排障逻辑、模拟数据、图标和 ZIP 写入器由本项目编写。可选的离线读取器依赖本机 Node.js 内置功能。请仅处理已授权文件。发行包不含第三方会话、附件、字体、模型权重或真实凭据。
+
+## 121–125
+
+LXScopeQuarantine, LXSessionReweave, LXProfileSieveLab, LXReportParcelGate and LXOutputSpanPort are independent MIT-licensed implementations. Artwork consists of original vector paths and rendered icons. Preview images show our own panels with synthetic data. DSH and Windows APIs are used for interoperability. The DSH runtime, PowerShell, Windows libraries and the Linux guest used in QA are not distributed with the packages. Product names identify compatible software and do not imply endorsement.

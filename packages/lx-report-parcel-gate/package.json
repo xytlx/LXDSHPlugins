@@ -1,0 +1,49 @@
+{
+  "name": "lx-report-parcel-gate",
+  "version": "0.6.0",
+  "type": "module",
+  "description": "Check scheduled messages, completed turns and local files before publishing a whole report set.",
+  "author": "xytlx",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "lxcommitreport"
+  ],
+  "engines": {
+    "dsh": "0.3.0-rc.5 || 0.4.0-rc.1 || 0.4.0-rc.2 || 0.4.1-alpha.1",
+    "node": ">=24"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./icon": "./assets/icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "src/index.js",
+    "src/client.js",
+    "src/definition.js",
+    "src/feature.js",
+    "src/choose.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "assets/icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

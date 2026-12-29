@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXProfileSieveLab · Upgrade trials",
+    "description": "Reproduce plugin conflicts in temporary profiles. Isolate a failing group and retest the fix. /lxtrial"
+  }
+}

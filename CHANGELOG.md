@@ -1,5 +1,12 @@
 # LXDSHPlugins
 
+## 0.6.0 · 2026-12-29
+
+Five new Windows DSH Web bundles for cleanup protection, overlapping session recovery, plugin compatibility trials, report delivery and reading large results. [Scope and limits](docs/resilience.md). Existing releases keep their original version and archive links.
+
+新增 121 至 125 号五款插件，覆盖清理防护、会话恢复、升级试验、定时报告与跨主机续读。原有安装包及链接不变。
+
+
 ## v0.4.1
 
 - All 100 packages now use version 0.4.1. Command names and both supported Host versions remain unchanged.

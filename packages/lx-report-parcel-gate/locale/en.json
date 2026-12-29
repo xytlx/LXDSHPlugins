@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "LXReportParcelGate · Report delivery",
+    "description": "Check scheduled messages, completed turns and local files before publishing a whole report set. /lxcommitreport"
+  }
+}

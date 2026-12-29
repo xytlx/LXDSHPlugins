@@ -1,6 +1,6 @@
 # LXDSHPlugins · Add a plugin source / 添加插件索引源
 
-[简体中文](#简体中文) · [120 guides and screenshots / 逐款图文](https://github.com/xytlx/LXDSHPlugins/blob/v0.5.0/README.zh-CN.md) · [Release files / 下载](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.5.0)
+[简体中文](#简体中文) · [125 guides and screenshots / 逐款图文](https://github.com/xytlx/LXDSHPlugins/blob/v0.6.0/README.zh-CN.md) · [Release files / 下载](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.6.0)
 
 ```text
 https://raw.githubusercontent.com/xytlx/LXDSHPlugins/market/index.json
@@ -8,7 +8,7 @@ https://raw.githubusercontent.com/xytlx/LXDSHPlugins/market/index.json
 
 ## English
 
-This optional index is maintained by xytlx for DSH Web **0.3.0-rc.5 and 0.4.0-rc.1**. It lists 120 independent plugins in 15 categories. It is separate from the community catalogue. Only add sources you trust. A plugin runs with your local permissions when enabled.
+This optional index is maintained by xytlx for DSH Web **0.3.0-rc.5 and 0.4.0-rc.1**. It lists 125 independent plugins in 16 categories. It is separate from the community catalogue. Only add sources you trust. A plugin runs with your local permissions when enabled.
 
 1. Open **Plugins**. In 0.4.0-rc.1 select **Custom plugin indexes** under **Experimental** to open its details. In 0.3.0-rc.5 find the same setting under **Experimental plugins**. Turn it on. Go to **Discover** and choose **Add index source**. If a source already exists, open the index menu and choose **Manage index sources**.
 2. Paste the URL above into **Source address** and choose **Add**. Select **LXDSHPlugins · xytlx**. Enter `/lxread` in the search box and choose **Install** for **Long text reader**.
@@ -21,7 +21,7 @@ Remove the index from **Manage index sources**. To remove a plugin, open its set
 
 ## 简体中文
 
-这个可选索引由 xytlx 维护，面向 **DSH Web 0.3.0-rc.5 和 0.4.0-rc.1**，共 15 个分类、120 个可单独安装的插件。它与社区目录分别维护。只添加可信来源，启用后的插件使用本机权限运行。
+这个可选索引由 xytlx 维护，面向 **DSH Web 0.3.0-rc.5 和 0.4.0-rc.1**，共 16 个分类、125 个可单独安装的插件。它与社区目录分别维护。只添加可信来源，启用后的插件使用本机权限运行。
 
 1. 打开「插件」。0.4.0-rc.1 在「实验性」下点「自定义插件索引」，进入详情页打开开关。0.3.0-rc.5 在「实验性插件」中开启同名开关。切到「发现」，点「添加索引源」。已有其他源时，打开索引菜单，选择「管理索引源」。
 2. 将页首地址粘贴到「源地址」，点「添加」，选择「LXDSHPlugins · xytlx」。搜索 `/lxread` 或「超长文本续读」，点该条目的「安装」。
@@ -37,12 +37,15 @@ Remove the index from **Manage index sources**. To remove a plugin, open its set
 | Field / 字段 | Expected / 预期 |
 | --- | --- |
 | Repository / 仓库 | `https://github.com/xytlx/LXDSHPlugins` |
+| 121–125 | [443ead3ba0d9dfb2a9212ca415ef17b5f758764b](https://github.com/xytlx/LXDSHPlugins/commit/443ead3ba0d9dfb2a9212ca415ef17b5f758764b) |
 | 101–120 | [493e5d857a11062ba3577431b007ece188e06fe8](https://github.com/xytlx/LXDSHPlugins/commit/493e5d857a11062ba3577431b007ece188e06fe8) |
 | 01–100 | [`8f6a19d6c2f51ab805d966bade85619b7a27fd99`](https://github.com/xytlx/LXDSHPlugins/commit/8f6a19d6c2f51ab805d966bade85619b7a27fd99) |
 | Directory / 目录 | `packages/<plugin-name>` · `packages/lx-byte-selvedge` for `/lxread` |
-| Package versions / 包版本 | 01–100 · `0.4.1` / 101–120 · `0.5.0` |
-| Index SHA-256 / 索引校验值 | `05458d8fd3ea5379ec1a29bde380eb922926c8d5dc047b0a600eb2a8815641a5` |
+| Package versions / 包版本 | 01–100 · `0.4.1` / 101–120 · `0.5.0` / 121–125 · `0.6.0` |
+| Index SHA-256 / 索引校验值 | `e259220d5abd6496d61a485128f82d0a870f709df5885bbbffc01e700ae49892` |
 
 [Source files and examples / 源码与示例](https://github.com/xytlx/LXDSHPlugins/tree/v0.5.0/examples) · [0.4.0-rc.1 index guide / 新版索引说明](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.4.0-rc.1/docs/user/guide/plugin-market.zh.md) · [0.3.0-rc.5 index guide / 旧版索引说明](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.5/docs/user/guide/plugin-market.zh.md) · [MIT](LICENSE)
 
 [01–100 · 0.4.1](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1) · [101–120 · 0.5.0](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.5.0)
+
+[121–125 · 0.6.0](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.6.0) · Windows DSH Web 0.3.0-rc.5 / 0.4.0-rc.1 / 0.4.0-rc.2 / 0.4.1-alpha.1

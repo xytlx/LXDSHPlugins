@@ -22,11 +22,16 @@ if (additions.length!==20) throw Error('Missing local workbenches')
 panels.push(...additions)
 categories.push(2,2,2,2,13,9,9,9,4,4,10,2,11,11,8,12,12,12,13,13)
 scenes.push(...additions.map(p=>p.intro))
+const fifth = JSON.parse(await str('tooling/resilience/guides.json'))
+if (fifth.length !== 5) throw Error('Missing recovery guides')
+panels.push(...fifth)
+categories.push(8,4,2,11,8)
+scenes.push(...fifth.map(p=>[p.actions || 'Enter the command in a local Web session.', '在本地 Web 会话中输入命令。']))
 for (const [i, p] of panels.entries()) {
   const id = p.id
   const version = JSON.parse(await str('packages/' + id + '/package.json')).version
   const downloads = downloadRoot + version + '/'
-  if (version !== (i<100?'0.4.1':release)) throw Error('Unexpected version for ' + id)
+  if (version !== (i<100?'0.4.1':i<120?'0.5.0':release)) throw Error('Unexpected version for ' + id)
   const name = id + '-' + version + '.tgz'
   const base = 'docs/screenshots/' + id + '/'
   const load = (prefix) =>
@@ -38,7 +43,7 @@ for (const [i, p] of panels.entries()) {
   const prefix = String(i + 1).padStart(2, '0')
   const card = {
     no: prefix,
-    round: i>=100?4:i >= 60 ? 3 : p.version ? 2 : 1,
+    round: i>=120?5:i>=100?4:i >= 60 ? 3 : p.version ? 2 : 1,
     version,
     name,
     id,
@@ -64,6 +69,19 @@ for (const [i, p] of panels.entries()) {
     help: await load('help-'),
   }
   data.push(card)
+  if (i>=120) {
+    const fileGuide = [
+      '# ' + p.identity + ' · ' + p.title.join(' / '),
+      '[Download / 下载](' + downloads + name + ') · [Setup / 配置与限制](../packages/' + id + '/README.md) · [All plugins / 插件目录](../README.md)',
+      code(command+' help') + ' · Windows · DSH Web 0.3.0-rc.5 / 0.4.0-rc.1 / 0.4.0-rc.2 / 0.4.1-alpha.1',
+      p.intro[0]+' '+p.detail[0]+' '+p.limits[0]+' '+p.retain[0]+' Provided as is, without warranty. Back up and check your results.',
+      '!['+p.title[0]+'](screenshots/'+id+'/en.png)',
+      p.intro[1]+p.detail[1]+p.limits[1]+p.retain[1]+'本工具按现状提供，不作保证，操作前请备份并核对结果。',
+      '!['+p.title[1]+'](screenshots/'+id+'/zh-CN.png)',
+    ]
+    await writeFile(file('docs/'+id+'.md'),fileGuide.join('\n\n')+'\n')
+    continue
+  }
   if (p.reader) continue
   const sections = [
     '# ' + p.identity + ' · ' + p.title.join(' / '),

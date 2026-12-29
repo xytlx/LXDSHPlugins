@@ -1,8 +1,10 @@
 # LXDSHPlugins · 中文上手指南
 
-[English](README.md) · [离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/LXDSHPlugins.html) · [第四轮下载页](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.5.0) · [实测与局限](docs/testing.md#简体中文) · [01–100](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1)
+[第五轮 · v0.6.0](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.6.0) 新增第 121 至 125 款。适用于 Windows DSH Web 的 0.3.0-rc.5、0.4.0-rc.1、0.4.0-rc.2 和 0.4.1-alpha.1。前 120 款保留原版本要求。详见[测试范围及限制](docs/resilience.md)。
 
-本系列有 120 款独立插件。第四轮 针对 Windows 上的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1** 开发。先按实际问题试装一款。点击插件名查看面板实拍、详细参数与适用边界。
+[English](README.md) · [离线图文目录](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/LXDSHPlugins.html) · [第四轮下载页](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.5.0) · [实测与局限](docs/testing.md#简体中文) · [01–100](https://github.com/xytlx/LXDSHPlugins/releases/tag/v0.4.1)
+
+本系列有 125 款独立插件。前四轮针对 Windows 上的 DSH Web **0.3.0-rc.5** 和 **0.4.0-rc.1** 开发。先按实际问题试装一款。点击插件名查看面板实拍、详细参数与适用边界。
 
 [15 个可直接复现的例子](examples/README.md)覆盖文本、表格、插件配置、Git、翻译和 Markdown。跟着示例操作时请将源码目录作为本地项目打开。
 
@@ -12,11 +14,11 @@
 
 ## 已安装旧版
 
-第 1 至 100 款沿用 0.4.1，第 101 至 120 款使用 0.5.0，按需更新已装的插件即可。关闭 DSH 后备份配置和原始安装包，再按[升级及回退](docs/upgrade.md#简体中文)操作。
+第 1 至 100 款沿用 0.4.1，第 101 至 120 款使用 0.5.0，第 121 至 125 款使用 0.6.0，按需更新已装的插件即可。关闭 DSH 后备份配置和原始安装包，再按[升级及回退](docs/upgrade.md#简体中文)操作。
 
 ## 第一次安装
 
-1. 确认 DSH 版本。把表中所需的 `.tgz` 保存到运行 DSH 的电脑上，保留原文件及其位置。下载 [SHA256SUMS.txt](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt) (01–100) / [101–120](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/SHA256SUMS.txt)，可在文件所在目录运行 `Get-FileHash .\lx-byte-selvedge-0.4.1.tgz`，将文件名换成自己的，核对对应行。
+1. 确认 DSH 版本。把表中所需的 `.tgz` 保存到运行 DSH 的电脑上，保留原文件及其位置。下载 [SHA256SUMS.txt](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/SHA256SUMS.txt) (01–100) / [101–120](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/SHA256SUMS.txt) / [121–125](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/SHA256SUMS.txt)，可在文件所在目录运行 `Get-FileHash .\lx-byte-selvedge-0.4.1.tgz`，将文件名换成自己的，核对对应行。
 2. 在插件页选择安装第三方插件，填入本机这个压缩包的绝对路径。启用插件并按提示重启。HTML 文件双击后可查阅截图和命令，源码 ZIP 供开发者检查。
 3. 在本地项目的会话中发送表里的命令。面板显示在输入框上方。首次使用显示英文，选「简体中文」即可切换。语言偏好按插件分别保存。
 
@@ -24,7 +26,7 @@
 
 ## 按问题选择
 
-离线目录可按用途、名称或命令查找。勾选「第四轮」只看第 101 至 120 款。截图使用合成样例，可从[新插件示例](examples/third/README.md)开始。
+离线目录可按用途、名称或命令查找。勾选「第五轮」只看第 121 至 125 款。截图使用合成样例，可从[新插件示例](examples/third/README.md)开始。
 
 ### 01–20 · 首批精选
 
@@ -210,6 +212,11 @@
 | 118 | [并发改动分离评审](docs/lx-change-origin-bands.md) | 用基准、路径和差异内容复核并发会话的改动归属，单列重叠和未知项。 | `/lxwhochanged help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-change-origin-bands-0.5.0.tgz) |
 | 119 | [并发快照磁盘容量预演](docs/lx-snapshot-headroom.md) | 根据实测单次快照和磁盘保留量，预演并发容量缺口及分批顺序。 | `/lxspaceplan help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-snapshot-headroom-0.5.0.tgz) |
 | 120 | [后台重复请求止损看板](docs/lx-retry-spend-trail.md) | 按会话归并后台重复失败，标出首次异常和已记录的用量覆盖率。 | `/lxretrywatch help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.5.0/lx-retry-spend-trail-0.5.0.tgz) |
+| 121 | <img src="docs/icons/lx-scope-quarantine.png" width="24" height="24" alt=""> [清理误删防护 · Cleanup protection](docs/lx-scope-quarantine.md) | `/lxguard help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-scope-quarantine-0.6.0.tgz) |
+| 122 | <img src="docs/icons/lx-session-reweave.png" width="24" height="24" alt=""> [会话副本恢复 · Session recovery](docs/lx-session-reweave.md) | `/lxreweave help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-session-reweave-0.6.0.tgz) |
+| 123 | <img src="docs/icons/lx-profile-sieve-lab.png" width="24" height="24" alt=""> [插件升级试验 · Upgrade trials](docs/lx-profile-sieve-lab.md) | `/lxtrial help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-profile-sieve-lab-0.6.0.tgz) |
+| 124 | <img src="docs/icons/lx-report-parcel-gate.png" width="24" height="24" alt=""> [定时报告交付 · Report delivery](docs/lx-report-parcel-gate.md) | `/lxcommitreport help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-report-parcel-gate-0.6.0.tgz) |
+| 125 | <img src="docs/icons/lx-output-span-port.png" width="24" height="24" alt=""> [跨主机长输出续读 · Remote result reader](docs/lx-output-span-port.md) | `/lxspanport help` | [.tgz](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.6.0/lx-output-span-port-0.6.0.tgz) |
 
 The fourth round processes selected local inputs. No live monitoring or automatic writes to source files. 第四轮以主动选取的本地输入为准，诊断结果需要人工复核，不会自动写回原件。
 
@@ -220,7 +227,7 @@ The fourth round processes selected local inputs. No live monitoring or automati
 - **没有出现面板。** 核对版本、已启用的插件、当前 Web 配置和命令拼写。需要重启时先保存其他工作，再按宿主提示操作。
 - **文件检查被拒绝。** 请用可信本地项目里的普通文件和相对路径，先检查宿主权限、文件大小及格式。不要为了重试而放宽全局权限。
 - **可以处理机密文档吗？** 获准的助手可以调用部分文件工具。命令记录、内容或结果可能保留在会话中或进入模型输入。建议使用脱敏副本，避免读取账号凭据和私人资料。
-- **如何移除？** 若保存过插件版本基线，可先在对应插件里清除。到插件页停用、卸载，按提示重启。既有会话和本地设置可能保留。回到上一合集只需移除新装的第 101 至 120 款。前 100 款沿用原包。升级 DSH 前请备份原配置。旧宿主可能无法读取新版迁移后的工作区和会话记录。
+- **如何移除？** 若保存过插件版本基线，可先在对应插件里清除。到插件页停用、卸载，按提示重启。既有会话和本地设置可能保留。回到上一合集只需移除新装的第 101 至 125 款。前 100 款沿用原包。升级 DSH 前请备份原配置。旧宿主可能无法读取新版迁移后的工作区和会话记录。
 
 [反馈问题](https://github.com/xytlx/LXDSHPlugins/issues)时，请说明 DSH 版本、插件名和复现步骤。公开提交前务必去除私人信息，优先提供合成样例。
 

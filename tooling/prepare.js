@@ -6,11 +6,10 @@ const root = new URL('../', import.meta.url)
 const repo = (path) => new URL(path, root)
 const read = (path) => readFile(repo(path), 'utf8')
 const json = (value) => JSON.stringify(value, null, 2) + '\n'
-import release from '../package.json' with { type: 'json' }
 const version = '0.3.0-rc.5 || 0.4.0-rc.1'
 export function packageVersion(p) {
   // The first hundred archives remain pinned.
-  return p.version === '0.5.0' ? release.version : '0.4.1'
+  return p.version === '0.5.0' ? '0.5.0' : '0.4.1'
 }
 export async function make(panel) {
   const id = panel.id
