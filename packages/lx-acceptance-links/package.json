@@ -1,6 +1,6 @@
 {
   "name": "lx-acceptance-links",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Trace each requirement to test evidence and isolate missing, failed or skipped coverage.",
   "author": "xytlx",

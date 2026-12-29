@@ -1,6 +1,6 @@
 {
   "name": "lx-slide-concordance",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare explicit shape positions, sizes and text styles between two PowerPoint files.",
   "author": "xytlx",

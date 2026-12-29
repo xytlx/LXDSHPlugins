@@ -1,6 +1,6 @@
 # LXDecodeRateTrend · Generation speed trend / 生成速度趋势看板
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-decode-rate-trend-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-decode-rate-trend/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-decode-rate-trend-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-decode-rate-trend/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

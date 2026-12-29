@@ -1,6 +1,6 @@
 {
   "name": "lx-json-field-shifts",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare nested field presence, nulls and types without echoing data values.",
   "author": "xytlx",

@@ -1,6 +1,6 @@
 {
   "name": "lx-review-line-map",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Map review comments from old file lines to new locations in a saved patch.",
   "author": "xytlx",

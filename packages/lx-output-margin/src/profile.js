@@ -30,7 +30,7 @@ export default {
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
   "example": "4096 | 32000 | 8192",
-  "tone": "#82432b",
+  "tone": "#0c6081",
   "path": "M4 5v14M20 5v14M5 12h14M9 8l-4 4 4 4m6-8 4 4-4 4",
   "detail": [
     "Enter a token target. Optionally add the window and output cap separated by |.",

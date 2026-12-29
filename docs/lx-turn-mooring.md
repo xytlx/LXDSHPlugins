@@ -1,6 +1,6 @@
 # LXTurnMooring · Interrupted turns / 中断回合定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-turn-mooring-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-turn-mooring/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-turn-mooring-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-turn-mooring/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Check
 
 限本会话最近 2,048 条事件，排除分支继承记录。只核对已记录的助手文本块。无法判断屏幕是否成功渲染。进行中的回合也可能没有结尾。不会重放、请求模型或自动恢复。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

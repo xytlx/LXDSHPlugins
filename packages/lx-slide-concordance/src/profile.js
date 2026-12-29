@@ -31,7 +31,7 @@ export default {
   "example": "reference.pptx | draft.pptx",
   "files": true,
   "path": "M3 4h18v13H3zM7 8h5v5H7zM15 8h3m-3 4h3M12 17v4m-4 0h8",
-  "tone": "#884636",
+  "tone": "#276453",
   "detail": [
     "Enter two .pptx paths separated by |. Compare slides by display order and shapes by ID.",
     "用 | 分隔两份 .pptx。按演示顺序对齐页码，按形状 ID 核对变化。"

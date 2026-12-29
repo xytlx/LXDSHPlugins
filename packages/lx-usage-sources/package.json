@@ -1,6 +1,6 @@
 {
   "name": "lx-usage-sources",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Reconcile known input and output counts across replies, summaries and other recorded requests.",
   "author": "xytlx",

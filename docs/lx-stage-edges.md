@@ -1,6 +1,6 @@
 # LXStageEdges · Staging boundary review / 提交遗漏核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-stage-edges-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-stage-edges/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-stage-edges-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-stage-edges/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 1 MiB and 20,000 lines. No NUL separation or v2 records. Only the saved sn
 
 限 1 MiB、2 万行。不支持空字符分隔或 v2。只检查保存的快照，按核对优先级显示 20 个路径。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

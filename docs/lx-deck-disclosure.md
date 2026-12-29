@@ -1,6 +1,6 @@
 # LXDeckDisclosure · Hidden slide content / 幻灯片隐藏内容清点
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-deck-disclosure-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-deck-disclosure/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-deck-disclosure-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-deck-disclosure/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 500 slides. Counts nonblank note shapes and recognized comment records. Ex
 
 最多 500 页。统计含内容的备注形状和可识别的批注记录，排除常见页码、日期与页脚占位符。未关联部件及不支持的关系需复核。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

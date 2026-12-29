@@ -11,8 +11,8 @@ test('the second group retains its original command style with dual-host builds'
     const folder = new URL('../packages/' + p.id + '/', import.meta.url)
     const text = (path) => readFile(new URL(path, folder), 'utf8')
     const pack = JSON.parse(await text('package.json'))
-    assert.equal(pack.version, '0.3.0')
-    assert.match(await text('README.md'), new RegExp(p.id + '-0.3.0.tgz'))
+    assert.equal(pack.version, '0.4.1')
+    assert.match(await text('README.md'), new RegExp(p.id + '-0.4.1.tgz'))
     assert.ok(!pack.scripts && !pack.dependencies)
     if (p.history) {
       assert.ok(pack.files.includes('src/history.js'))
@@ -36,7 +36,7 @@ test('the second group retains its original command style with dual-host builds'
   }
 })
 
-import { createUserCommand } from '../tooling/runtime/user-command-v2.js'
+import { createUserCommand } from '../tooling/runtime/user-command.js'
 import { problem } from '../tooling/runtime/kit.js'
 test('a failed inspection can switch language without dropping its recovery hint or invoking the tool again', async () => {
   let calls = 0

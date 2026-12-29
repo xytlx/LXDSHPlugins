@@ -1,6 +1,6 @@
 {
   "name": "lx-review-coverage-map",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Map changed files to the last matching local ownership rule and flag uncertain cases.",
   "author": "xytlx",

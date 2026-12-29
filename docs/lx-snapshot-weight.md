@@ -1,6 +1,6 @@
 # LXSnapshotWeight · Untracked file sizes / 未跟踪文件体积排行
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-snapshot-weight-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-snapshot-weight/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-snapshot-weight-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-snapshot-weight/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ UTF-8 list up to 256 KiB and 240 paths. Exact repeated paths count once. No dire
 
 清单限 UTF-8、256 KiB、240 个路径。相同路径只计一次。不遍历目录，不计算磁盘实际占用。缺失、经过链接或无法访问的文件不计入。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

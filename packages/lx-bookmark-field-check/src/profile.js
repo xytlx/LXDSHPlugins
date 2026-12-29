@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#4b6333",
+  "tone": "#235a40",
   "path": "M5 3h10v14l-5-3-5 3zM11 20h9V9m-3 3 3-3 2 3",
   "detail": [
     "Look up the reported target in the bookmarks dialog. Refresh fields after reviewing ambiguous names.",

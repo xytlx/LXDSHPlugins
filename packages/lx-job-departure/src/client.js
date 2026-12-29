@@ -2,7 +2,7 @@
 window.__ModuleLoader__.load({
   id: "lx-job-departure",
   factory(require) {
-    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;background:color-mix(in srgb,currentColor 2.5%,transparent);font-size:14px;color:inherit;line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid #cf741d}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}"
+    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;color-scheme:light dark;background:light-dark(#ffffff,#101d28);font-size:14px;color:light-dark(#112431,#effaff);line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid light-dark(#65428b,#c3adff)}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}"
     function present(def, result) {
       const raw = typeof result?.text === 'string' ? result.text : ''
       const head = raw.split('\n', 1)[0]
@@ -48,6 +48,11 @@ window.__ModuleLoader__.load({
       }
     }
 
+    function dismiss(event) {
+      return event.key === 'Escape' && !event.defaultPrevented && !event.isComposing &&
+        !event.nativeEvent?.isComposing && event.keyCode !== 229 && event.nativeEvent?.keyCode !== 229
+    }
+
     function client(require, def) {
       const React = require('react')
       const h = React.createElement
@@ -65,6 +70,9 @@ window.__ModuleLoader__.load({
         help: ['Help', '帮助'],
         bytes: ['Bytes', '字节'],
         empty: ['Empty file', '空文件'],
+        copy: def.reader ? ['Copy segment', '复制本段'] : ['Copy report', '复制报告'],
+        copied: def.reader ? ['Segment copied', '本段已复制'] : ['Report copied', '报告已复制'],
+        blocked: ['Copy unavailable. Select the result text to copy it.', '无法复制，请手动选取结果文字。'],
         error: ['Check input', '请检查输入'],
         failure: [
           'Cannot run this command. Check your connection and retry.',
@@ -140,8 +148,8 @@ window.__ModuleLoader__.load({
                   if (/未保存|could not be saved/iu.test(result.content))
                     setNotice(t('unsaved.' + (nextLanguage ? 'zh' : 'en')))
                   if (view.page) result = { ...view, zh: nextLanguage }
-                  else if (!view.error && view.content.startsWith('LX') && view.content.includes('\n')) {
-                    const key = def.reader ? 'help' : 'show'
+                  else if ((!def.reader && view.error) || (!view.error && view.content.startsWith('LX') && view.content.includes('\n'))) {
+                    const key = def.reader || view.help ? 'help' : 'show'
                     result = await issue(key)
                   }
                 }
@@ -163,6 +171,18 @@ window.__ModuleLoader__.load({
                 },
                 label,
               )
+            async function copyResult() {
+              const key = epoch.current
+              try {
+                await navigator.clipboard.writeText(view.content)
+                if (key === epoch.current) setNotice(tr('copied'))
+              } catch {
+                if (key === epoch.current) setNotice(tr('blocked'))
+              }
+            }
+            const copy = !error && !view.help && view.content && (!def.reader || page)
+              ? button(tr('copy'), copyResult)
+              : null
             const range = page ? tr('bytes') + ' [' + page.start + ', ' + page.end + ') / ' + page.total : ''
             const progress = page ? (page.total ? (100 * page.end) / page.total : 100) : 0
             const label = page
@@ -233,6 +253,7 @@ window.__ModuleLoader__.load({
                   className: 'lx-main',
                   disabled: busy || (!input.trim() && !def.allowEmpty),
                 }),
+                copy,
                 ...(def.extra || []).map(([key, en, cn]) => button(zh ? cn : en, () => act(key), { key })),
               )
             const footer = page
@@ -241,6 +262,7 @@ window.__ModuleLoader__.load({
                   { className: 'lx-bar' },
                   h('span', { role: 'status', className: 'lx-position' }, label),
                   h('span', { className: 'lx-spacer' }),
+                  copy,
                   button(page.next ? tr('stop') : tr('help'), () => act(page.next ? 'stop' : 'help')),
                   page.next ? button(tr('next'), () => act('next'), { className: 'lx-main' }) : null,
                 )
@@ -254,7 +276,7 @@ window.__ModuleLoader__.load({
                 'aria-label': tr('title'),
                 'aria-busy': busy,
                 onKeyDown: (e) => {
-                  if (e.key === 'Escape') {
+                  if (dismiss(e)) {
                     e.preventDefault()
                     e.stopPropagation()
                     close()
@@ -310,6 +332,6 @@ window.__ModuleLoader__.load({
         },
       }
     }
-    return client(require, {"id":"lx-job-departure","identity":"LXJobDeparture","command":"lxjobs","title":["Background job check","后台任务离场检查"],"heading":["Background job check help","后台任务离场检查用法"],"action":["Refresh","刷新"],"verb":"check","hint":["No input","无需参数"],"intro":["Review background jobs owned by this session before you leave.","按会话检查运行中和已结束作业、持续时间与未知状态。"],"retain":["Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.","仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"],"example":"","noInput":true,"requires":["jobs"],"path":"M12 4a8 8 0 1 0 8 8M12 8v5l4 2M16 3h5v5m-5 0 5-5","tone":"#834825","detail":["Review running, stopping and ended jobs. Verify unknown exit codes before leaving.","核对运行中、停止中与已结束的作业。离开前请复核未知退出码。"],"limits":["Uses only the live jobs registered to this session. Excludes unowned jobs, other sessions, system processes and removed records. Lists up to 24 with active jobs first. No command labels, progress, output or process control. A finished job may lack an exit code.","仅查询本会话登记且仍在保留的作业。排除无归属作业、其他会话、系统进程及已清除记录。最多列出 24 项，活动作业优先。不读取命令、进度与输出，不控制进程。已结束不代表退出码已知。"],"allowEmpty":true})
+    return client(require, {"id":"lx-job-departure","identity":"LXJobDeparture","command":"lxjobs","title":["Background job check","后台任务离场检查"],"heading":["Background job check help","后台任务离场检查用法"],"action":["Refresh","刷新"],"verb":"check","hint":["No input","无需参数"],"intro":["Review background jobs owned by this session before you leave.","按会话检查运行中和已结束作业、持续时间与未知状态。"],"retain":["Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.","仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"],"example":"","noInput":true,"requires":["jobs"],"path":"M12 4a8 8 0 1 0 8 8M12 8v5l4 2M16 3h5v5m-5 0 5-5","tone":"#304991","detail":["Review running, stopping and ended jobs. Verify unknown exit codes before leaving.","核对运行中、停止中与已结束的作业。离开前请复核未知退出码。"],"limits":["Uses only the live jobs registered to this session. Excludes unowned jobs, other sessions, system processes and removed records. Lists up to 24 with active jobs first. No command labels, progress, output or process control. A finished job may lack an exit code.","仅查询本会话登记且仍在保留的作业。排除无归属作业、其他会话、系统进程及已清除记录。最多列出 24 项，活动作业优先。不读取命令、进度与输出，不控制进程。已结束不代表退出码已知。"],"allowEmpty":true})
   }
 })

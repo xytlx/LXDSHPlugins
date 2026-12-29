@@ -32,7 +32,7 @@ export default {
   "example": "research.code-workspace",
   "files": true,
   "tool": "lx_root_nest_lens",
-  "tone": "#475634",
+  "tone": "#206248",
   "path": "M3 8V4h7l3 3h8v8M3 8h8v6H3zM7 14v5h6m0-3h8v6h-8z",
   "detail": [
     "Enter a .code-workspace file. The report points to rows in the folders list.",

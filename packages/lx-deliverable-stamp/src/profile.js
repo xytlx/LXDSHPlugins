@@ -31,7 +31,7 @@ export default {
   "example": "report.md | plot.png",
   "files": true,
   "path": "M5 3h14v18l-3-2-4 2-4-2-3 2zM8 7h8m-8 4h4m-3 4 2 2 5-5",
-  "tone": "#735034",
+  "tone": "#155383",
   "detail": [
     "Check a list separated by |, then save it. Check the same list again to compare.",
     "用 | 分隔文件。先检查并保存本次清单，交付时再检查同一组文件。"

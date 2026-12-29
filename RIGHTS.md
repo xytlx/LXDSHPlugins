@@ -8,7 +8,7 @@ This repository distributes original source, writing, fixtures, screenshots and 
 - Product names identify compatibility. The project is independently maintained and does not claim endorsement. Use only files you have permission to process or share. When reporting problems, prefer synthetic data and avoid sending private documents, logs, provider addresses or credentials.
 
 - The document, Markdown, archive and Git readers are project code. The archive readers use Node's built-in compression functions. The distribution includes no Microsoft Office files, Git executable, third-party images or bundled CLI. Market artwork and preview images live in the repository, outside the installation tarballs.
-- Plug-ins do not start network requests of their own. Download and manual links open GitHub when selected. The new Web panels can copy a displayed report after a user action. They do not read the clipboard.
+- Plug-ins do not start network requests of their own. Download and manual links open GitHub when selected. The Web panels can copy a displayed report or text segment after a user action. They do not read the clipboard.
 
 - The six guided skills, local comparison routines, test reports, patch examples and walkthroughs in round three are written for this collection. The previews use generated files and simulated session data. References to Git, CODEOWNERS, Markdown, JUnit XML and Office formats describe the inputs understood by individual plugins. See their guides for the supported subsets.
 

@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#4b6333",
+  "tone": "#235a40",
   "path": "M5 5h14v16H5zM9 3h6v4H9zm-1 9 2 2 5-5m-6 9h6",
   "detail": [
     "Include path and marker columns. Leave the marker empty for a nonempty file check. Only use a trusted manifest.",

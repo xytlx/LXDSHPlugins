@@ -1,6 +1,6 @@
 {
   "name": "lx-join-row-budget",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Predict inner, left, right and full join sizes before combining two tables.",
   "author": "xytlx",

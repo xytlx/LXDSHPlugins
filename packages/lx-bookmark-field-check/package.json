@@ -1,6 +1,6 @@
 {
   "name": "lx-bookmark-field-check",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Trace bookmark names and broken Word cross-references across split field instructions.",
   "author": "xytlx",

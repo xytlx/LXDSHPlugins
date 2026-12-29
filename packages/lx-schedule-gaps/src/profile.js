@@ -32,7 +32,7 @@ export default {
   "example": "schedule.json | 300",
   "files": true,
   "tool": "lx_schedule_gaps",
-  "tone": "#85435c",
+  "tone": "#583c91",
   "path": "M3 5h18v15H3zM7 3v5m10-5v5M3 10h18M7 15h2m3 0h1m3 0h1",
   "detail": [
     "Use JSON with planned and received arrays. Add | and a tolerance in seconds, default 300.",

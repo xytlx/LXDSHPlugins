@@ -14,7 +14,7 @@ test('publish a single build for the two verified prereleases, including every H
     const pkg = JSON.parse(await read('packages/' + p.id + '/package.json'))
     if (
       pkg.engines.dsh !== hosts ||
-      pkg.version !== (p.version === '0.4.0' ? '0.4.0' : '0.3.0') ||
+      pkg.version !== '0.4.1' ||
       !Object.entries(pkg.peerDependencies).every(
         ([name, range]) => !name.startsWith('@deepseek-ai/') || range === hosts,
       )

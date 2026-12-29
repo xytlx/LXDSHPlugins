@@ -1,6 +1,6 @@
 {
   "name": "lx-call-refrain",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Find repeated tool-name sequences within a single turn and count failed or missing results.",
   "author": "xytlx",

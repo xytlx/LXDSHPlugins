@@ -1,6 +1,6 @@
 # LXCellLineView · Multiline spreadsheet cells / Excel 多行单元格展开
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-cell-line-view-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-cell-line-view/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-cell-line-view-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-cell-line-view/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

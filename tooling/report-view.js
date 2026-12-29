@@ -16,7 +16,7 @@ export function readReport(def, content) {
   const notes = [],
     groups = [],
     bars = []
-  let high = 0
+  const maxima = new Map()
   for (const s of rest ? rest.split('\n') : []) {
     const parts = s.split('\t')
     if (!def.dashboard || parts.length !== 4) {
@@ -24,18 +24,20 @@ export function readReport(def, content) {
       continue
     }
     const [name, value, state, detail] = parts
-    const number = value === '—' ? null : Number(value.split(' ', 1)[0])
+    const [amount, ...suffix] = value.split(' ')
+    const unit = suffix.join(' ').trim()
+    const number = value === '—' ? null : amount ? Number(amount) : NaN
     if (!name || !state || (number !== null && (!Number.isFinite(number) || number < 0))) {
       notes.push(s)
       continue
     }
     if (!groups.includes(state)) groups.push(state)
-    high = Math.max(high, number ?? 0)
-    bars.push({ name, value, state, detail, number, index: bars.length, raw: s })
+    if (number !== null) maxima.set(unit, Math.max(maxima.get(unit) || 0, number))
+    bars.push({ name, value, unit, state, detail, number, index: bars.length, raw: s })
   }
   for (const item of bars) {
-    const max = item.value.endsWith(' %') ? 100 : Math.max(high, 1)
-    item.width = item.number === null ? null : Math.min(100, (100 * item.number) / max)
+    const max = item.unit === '%' ? 100 : maxima.get(item.unit) || 1
+    item.width = item.number === null ? null : Math.min(100, (item.number / max) * 100)
   }
   return { head, notes, data, bars, groups }
 }
@@ -118,6 +120,7 @@ export function workbench(require, def) {
           field = React.useRef(null),
           position = React.useRef(0)
         function clear() {
+          announce('')
           find('')
           group(-1)
           expand(-1)
@@ -187,7 +190,7 @@ export function workbench(require, def) {
           }
         }
         async function copy(text, key) {
-          const token = generation.current
+          const token = ++generation.current
           try {
             await navigator.clipboard.writeText(text)
             if (generation.current === token) announce(tr(key))
@@ -254,6 +257,7 @@ export function workbench(require, def) {
                 autoComplete: 'off',
                 disabled: busy,
                 onChange: (e) => {
+                  generation.current++
                   find(e.target.value)
                   announce('')
                 },
@@ -265,6 +269,7 @@ export function workbench(require, def) {
                   value: category,
                   disabled: busy,
                   onChange: (e) => {
+                    generation.current++
                     group(Number(e.target.value))
                     announce('')
                   },
@@ -277,7 +282,7 @@ export function workbench(require, def) {
                 { role: 'status', className: 'lx-count' },
                 filtered.length + ' / ' + report.bars.length,
               ),
-              changed ? btn(tr('clear'), clear) : null,
+              changed ? btn(tr('clear'), () => { generation.current++; clear() }) : null,
             )
           : null
         const helpText = h(
@@ -300,7 +305,7 @@ export function workbench(require, def) {
             'aria-label': tr('title'),
             'aria-busy': busy,
             onKeyDown: (e) => {
-              if (e.key === 'Escape') {
+              if (dismiss(e)) {
                 e.preventDefault()
                 e.stopPropagation()
                 reset(null)
@@ -434,7 +439,7 @@ export function workbench(require, def) {
 }
 export const reportStyles = [
   '@self{container-type:inline-size;color-scheme:light dark;font-family:inherit;--lx-accent:light-dark(#146750,#74d6b8)}',
-  '@self .lx-warning{border:none;outline:1px solid #bd6b22;outline-offset:-1px}',
+  '@self .lx-warning{border:none;outline:1px solid light-dark(#65428b,#c3adff);outline-offset:-1px}',
   '@self .lx-data{max-height:clamp(150px,31vh,370px);padding:10px 12px;font:inherit;font-size:13px;line-height:1.56;scrollbar-color:color-mix(in srgb,currentColor 40%,transparent) transparent}',
   '@self .lx-line{font:13px/1.5 ui-monospace,Consolas,monospace;padding:5px 0}',
   '@self .lx-head{font-family:inherit;font-weight:650;line-height:1.6}',
@@ -458,7 +463,7 @@ export const reportStyles = [
   '@self .lx-num{font-weight:650;font-variant-numeric:tabular-nums;text-align:end}',
   '@self .lx-rail{height:9px;border-radius:2px;overflow:hidden;background:color-mix(in srgb,currentColor 13%,transparent)}',
   '@self .lx-rail:empty{height:1px;background:none;border-top:1px dashed currentColor}',
-  '@self .lx-rail span{display:block;height:100%;border-radius:2px;background:color-mix(in srgb,currentColor 42%,#17967b)}',
+  '@self .lx-rail span{display:block;height:100%;border-radius:2px;background:light-dark(#0072b2,#56b4e9)}',
   '@self .lx-point{padding:6px 10px 9px;font-variant-numeric:tabular-nums}',
   '@self button:active:enabled{box-shadow:inset 0 0 0 2px currentColor}',
   '@self :focus-visible{outline-offset:1px}',

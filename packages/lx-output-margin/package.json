@@ -1,6 +1,6 @@
 {
   "name": "lx-output-margin",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Estimate whether a planned reply fits the remaining context and an output cap.",
   "author": "xytlx",

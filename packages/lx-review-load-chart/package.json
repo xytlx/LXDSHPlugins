@@ -1,6 +1,6 @@
 {
   "name": "lx-review-load-chart",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Break down added and deleted lines by file and folder to focus the review.",
   "author": "xytlx",

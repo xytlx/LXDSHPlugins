@@ -2,7 +2,7 @@ const list = JSON.parse(document.getElementById('data').textContent)
 const $ = (s) => document.querySelector(s)
 const key = 'LXDSHPlugins.catalog.language'
 const root = 'https://github.com/xytlx/LXDSHPlugins'
-const base = root + '/releases/download/v0.4.0/'
+const base = root + '/releases/download/v0.4.1/'
 let lang = 0
 try {
   lang = localStorage.getItem(key) === 'zh-CN' ? 1 : 0
@@ -180,7 +180,7 @@ function render() {
   $('#download').textContent = t('Download .tgz', '下载 .tgz')
   link($('#download'), base + p.name)
   $('#manual').textContent = t('Full guide ↗', '完整说明 ↗')
-  link($('#manual'), root + '/blob/v0.4.0/packages/' + p.id + '/README.md')
+  link($('#manual'), root + '/blob/v0.4.1/packages/' + p.id + '/README.md')
   $('code').textContent = '/' + p.command + ' help'
   $('#copy').textContent = t('Copy command', '复制命令')
   capture()

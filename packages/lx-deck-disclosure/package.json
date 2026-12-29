@@ -1,6 +1,6 @@
 {
   "name": "lx-deck-disclosure",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Count hidden slides, notes and comments in presentation order without showing their text.",
   "author": "xytlx",

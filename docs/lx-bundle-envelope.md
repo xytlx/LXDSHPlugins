@@ -1,6 +1,6 @@
 # LXBundleEnvelope · Plugin archive inspection / 插件归档预检
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-bundle-envelope-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-bundle-envelope/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-bundle-envelope-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-bundle-envelope/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ For standard npm USTAR archives up to 8 MiB compressed and 24 MiB expanded. Up t
 
 支持标准 npm USTAR 包，压缩后最多 8 MiB，展开最多 24 MiB、2,400 项，清单最大 256 KiB。拒绝链接、特殊头、越界及重复路径。核对常用导出与声明补丁，不检查依赖行为、补丁语义、签名或兼容性。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

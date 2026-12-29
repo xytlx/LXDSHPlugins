@@ -1,6 +1,6 @@
 # LXRetryIntervals · Model retry intervals / 模型重试时间账
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-retry-intervals-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-retry-intervals/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-retry-intervals-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-retry-intervals/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Pairs
 
 限本会话最近 2,048 条事件，排除分支继承记录。按重试标识、回合、步骤和次数精确配对。缺项或冲突不计入时长。时间戳可能包含休眠与调度延迟，不会重试请求。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

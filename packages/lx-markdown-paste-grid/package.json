@@ -1,6 +1,6 @@
 {
   "name": "lx-markdown-paste-grid",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Copy one Markdown table as plain tab-separated text with formula guards.",
   "author": "xytlx",

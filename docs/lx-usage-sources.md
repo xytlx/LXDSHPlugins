@@ -1,6 +1,6 @@
 # LXUsageSources · Usage by source / 用量来源对账
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-usage-sources-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-usage-sources/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-usage-sources-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-usage-sources/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 own events. DSH reports fresh input, cache reads and cache w
 
 仅核对本会话最近 2,048 条自身事件。DSH 分列未缓存输入、缓存读与写。优先用已报总量减输出，否则合计已知分项，缺项会标注下限。不推算未报调用、子会话或费用。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

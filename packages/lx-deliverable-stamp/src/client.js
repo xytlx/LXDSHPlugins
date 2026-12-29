@@ -2,7 +2,7 @@
 window.__ModuleLoader__.load({
   id: "lx-deliverable-stamp",
   factory(require) {
-    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;background:color-mix(in srgb,currentColor 2.5%,transparent);font-size:14px;color:inherit;line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid #cf741d}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}"
+    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;color-scheme:light dark;background:light-dark(#ffffff,#101d28);font-size:14px;color:light-dark(#112431,#effaff);line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid light-dark(#65428b,#c3adff)}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}"
     function present(def, result) {
       const raw = typeof result?.text === 'string' ? result.text : ''
       const head = raw.split('\n', 1)[0]
@@ -48,6 +48,11 @@ window.__ModuleLoader__.load({
       }
     }
 
+    function dismiss(event) {
+      return event.key === 'Escape' && !event.defaultPrevented && !event.isComposing &&
+        !event.nativeEvent?.isComposing && event.keyCode !== 229 && event.nativeEvent?.keyCode !== 229
+    }
+
     function client(require, def) {
       const React = require('react')
       const h = React.createElement
@@ -65,6 +70,9 @@ window.__ModuleLoader__.load({
         help: ['Help', '帮助'],
         bytes: ['Bytes', '字节'],
         empty: ['Empty file', '空文件'],
+        copy: def.reader ? ['Copy segment', '复制本段'] : ['Copy report', '复制报告'],
+        copied: def.reader ? ['Segment copied', '本段已复制'] : ['Report copied', '报告已复制'],
+        blocked: ['Copy unavailable. Select the result text to copy it.', '无法复制，请手动选取结果文字。'],
         error: ['Check input', '请检查输入'],
         failure: [
           'Cannot run this command. Check your connection and retry.',
@@ -140,8 +148,8 @@ window.__ModuleLoader__.load({
                   if (/未保存|could not be saved/iu.test(result.content))
                     setNotice(t('unsaved.' + (nextLanguage ? 'zh' : 'en')))
                   if (view.page) result = { ...view, zh: nextLanguage }
-                  else if (!view.error && view.content.startsWith('LX') && view.content.includes('\n')) {
-                    const key = def.reader ? 'help' : 'show'
+                  else if ((!def.reader && view.error) || (!view.error && view.content.startsWith('LX') && view.content.includes('\n'))) {
+                    const key = def.reader || view.help ? 'help' : 'show'
                     result = await issue(key)
                   }
                 }
@@ -163,6 +171,18 @@ window.__ModuleLoader__.load({
                 },
                 label,
               )
+            async function copyResult() {
+              const key = epoch.current
+              try {
+                await navigator.clipboard.writeText(view.content)
+                if (key === epoch.current) setNotice(tr('copied'))
+              } catch {
+                if (key === epoch.current) setNotice(tr('blocked'))
+              }
+            }
+            const copy = !error && !view.help && view.content && (!def.reader || page)
+              ? button(tr('copy'), copyResult)
+              : null
             const range = page ? tr('bytes') + ' [' + page.start + ', ' + page.end + ') / ' + page.total : ''
             const progress = page ? (page.total ? (100 * page.end) / page.total : 100) : 0
             const label = page
@@ -233,6 +253,7 @@ window.__ModuleLoader__.load({
                   className: 'lx-main',
                   disabled: busy || (!input.trim() && !def.allowEmpty),
                 }),
+                copy,
                 ...(def.extra || []).map(([key, en, cn]) => button(zh ? cn : en, () => act(key), { key })),
               )
             const footer = page
@@ -241,6 +262,7 @@ window.__ModuleLoader__.load({
                   { className: 'lx-bar' },
                   h('span', { role: 'status', className: 'lx-position' }, label),
                   h('span', { className: 'lx-spacer' }),
+                  copy,
                   button(page.next ? tr('stop') : tr('help'), () => act(page.next ? 'stop' : 'help')),
                   page.next ? button(tr('next'), () => act('next'), { className: 'lx-main' }) : null,
                 )
@@ -254,7 +276,7 @@ window.__ModuleLoader__.load({
                 'aria-label': tr('title'),
                 'aria-busy': busy,
                 onKeyDown: (e) => {
-                  if (e.key === 'Escape') {
+                  if (dismiss(e)) {
                     e.preventDefault()
                     e.stopPropagation()
                     close()
@@ -310,6 +332,6 @@ window.__ModuleLoader__.load({
         },
       }
     }
-    return client(require, {"id":"lx-deliverable-stamp","identity":"LXDeliverableStamp","command":"lxreceipt","title":["File change receipt","交付文件变化核验"],"heading":["File change receipt help","交付文件变化核验用法"],"action":["Check","检查"],"verb":"check","hint":["report.md | chart.png","报告.md | 图表.png"],"intro":["Compare selected deliverables against a file receipt saved only for this session.","为明确指定的一批文件建立会话内内容摘要，复查缺件和变动。"],"retain":["Only the language preference persists. Full SHA-256 hashes and paths stay in memory for the current session. Clear the receipt when done. A displayed or logged report may remain in DSH.","仅持久保存语言偏好。完整 SHA-256 与文件路径仅在本会话内存中保留，用毕可清除。DSH 中已展示或记录的报告可能保留。"],"example":"report.md | plot.png","files":true,"path":"M5 3h14v18l-3-2-4 2-4-2-3 2zM8 7h8m-8 4h4m-3 4 2 2 5-5","tone":"#735034","detail":["Check a list separated by |, then save it. Check the same list again to compare.","用 | 分隔文件。先检查并保存本次清单，交付时再检查同一组文件。"],"extra":[["save","Save checked files","保存本次清单"],["clear","Clear receipt","清除清单"]],"localOps":["save","clear"],"limits":["Up to 12 files, 8 MiB each and 48 MiB combined. Save replaces the baseline with the last complete manual check. Compare only the files explicitly listed. A file omitted from the list is unchecked. Missing files, denied access and size limits all require review. Agent calls can check explicitly named files but cannot inspect or change a manual receipt. Hashes detect differences without establishing authenticity.","最多 12 份，每份 8 MiB，总量 48 MiB。保存会用最近一次完整的手动检查覆盖基线。只复查明确列出的路径，未列出的旧文件标为未检查。文件缺失、权限不足、超限均需复核。助手调用只核验指定文件，不能查看或改动手动清单。摘要只判断是否变化，不证明文件来源。"],"tool":"lx_receipt_check"})
+    return client(require, {"id":"lx-deliverable-stamp","identity":"LXDeliverableStamp","command":"lxreceipt","title":["File change receipt","交付文件变化核验"],"heading":["File change receipt help","交付文件变化核验用法"],"action":["Check","检查"],"verb":"check","hint":["report.md | chart.png","报告.md | 图表.png"],"intro":["Compare selected deliverables against a file receipt saved only for this session.","为明确指定的一批文件建立会话内内容摘要，复查缺件和变动。"],"retain":["Only the language preference persists. Full SHA-256 hashes and paths stay in memory for the current session. Clear the receipt when done. A displayed or logged report may remain in DSH.","仅持久保存语言偏好。完整 SHA-256 与文件路径仅在本会话内存中保留，用毕可清除。DSH 中已展示或记录的报告可能保留。"],"example":"report.md | plot.png","files":true,"path":"M5 3h14v18l-3-2-4 2-4-2-3 2zM8 7h8m-8 4h4m-3 4 2 2 5-5","tone":"#155383","detail":["Check a list separated by |, then save it. Check the same list again to compare.","用 | 分隔文件。先检查并保存本次清单，交付时再检查同一组文件。"],"extra":[["save","Save checked files","保存本次清单"],["clear","Clear receipt","清除清单"]],"localOps":["save","clear"],"limits":["Up to 12 files, 8 MiB each and 48 MiB combined. Save replaces the baseline with the last complete manual check. Compare only the files explicitly listed. A file omitted from the list is unchecked. Missing files, denied access and size limits all require review. Agent calls can check explicitly named files but cannot inspect or change a manual receipt. Hashes detect differences without establishing authenticity.","最多 12 份，每份 8 MiB，总量 48 MiB。保存会用最近一次完整的手动检查覆盖基线。只复查明确列出的路径，未列出的旧文件标为未检查。文件缺失、权限不足、超限均需复核。助手调用只核验指定文件，不能查看或改动手动清单。摘要只判断是否变化，不证明文件来源。"],"tool":"lx_receipt_check"})
   }
 })

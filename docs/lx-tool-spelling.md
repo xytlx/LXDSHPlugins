@@ -1,6 +1,6 @@
 # LXToolSpelling · Tool spelling suggestions / 工具名纠错建议
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-tool-spelling-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-spelling/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-tool-spelling-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-spelling/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Ranks up to six names from at most 5,000 direct entries. Adjacent swaps count as
 
 从最多 5,000 个直接入口中列出前 6 项。相邻字母换位计一次编辑。只提供拼写线索，不核对间接 SDK 调用的权限。工具名最多 128 个字符，不发起调用。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -1,6 +1,6 @@
 {
   "name": "lx-skill-transfer-audit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Review a skill migration for changed invocation controls, removed sections and resource links.",
   "author": "xytlx",

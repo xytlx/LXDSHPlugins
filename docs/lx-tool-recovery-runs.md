@@ -1,6 +1,6 @@
 # LXToolRecoveryRuns · Tool recovery streaks / 工具故障恢复看板
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-tool-recovery-runs-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-recovery-runs/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-tool-recovery-runs-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-recovery-runs/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

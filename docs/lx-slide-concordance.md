@@ -1,6 +1,6 @@
 # LXSlideConcordance · Slide layout comparison / 幻灯片版式差异核查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-slide-concordance-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-slide-concordance/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-slide-concordance-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-slide-concordance/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 20 MiB, 2,500 ZIP entries, 120 slides and 24 MiB of selected XML per file.
 
 每份上限 20 MiB、2500 个 ZIP 条目、120 页和 24 MiB 选定 XML。只读包内指定部件。比较常规 OOXML 页中的显式位置、尺寸、字号、字体和颜色引用。重建形状 ID 可能显示为新增或移除。不渲染、不比较正文、不展开主题、不处理动画或访问外部链接、不执行嵌入对象。不支持的格式会拒绝检查。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -32,7 +32,7 @@ export default {
   "example": "en.json | zh-CN.json",
   "files": true,
   "tool": "lx_locale_stitch",
-  "tone": "#475634",
+  "tone": "#206248",
   "path": "M3 5h8M7 3v2m2 1c-1 6-3 8-6 9m2-7 5 6M12 20l4-12 5 12m-8-4h7",
   "detail": [
     "Enter the reference first. Paths use JSON Pointer escaping and array indices start at zero.",

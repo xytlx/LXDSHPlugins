@@ -12,7 +12,7 @@
   --act: #0b6153;
   --selected: #d9eee6;
   --stage: #e7eeeb;
-  --mark: #7a4207;
+  --mark: #553483;
   --height: 76px;
 }
 @media (prefers-color-scheme: dark) {
@@ -26,7 +26,7 @@
     --act: #17675a;
     --selected: #26483f;
     --stage: #1d3531;
-    --mark: #ffc482;
+    --mark: #c8b8ff;
   }
 }
 [hidden] {

@@ -1,6 +1,6 @@
 {
   "name": "lx-reasoning-share",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare reasoning tokens with recorded output and separate zero, missing and inconsistent usage.",
   "author": "xytlx",

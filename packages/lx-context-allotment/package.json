@@ -1,6 +1,6 @@
 {
   "name": "lx-context-allotment",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Break down the Host estimate of current context pressure by message and tool category.",
   "author": "xytlx",

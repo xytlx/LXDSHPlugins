@@ -1,6 +1,6 @@
 # LXToolPresenceCheck · Session tool lookup / 当前会话工具诊断
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-tool-presence-check-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-presence-check/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-tool-presence-check-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-presence-check/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Inspects names in the current agent’s root tool catalog only. For a program-on
 
 仅检查当前 Agent 的根工具目录。程序化会话的具体绑定须核对生效中的 SDK。入口可见仍可能受权限或配置影响。不会试执行或扫描全局目录。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

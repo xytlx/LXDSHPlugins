@@ -1,6 +1,6 @@
 {
   "name": "lx-session-seams",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check a copy of an uncompressed DSH session log for broken lines, sequence gaps and a partial tail.",
   "author": "xytlx",

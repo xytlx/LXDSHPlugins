@@ -1,6 +1,6 @@
 {
   "name": "lx-footnote-sequence-map",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Renumber Markdown footnotes by first use and preview the revised text.",
   "author": "xytlx",

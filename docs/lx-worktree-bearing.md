@@ -1,6 +1,6 @@
 # LXWorktreeBearing · Worktree ownership / 工作树归属核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-worktree-bearing-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-worktree-bearing/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-worktree-bearing-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-worktree-bearing/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ UTF-8 list up to 1 MiB and 2,048 worktrees. Drive-letter paths ignore case. POSI
 
 清单限 UTF-8、1 MiB、2,048 个工作树。盘符路径忽略大小写，POSIX 路径区分大小写。不解析 UNC、符号链接或实时分支。请先去除敏感路径。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

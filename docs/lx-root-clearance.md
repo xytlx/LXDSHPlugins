@@ -1,6 +1,6 @@
 # LXRootClearance · Install folder check / 安装目录重叠预警
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-root-clearance-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-root-clearance/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-root-clearance-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-root-clearance/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Compares normalized path components. Desktop executable location is a suggestion
 
 按规范化的路径层级核对。桌面程序位置仅为推断。可用时核对显式 DSH_HOME。路径比较无法识别所有联接、别名和实际更新行为。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

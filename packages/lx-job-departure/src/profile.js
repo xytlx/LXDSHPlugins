@@ -34,7 +34,7 @@ export default {
     "jobs"
   ],
   "path": "M12 4a8 8 0 1 0 8 8M12 8v5l4 2M16 3h5v5m-5 0 5-5",
-  "tone": "#834825",
+  "tone": "#304991",
   "detail": [
     "Review running, stopping and ended jobs. Verify unknown exit codes before leaving.",
     "核对运行中、停止中与已结束的作业。离开前请复核未知退出码。"

@@ -1,6 +1,6 @@
 {
   "name": "lx-result-cutoffs",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Separate explicit truncation, pending pages and text hints in local tool results.",
   "author": "xytlx",

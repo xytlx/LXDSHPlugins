@@ -1,6 +1,6 @@
 # LXCopyFrontier · Copied text boundary / 长文件复制断点定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-copy-frontier-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-copy-frontier/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-copy-frontier-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-copy-frontier/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Two UTF-8 files up to 12 MiB each. Compares Unicode code points and folds CR, LF
 
 两个 UTF-8 文件各限 12 MiB。按 Unicode 码点比较，统一处理 CR、LF 与 CRLF。字节偏移包含开头的字节顺序标记。不显示文件正文。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

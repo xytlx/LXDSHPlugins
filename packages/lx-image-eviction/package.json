@@ -1,6 +1,6 @@
 {
   "name": "lx-image-eviction",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Trace recorded image offloads to the original event, turn and image index.",
   "author": "xytlx",

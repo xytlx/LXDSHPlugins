@@ -1,6 +1,6 @@
 # LXRevisionResidue · Word review leftovers / Word 批注修订清点
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-revision-residue-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-revision-residue/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-revision-residue-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-revision-residue/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

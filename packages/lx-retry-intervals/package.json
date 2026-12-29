@@ -1,6 +1,6 @@
 {
   "name": "lx-retry-intervals",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare planned model retry delays with observed starts, matched by retry ID.",
   "author": "xytlx",

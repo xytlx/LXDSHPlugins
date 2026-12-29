@@ -1,6 +1,6 @@
 {
   "name": "lx-approval-span",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Measure total approval time without double-counting overlapping requests.",
   "author": "xytlx",

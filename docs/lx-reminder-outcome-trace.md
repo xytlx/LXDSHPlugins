@@ -1,6 +1,6 @@
 # LXReminderOutcomeTrace · Reminder follow-through / 定时投递后续核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-reminder-outcome-trace-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-reminder-outcome-trace/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-reminder-outcome-trace-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-reminder-outcome-trace/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

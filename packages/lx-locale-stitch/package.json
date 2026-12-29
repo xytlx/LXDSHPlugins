@@ -1,6 +1,6 @@
 {
   "name": "lx-locale-stitch",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check two JSON translations for missing keys, type mismatches, blank strings and changed placeholders.",
   "author": "xytlx",

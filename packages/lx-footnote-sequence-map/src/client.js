@@ -2,7 +2,7 @@
 window.__ModuleLoader__.load({
   id: "lx-footnote-sequence-map",
   factory(require) {
-    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;background:color-mix(in srgb,currentColor 2.5%,transparent);font-size:14px;color:inherit;line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid #cf741d}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}\n@self .lx-code{font:12px/1.6 ui-monospace,Consolas,monospace;opacity:.84;margin-inline-start:3px}\n@self .lx-head{font:600 14px/1.5 system-ui,sans-serif;padding-bottom:4px}\n@self .lx-line{line-height:1.55;padding:3px 0}\n@self .lx-line+.lx-line{border-top:1px solid color-mix(in srgb,currentColor 9%,transparent)}\n@self .lx-data{max-height:clamp(112px,28vh,320px);scrollbar-gutter:stable}\n@self .lx-status{font-size:13px;overflow-wrap:anywhere}\n@self svg{flex:none}\n@self .lx-intro{font-size:14px;line-height:1.55}\n@self{container-type:inline-size;color-scheme:light dark;font-family:inherit;--lx-accent:light-dark(#146750,#74d6b8)}\n@self .lx-warning{border:none;outline:1px solid #bd6b22;outline-offset:-1px}\n@self .lx-data{max-height:clamp(150px,31vh,370px);padding:10px 12px;font:inherit;font-size:13px;line-height:1.56;scrollbar-color:color-mix(in srgb,currentColor 40%,transparent) transparent}\n@self .lx-line{font:13px/1.5 ui-monospace,Consolas,monospace;padding:5px 0}\n@self .lx-head{font-family:inherit;font-weight:650;line-height:1.6}\n@self .lx-detail{opacity:1;font-size:13px;line-height:1.65}\n@self .lx-caption{border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);margin-top:7px;padding-top:8px;font-weight:600}\n@self .lx-export pre{font:13px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;tab-size:5;margin:6px 0 0;overflow-wrap:anywhere;word-break:normal;color:inherit;background:none}\n@self .lx-close{display:inline-flex;align-items:center;justify-content:center;min-width:34px;padding:4px}\n@self .lx-code{opacity:1;overflow-wrap:anywhere}\n@self .lx-main:enabled{background:#146750;color:white}\n@self input,@self select{caret-color:var(--lx-accent);border:1px solid color-mix(in srgb,currentColor 47%,transparent)}\n@self input::placeholder{opacity:.9}\n@self input::selection,@self .lx-data ::selection{background:color-mix(in srgb,var(--lx-accent) 24%,transparent)}\n@self .lx-filters{padding:7px 0;margin-bottom:4px;font-size:13px}\n@self .lx-filters select{max-width:100%;min-height:34px;font:inherit;color:inherit;border-radius:7px;background-color:transparent;padding:4px 7px}\n@self .lx-filters option{color:CanvasText;background:Canvas}\n@self .lx-count{font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 4px}\n@self .lx-record+.lx-record{border-top:1px solid color-mix(in srgb,currentColor 12%,transparent)}\n@self button.lx-plot{display:grid;grid-template-columns:minmax(5em,1.2fr) minmax(70px,2fr) minmax(5em,auto) minmax(5em,.8fr) 16px;align-items:center;gap:12px;width:100%;padding:8px 5px;white-space:normal;text-align:left;overflow-wrap:anywhere;border:0;border-radius:5px;font-weight:500}\n@self .lx-plot[aria-expanded=true],@self .lx-point{background:color-mix(in srgb,currentColor 6%,transparent)}\n@self .lx-name{font-family:ui-monospace,Consolas,monospace}\n@self .lx-num{font-weight:650;font-variant-numeric:tabular-nums;text-align:end}\n@self .lx-rail{height:9px;border-radius:2px;overflow:hidden;background:color-mix(in srgb,currentColor 13%,transparent)}\n@self .lx-rail:empty{height:1px;background:none;border-top:1px dashed currentColor}\n@self .lx-rail span{display:block;height:100%;border-radius:2px;background:color-mix(in srgb,currentColor 42%,#17967b)}\n@self .lx-point{padding:6px 10px 9px;font-variant-numeric:tabular-nums}\n@self button:active:enabled{box-shadow:inset 0 0 0 2px currentColor}\n@self :focus-visible{outline-offset:1px}\n@container (width<540px){@self button.lx-plot{grid-template-columns:1fr auto 16px;gap:5px 12px}@self .lx-rail{grid-column:1;grid-row:2}@self .lx-state{grid-column:2;grid-row:2;text-align:end}}\n@media (forced-colors:active){@self .lx-rail{outline:1px solid CanvasText}@self .lx-rail span{forced-color-adjust:none;background:Highlight}}"
+    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;color-scheme:light dark;background:light-dark(#ffffff,#101d28);font-size:14px;color:light-dark(#112431,#effaff);line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid light-dark(#65428b,#c3adff)}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}\n@self .lx-code{font:12px/1.6 ui-monospace,Consolas,monospace;opacity:.84;margin-inline-start:3px}\n@self .lx-head{font:600 14px/1.5 system-ui,sans-serif;padding-bottom:4px}\n@self .lx-line{line-height:1.55;padding:3px 0}\n@self .lx-line+.lx-line{border-top:1px solid color-mix(in srgb,currentColor 9%,transparent)}\n@self .lx-data{max-height:clamp(112px,28vh,320px);scrollbar-gutter:stable}\n@self .lx-status{font-size:13px;overflow-wrap:anywhere}\n@self svg{flex:none}\n@self .lx-intro{font-size:14px;line-height:1.55}\n@self{container-type:inline-size;color-scheme:light dark;font-family:inherit;--lx-accent:light-dark(#146750,#74d6b8)}\n@self .lx-warning{border:none;outline:1px solid light-dark(#65428b,#c3adff);outline-offset:-1px}\n@self .lx-data{max-height:clamp(150px,31vh,370px);padding:10px 12px;font:inherit;font-size:13px;line-height:1.56;scrollbar-color:color-mix(in srgb,currentColor 40%,transparent) transparent}\n@self .lx-line{font:13px/1.5 ui-monospace,Consolas,monospace;padding:5px 0}\n@self .lx-head{font-family:inherit;font-weight:650;line-height:1.6}\n@self .lx-detail{opacity:1;font-size:13px;line-height:1.65}\n@self .lx-caption{border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);margin-top:7px;padding-top:8px;font-weight:600}\n@self .lx-export pre{font:13px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;tab-size:5;margin:6px 0 0;overflow-wrap:anywhere;word-break:normal;color:inherit;background:none}\n@self .lx-close{display:inline-flex;align-items:center;justify-content:center;min-width:34px;padding:4px}\n@self .lx-code{opacity:1;overflow-wrap:anywhere}\n@self .lx-main:enabled{background:#146750;color:white}\n@self input,@self select{caret-color:var(--lx-accent);border:1px solid color-mix(in srgb,currentColor 47%,transparent)}\n@self input::placeholder{opacity:.9}\n@self input::selection,@self .lx-data ::selection{background:color-mix(in srgb,var(--lx-accent) 24%,transparent)}\n@self .lx-filters{padding:7px 0;margin-bottom:4px;font-size:13px}\n@self .lx-filters select{max-width:100%;min-height:34px;font:inherit;color:inherit;border-radius:7px;background-color:transparent;padding:4px 7px}\n@self .lx-filters option{color:CanvasText;background:Canvas}\n@self .lx-count{font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 4px}\n@self .lx-record+.lx-record{border-top:1px solid color-mix(in srgb,currentColor 12%,transparent)}\n@self button.lx-plot{display:grid;grid-template-columns:minmax(5em,1.2fr) minmax(70px,2fr) minmax(5em,auto) minmax(5em,.8fr) 16px;align-items:center;gap:12px;width:100%;padding:8px 5px;white-space:normal;text-align:left;overflow-wrap:anywhere;border:0;border-radius:5px;font-weight:500}\n@self .lx-plot[aria-expanded=true],@self .lx-point{background:color-mix(in srgb,currentColor 6%,transparent)}\n@self .lx-name{font-family:ui-monospace,Consolas,monospace}\n@self .lx-num{font-weight:650;font-variant-numeric:tabular-nums;text-align:end}\n@self .lx-rail{height:9px;border-radius:2px;overflow:hidden;background:color-mix(in srgb,currentColor 13%,transparent)}\n@self .lx-rail:empty{height:1px;background:none;border-top:1px dashed currentColor}\n@self .lx-rail span{display:block;height:100%;border-radius:2px;background:light-dark(#0072b2,#56b4e9)}\n@self .lx-point{padding:6px 10px 9px;font-variant-numeric:tabular-nums}\n@self button:active:enabled{box-shadow:inset 0 0 0 2px currentColor}\n@self :focus-visible{outline-offset:1px}\n@container (width<540px){@self button.lx-plot{grid-template-columns:1fr auto 16px;gap:5px 12px}@self .lx-rail{grid-column:1;grid-row:2}@self .lx-state{grid-column:2;grid-row:2;text-align:end}}\n@media (forced-colors:active){@self .lx-rail{outline:1px solid CanvasText}@self .lx-rail span{forced-color-adjust:none;background:Highlight}}"
     function present(def, result) {
       const raw = typeof result?.text === 'string' ? result.text : ''
       const head = raw.split('\n', 1)[0]
@@ -48,6 +48,11 @@ window.__ModuleLoader__.load({
       }
     }
 
+    function dismiss(event) {
+      return event.key === 'Escape' && !event.defaultPrevented && !event.isComposing &&
+        !event.nativeEvent?.isComposing && event.keyCode !== 229 && event.nativeEvent?.keyCode !== 229
+    }
+
     function readReport(def, content) {
       const headEnd = content.indexOf('\n')
       const line = headEnd < 0 ? content : content.slice(0, headEnd)
@@ -65,7 +70,7 @@ window.__ModuleLoader__.load({
       const notes = [],
         groups = [],
         bars = []
-      let high = 0
+      const maxima = new Map()
       for (const s of rest ? rest.split('\n') : []) {
         const parts = s.split('\t')
         if (!def.dashboard || parts.length !== 4) {
@@ -73,18 +78,20 @@ window.__ModuleLoader__.load({
           continue
         }
         const [name, value, state, detail] = parts
-        const number = value === '—' ? null : Number(value.split(' ', 1)[0])
+        const [amount, ...suffix] = value.split(' ')
+        const unit = suffix.join(' ').trim()
+        const number = value === '—' ? null : amount ? Number(amount) : NaN
         if (!name || !state || (number !== null && (!Number.isFinite(number) || number < 0))) {
           notes.push(s)
           continue
         }
         if (!groups.includes(state)) groups.push(state)
-        high = Math.max(high, number ?? 0)
-        bars.push({ name, value, state, detail, number, index: bars.length, raw: s })
+        if (number !== null) maxima.set(unit, Math.max(maxima.get(unit) || 0, number))
+        bars.push({ name, value, unit, state, detail, number, index: bars.length, raw: s })
       }
       for (const item of bars) {
-        const max = item.value.endsWith(' %') ? 100 : Math.max(high, 1)
-        item.width = item.number === null ? null : Math.min(100, (100 * item.number) / max)
+        const max = item.unit === '%' ? 100 : maxima.get(item.unit) || 1
+        item.width = item.number === null ? null : Math.min(100, (item.number / max) * 100)
       }
       return { head, notes, data, bars, groups }
     }
@@ -169,6 +176,7 @@ window.__ModuleLoader__.load({
               field = React.useRef(null),
               position = React.useRef(0)
             function clear() {
+              announce('')
               find('')
               group(-1)
               expand(-1)
@@ -238,7 +246,7 @@ window.__ModuleLoader__.load({
               }
             }
             async function copy(text, key) {
-              const token = generation.current
+              const token = ++generation.current
               try {
                 await navigator.clipboard.writeText(text)
                 if (generation.current === token) announce(tr(key))
@@ -305,6 +313,7 @@ window.__ModuleLoader__.load({
                     autoComplete: 'off',
                     disabled: busy,
                     onChange: (e) => {
+                      generation.current++
                       find(e.target.value)
                       announce('')
                     },
@@ -316,6 +325,7 @@ window.__ModuleLoader__.load({
                       value: category,
                       disabled: busy,
                       onChange: (e) => {
+                        generation.current++
                         group(Number(e.target.value))
                         announce('')
                       },
@@ -328,7 +338,7 @@ window.__ModuleLoader__.load({
                     { role: 'status', className: 'lx-count' },
                     filtered.length + ' / ' + report.bars.length,
                   ),
-                  changed ? btn(tr('clear'), clear) : null,
+                  changed ? btn(tr('clear'), () => { generation.current++; clear() }) : null,
                 )
               : null
             const helpText = h(
@@ -351,7 +361,7 @@ window.__ModuleLoader__.load({
                 'aria-label': tr('title'),
                 'aria-busy': busy,
                 onKeyDown: (e) => {
-                  if (e.key === 'Escape') {
+                  if (dismiss(e)) {
                     e.preventDefault()
                     e.stopPropagation()
                     reset(null)

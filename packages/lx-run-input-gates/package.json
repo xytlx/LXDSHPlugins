@@ -1,6 +1,6 @@
 {
   "name": "lx-run-input-gates",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check local files and required text markers against a preflight manifest.",
   "author": "xytlx",

@@ -32,7 +32,7 @@ export default {
   "example": "talk.pptx",
   "files": true,
   "tool": "lx_deck_disclosure",
-  "tone": "#82432b",
+  "tone": "#0c6081",
   "path": "M3 4h18v12H3zM12 16v5m-4 0h8M6 10q6-7 12 0-6 7-12 0M5 18 19 3",
   "detail": [
     "Enter a presentation before sharing it. Review hidden pages and note-bearing shapes in slide order.",

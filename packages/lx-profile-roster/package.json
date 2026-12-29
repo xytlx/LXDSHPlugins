@@ -1,6 +1,6 @@
 {
   "name": "lx-profile-roster",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare plugin selections, duplicate entries and relative order in sanitized profile copies.",
   "author": "xytlx",

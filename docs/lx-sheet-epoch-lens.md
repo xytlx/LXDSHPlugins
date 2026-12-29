@@ -1,6 +1,6 @@
 # LXSheetEpochLens · Spreadsheet date system / 表格日期基准核验
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-sheet-epoch-lens-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-sheet-epoch-lens/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-sheet-epoch-lens-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-sheet-epoch-lens/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 256 sheets and 400,000 cells. Looks for direct calendar styles and common 
 
 最多 256 张表、40 万个单元格。识别直接日期样式与常见年、日格式，排除纯时间。显示到秒，不保存任何日期转换。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

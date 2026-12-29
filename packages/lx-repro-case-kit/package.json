@@ -1,6 +1,6 @@
 {
   "name": "lx-repro-case-kit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Separate intermittent results from one-factor differences in reproduction trials.",
   "author": "xytlx",

@@ -1,6 +1,6 @@
 # LXOutputMargin · Output headroom / 回复长度余量
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-output-margin-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-output-margin/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-output-margin-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-output-margin/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Enter 1–999,999,999 for each value. Manual values take priority. Otherwise use
 
 每项取 1 至 999,999,999。优先使用手填值，缺项时参考与当前路由一致的最近记录。DSH 计量为估算，后续工具、推理和适配器默认设置都可能影响可用空间。不改变路由。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

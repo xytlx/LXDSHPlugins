@@ -2,7 +2,7 @@
 window.__ModuleLoader__.load({
   id: "lx-slide-concordance",
   factory(require) {
-    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;background:color-mix(in srgb,currentColor 2.5%,transparent);font-size:14px;color:inherit;line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid #cf741d}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}"
+    const css = "@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;color-scheme:light dark;background:light-dark(#ffffff,#101d28);font-size:14px;color:light-dark(#112431,#effaff);line-height:1.5;font-variant-numeric:tabular-nums}\n@self *{box-sizing:border-box}\n@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}\n@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}\n@self .lx-spacer{flex:1}\n@self strong{font-weight:650;font-size:15px}\n@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}\n@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}\n@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}\n@self .lx-warning{border-inline-start:3px solid light-dark(#65428b,#c3adff)}\n@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}\n@self .lx-track>div{height:100%;background:#199777}\n@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}\n@self input{min-width:90px;flex:1 1 180px}\n@self input::placeholder{opacity:.8;color:inherit}\n@self button{cursor:pointer;white-space:nowrap;font-size:13px;font-weight:550}\n@self button[aria-pressed]{border:none;min-height:28px;padding:4px 9px;border-radius:7px;font-size:12px}\n@self button[aria-pressed=true]{background:color-mix(in srgb,currentColor 13%,transparent);font-weight:700}\n@self .lx-main{background:#146750;border-color:#146750;color:white}\n@self .lx-close{border:none;font:22px/1 system-ui;padding:3px 8px}\n@self button:hover:enabled{box-shadow:inset 0 0 0 1px currentColor}\n@self button:disabled{opacity:.68;cursor:default}\n@self button.lx-main:disabled{opacity:1;background:#526c65;border-color:#526c65}\n@self :focus-visible{outline:2px solid currentColor;outline-offset:2px}\n@self button.lx-main:focus-visible{outline-color:#209a80}"
     function present(def, result) {
       const raw = typeof result?.text === 'string' ? result.text : ''
       const head = raw.split('\n', 1)[0]
@@ -48,6 +48,11 @@ window.__ModuleLoader__.load({
       }
     }
 
+    function dismiss(event) {
+      return event.key === 'Escape' && !event.defaultPrevented && !event.isComposing &&
+        !event.nativeEvent?.isComposing && event.keyCode !== 229 && event.nativeEvent?.keyCode !== 229
+    }
+
     function client(require, def) {
       const React = require('react')
       const h = React.createElement
@@ -65,6 +70,9 @@ window.__ModuleLoader__.load({
         help: ['Help', '帮助'],
         bytes: ['Bytes', '字节'],
         empty: ['Empty file', '空文件'],
+        copy: def.reader ? ['Copy segment', '复制本段'] : ['Copy report', '复制报告'],
+        copied: def.reader ? ['Segment copied', '本段已复制'] : ['Report copied', '报告已复制'],
+        blocked: ['Copy unavailable. Select the result text to copy it.', '无法复制，请手动选取结果文字。'],
         error: ['Check input', '请检查输入'],
         failure: [
           'Cannot run this command. Check your connection and retry.',
@@ -140,8 +148,8 @@ window.__ModuleLoader__.load({
                   if (/未保存|could not be saved/iu.test(result.content))
                     setNotice(t('unsaved.' + (nextLanguage ? 'zh' : 'en')))
                   if (view.page) result = { ...view, zh: nextLanguage }
-                  else if (!view.error && view.content.startsWith('LX') && view.content.includes('\n')) {
-                    const key = def.reader ? 'help' : 'show'
+                  else if ((!def.reader && view.error) || (!view.error && view.content.startsWith('LX') && view.content.includes('\n'))) {
+                    const key = def.reader || view.help ? 'help' : 'show'
                     result = await issue(key)
                   }
                 }
@@ -163,6 +171,18 @@ window.__ModuleLoader__.load({
                 },
                 label,
               )
+            async function copyResult() {
+              const key = epoch.current
+              try {
+                await navigator.clipboard.writeText(view.content)
+                if (key === epoch.current) setNotice(tr('copied'))
+              } catch {
+                if (key === epoch.current) setNotice(tr('blocked'))
+              }
+            }
+            const copy = !error && !view.help && view.content && (!def.reader || page)
+              ? button(tr('copy'), copyResult)
+              : null
             const range = page ? tr('bytes') + ' [' + page.start + ', ' + page.end + ') / ' + page.total : ''
             const progress = page ? (page.total ? (100 * page.end) / page.total : 100) : 0
             const label = page
@@ -233,6 +253,7 @@ window.__ModuleLoader__.load({
                   className: 'lx-main',
                   disabled: busy || (!input.trim() && !def.allowEmpty),
                 }),
+                copy,
                 ...(def.extra || []).map(([key, en, cn]) => button(zh ? cn : en, () => act(key), { key })),
               )
             const footer = page
@@ -241,6 +262,7 @@ window.__ModuleLoader__.load({
                   { className: 'lx-bar' },
                   h('span', { role: 'status', className: 'lx-position' }, label),
                   h('span', { className: 'lx-spacer' }),
+                  copy,
                   button(page.next ? tr('stop') : tr('help'), () => act(page.next ? 'stop' : 'help')),
                   page.next ? button(tr('next'), () => act('next'), { className: 'lx-main' }) : null,
                 )
@@ -254,7 +276,7 @@ window.__ModuleLoader__.load({
                 'aria-label': tr('title'),
                 'aria-busy': busy,
                 onKeyDown: (e) => {
-                  if (e.key === 'Escape') {
+                  if (dismiss(e)) {
                     e.preventDefault()
                     e.stopPropagation()
                     close()
@@ -310,6 +332,6 @@ window.__ModuleLoader__.load({
         },
       }
     }
-    return client(require, {"id":"lx-slide-concordance","identity":"LXSlideConcordance","command":"lxslides","title":["Slide layout comparison","幻灯片版式差异核查"],"heading":["Slide layout comparison help","幻灯片版式差异核查用法"],"action":["Compare","对照"],"verb":"check","hint":["reference.pptx | draft.pptx","基准.pptx | 草稿.pptx"],"intro":["Compare explicit shape positions, sizes and text styles between two PowerPoint files.","对照两份演示文稿的可读版式属性，按页和形状报告变化。"],"retain":["Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.","仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"],"example":"reference.pptx | draft.pptx","files":true,"path":"M3 4h18v13H3zM7 8h5v5H7zM15 8h3m-3 4h3M12 17v4m-4 0h8","tone":"#884636","detail":["Enter two .pptx paths separated by |. Compare slides by display order and shapes by ID.","用 | 分隔两份 .pptx。按演示顺序对齐页码，按形状 ID 核对变化。"],"limits":["Up to 20 MiB, 2,500 ZIP entries, 120 slides and 24 MiB of selected XML per file. Local ZIP parts only. Compares explicit transforms, font sizes, faces and color references in conventional OOXML slides. Recreated IDs can appear as additions or removals. No rendering, text comparison, theme resolution, animations, external links or embedded object execution. Unsupported packages fail closed.","每份上限 20 MiB、2500 个 ZIP 条目、120 页和 24 MiB 选定 XML。只读包内指定部件。比较常规 OOXML 页中的显式位置、尺寸、字号、字体和颜色引用。重建形状 ID 可能显示为新增或移除。不渲染、不比较正文、不展开主题、不处理动画或访问外部链接、不执行嵌入对象。不支持的格式会拒绝检查。"],"modules":["parts","markup"],"tool":"lx_slides_check"})
+    return client(require, {"id":"lx-slide-concordance","identity":"LXSlideConcordance","command":"lxslides","title":["Slide layout comparison","幻灯片版式差异核查"],"heading":["Slide layout comparison help","幻灯片版式差异核查用法"],"action":["Compare","对照"],"verb":"check","hint":["reference.pptx | draft.pptx","基准.pptx | 草稿.pptx"],"intro":["Compare explicit shape positions, sizes and text styles between two PowerPoint files.","对照两份演示文稿的可读版式属性，按页和形状报告变化。"],"retain":["Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.","仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"],"example":"reference.pptx | draft.pptx","files":true,"path":"M3 4h18v13H3zM7 8h5v5H7zM15 8h3m-3 4h3M12 17v4m-4 0h8","tone":"#276453","detail":["Enter two .pptx paths separated by |. Compare slides by display order and shapes by ID.","用 | 分隔两份 .pptx。按演示顺序对齐页码，按形状 ID 核对变化。"],"limits":["Up to 20 MiB, 2,500 ZIP entries, 120 slides and 24 MiB of selected XML per file. Local ZIP parts only. Compares explicit transforms, font sizes, faces and color references in conventional OOXML slides. Recreated IDs can appear as additions or removals. No rendering, text comparison, theme resolution, animations, external links or embedded object execution. Unsupported packages fail closed.","每份上限 20 MiB、2500 个 ZIP 条目、120 页和 24 MiB 选定 XML。只读包内指定部件。比较常规 OOXML 页中的显式位置、尺寸、字号、字体和颜色引用。重建形状 ID 可能显示为新增或移除。不渲染、不比较正文、不展开主题、不处理动画或访问外部链接、不执行嵌入对象。不支持的格式会拒绝检查。"],"modules":["parts","markup"],"tool":"lx_slides_check"})
   }
 })

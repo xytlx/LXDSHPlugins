@@ -1,6 +1,6 @@
 # LXJobDeparture · Background job check / 后台任务离场检查
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-job-departure-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-job-departure/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-job-departure-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-job-departure/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -45,4 +45,4 @@ In 0.4.0-rc.1 a command can be running in the foreground without appearing here.
 ![Empty job list](screenshots/lx-job-departure/initial-en.png)
 ![后台作业清单为空](screenshots/lx-job-departure/initial-zh-CN.png)
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

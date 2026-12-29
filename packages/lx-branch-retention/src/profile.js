@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#7c4930",
+  "tone": "#254994",
   "path": "M6 4a2 2 0 1 1 0 4 2 2 0 1 1 0-4m0 4v10m0-5h6a5 5 0 0 0 5-5m-2-4h4v4h-4zM4 18h4v3H4z",
   "detail": [
     "Export a tab-separated inventory as shown in Help. Check upstream and worktree status first. Paths are hidden.",

@@ -1,6 +1,6 @@
 {
   "name": "lx-start-window-clashes",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Estimate peak concurrency for the next start of each active schedule.",
   "author": "xytlx",

@@ -9,8 +9,8 @@ const json = (value) => JSON.stringify(value, null, 2) + '\n'
 import release from '../package.json' with { type: 'json' }
 const version = '0.3.0-rc.5 || 0.4.0-rc.1'
 export function packageVersion(p) {
-  // The first 60 remain available as the original, independently versioned builds.
-  return p.version === '0.4.0' ? release.version : '0.3.0'
+  // Panel versions describe the presentation contract. The release owns all package versions.
+  return release.version
 }
 export async function make(panel) {
   const id = panel.id
@@ -20,7 +20,11 @@ export async function make(panel) {
   for (const folder of ['src', 'assets', 'locale'])
     await mkdir(repo(dest + folder + '/'), { recursive: true })
   await put('src/client.js', artifact(panel))
-  if (panel.reader) return
+  if (panel.reader) {
+    const pkg = JSON.parse(await read(dest + 'package.json'))
+    await put('package.json', json({ ...pkg, version: release.version }))
+    return
+  }
   const modules = [
     'host',
     'user-command',
@@ -35,7 +39,7 @@ export async function make(panel) {
       'src/' + (mod === 'host' ? 'index' : mod) + '.js',
       await read(
         'tooling/runtime/' +
-          (panel.version && mod === 'user-command' ? 'user-command-v2' : mod) +
+          mod +
           '.js',
       ),
     )
@@ -162,6 +166,7 @@ function manual(p) {
           'Copy report writes only the displayed report to your clipboard when you choose it. Use Help and Back to result without rerunning the check. Use the sample only with suitable local inputs.',
         ]
       : []),
+    ...(!p.version ? ['', 'Copy report copies the current result only when selected.'] : []),
     ...(p.guide ? ['', ...p.guide[0]] : []),
     '',
     ...(p.files
@@ -218,6 +223,7 @@ function manual(p) {
           '点「复制报告」才会将当前报告写入剪贴板。「帮助」和「返回结果」不会重复执行。示例需要相应本地数据。',
         ]
       : []),
+    ...(!p.version ? ['', '仅在点击「复制报告」时写入当前结果。'] : []),
     ...(p.guide ? ['', ...p.guide[1]] : []),
     '',
     ...(p.files

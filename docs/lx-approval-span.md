@@ -1,6 +1,6 @@
 # LXApprovalSpan · Approval wait time / 审批等待拆解
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-approval-span-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-approval-span/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-approval-span-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-approval-span/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Uses 
 
 限本会话最近 2,048 条事件，排除分支继承记录。以配对请求与决定的宿主时间戳为准。时钟调整、缺记录及重复编号会影响统计。各工具的耗时可能重叠。不读取审批理由，不代替审批。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

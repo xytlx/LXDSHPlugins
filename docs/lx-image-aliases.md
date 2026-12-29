@@ -1,6 +1,6 @@
 # LXImageAliases · Reference image migration / 引用式图片迁移
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-image-aliases-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-aliases/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-image-aliases-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-aliases/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ UTF-8 up to 2 MiB, 60,000 lines and 4,000 references. Simple one-line definition
 
 UTF-8 限 2 MiB、6 万行、4,000 项引用。仅处理简单单行定义。跳过外链和歧义项，不检查图片存在性。结果可能包含替代文字、本地路径与标题。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

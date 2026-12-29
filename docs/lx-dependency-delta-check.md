@@ -1,6 +1,6 @@
 # LXDependencyDeltaCheck · Manifest review / 依赖与脚本变更审阅
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-dependency-delta-check-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-dependency-delta-check/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-dependency-delta-check-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-dependency-delta-check/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

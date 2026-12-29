@@ -1,6 +1,6 @@
 # LXRootNestLens · Workspace folder preview / 多根工作区导入预览
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-root-nest-lens-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-root-nest-lens/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-root-nest-lens-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-root-nest-lens/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 512 KiB and 500 folders in UTF-8 JSON with comments and trailing commas. D
 
 支持 512 KiB、500 个文件夹以内的 UTF-8 JSONC，允许注释和尾逗号。盘符路径忽略大小写，相对、POSIX 和盘符路径分组核对。不检查存在性、链接或变量实际值，不打开目标目录。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -1,6 +1,6 @@
 # LXToolLatencyLog · Tool timings / 工具耗时与失败统计
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-tool-latency-log-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-latency-log/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-tool-latency-log-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-tool-latency-log/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -40,4 +40,4 @@ Measures completed tools/execute callbacks since activation or reset. Calls stop
 
 统计启用或重置后完成的 tools/execute 回调。更早被权限拦下的调用可能不在内。并发和嵌套耗时会重叠，合计不能视为会话实际用时。展示累计耗时前 20 名，限制工具名总量。清空时排除尚未结束的旧调用。按会话在内存中计数，重启即消失。不保留参数、输出、调用标识或消息正文。仅持久保存语言。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#7b3c58",
+  "tone": "#653998",
   "path": "M5 4h14M8 4v7l-4 8h16l-4-8V4M7 14h10m-6-5h2",
   "detail": [
     "Use a result column with pass or fail and one column per condition. Repeat matched conditions. Do not include a unique run ID.",

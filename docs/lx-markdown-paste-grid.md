@@ -1,6 +1,6 @@
 # LXMarkdownPasteGrid · Markdown table to TSV / 表格粘贴保真转换
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-markdown-paste-grid-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-markdown-paste-grid/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-markdown-paste-grid-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-markdown-paste-grid/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

@@ -1,6 +1,6 @@
 # LXExportTextCheck · Text fidelity check / 导出文本保真核对
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-export-text-check-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-export-text-check/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-export-text-check-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-export-text-check/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Up to 2 MiB per file. Reports byte-order-mark, line-ending, whitespace-only and 
 
 每份最多 2 MiB。区分 BOM、换行、空白和内容变化。统一换行后按 Unicode 码点从 1 计数，内容差异分别定位两边首个不同的非空白字符。空白变化也可能影响含义。请先提取文本，不核验版面、图片、PDF 本体或 OCR 准确性。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

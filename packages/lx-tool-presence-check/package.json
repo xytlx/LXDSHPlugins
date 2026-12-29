@@ -1,6 +1,6 @@
 {
   "name": "lx-tool-presence-check",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check the tool entries exposed to the current agent without invoking a tool.",
   "author": "xytlx",

@@ -32,7 +32,7 @@ export default {
   "example": "article.md",
   "files": true,
   "tool": "lx_image_aliases",
-  "tone": "#85435c",
+  "tone": "#583c91",
   "path": "M3 5h13v14H3zM4 16l4-5 4 4 3-2M18 8h3v8h-3M7 8h1",
   "detail": [
     "Enter a Markdown file. Copy suggested inline replacements without editing the original.",

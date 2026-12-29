@@ -1,6 +1,6 @@
 # LXJoinRowBudget · Join size preview / 双表关联行数预演
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-join-row-budget-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-join-row-budget/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-join-row-budget-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-join-row-budget/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

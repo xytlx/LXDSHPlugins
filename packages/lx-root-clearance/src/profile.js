@@ -30,7 +30,7 @@ export default {
   ],
   "example": "\"D:/Apps/Harness\"",
   "path": "M3 6h7l2 2h9v12H3zM12 10v4m0 3v.1",
-  "tone": "#7a4b26",
+  "tone": "#513990",
   "requires": [
     "workingDirectory"
   ],

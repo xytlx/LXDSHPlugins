@@ -1,6 +1,6 @@
 {
   "name": "lx-schedule-model-trace",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare recorded model names with the model expected after scheduled deliveries.",
   "author": "xytlx",

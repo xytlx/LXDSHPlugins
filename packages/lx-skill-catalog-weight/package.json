@@ -1,6 +1,6 @@
 {
   "name": "lx-skill-catalog-weight",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Measure UTF-8 description bytes by skill provider and invocation visibility.",
   "author": "xytlx",

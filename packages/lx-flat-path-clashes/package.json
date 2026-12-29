@@ -1,6 +1,6 @@
 {
   "name": "lx-flat-path-clashes",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Plan a flat folder without overwriting duplicate, reserved or equivalent names.",
   "author": "xytlx",

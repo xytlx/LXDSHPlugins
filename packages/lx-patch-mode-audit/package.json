@@ -1,6 +1,6 @@
 {
   "name": "lx-patch-mode-audit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Flag mode changes, submodules, symlinks, renames and binary updates outside the textual diff.",
   "author": "xytlx",

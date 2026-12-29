@@ -32,7 +32,7 @@ export default {
   "example": "v1.diff | v2.diff",
   "files": true,
   "tool": "lx_patch_recross",
-  "tone": "#85435c",
+  "tone": "#583c91",
   "path": "M3 4h7v16H3zM14 4h7v16h-7zM5 9h3m8 6h3M8 12h8m-2-2 2 2-2 2",
   "detail": [
     "Enter two unified diffs in revision order. File names and counts are shown without the patch content.",

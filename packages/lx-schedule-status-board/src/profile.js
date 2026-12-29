@@ -29,7 +29,7 @@ export default {
     "Only the language preference persists. The last panel report can be shown again in this session for up to 10 minutes.",
     "仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。"
   ],
-  "tone": "#7b3c58",
+  "tone": "#653998",
   "path": "M4 5h16v15H4zM8 3v4m8-4v4M4 10h16M8 14h2m4 0h2M8 17h2",
   "detail": [
     "Use the status controls to narrow the list. Task numbers refer to this scan and change when the host list changes.",

@@ -1,6 +1,6 @@
 # LXDeliverableStamp · File change receipt / 交付文件变化核验
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-deliverable-stamp-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-deliverable-stamp/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-deliverable-stamp-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-deliverable-stamp/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -42,4 +42,4 @@ Up to 12 files, 8 MiB each and 48 MiB combined. Save replaces the baseline with 
 
 最多 12 份，每份 8 MiB，总量 48 MiB。保存会用最近一次完整的手动检查覆盖基线。只复查明确列出的路径，未列出的旧文件标为未检查。文件缺失、权限不足、超限均需复核。助手调用只核验指定文件，不能查看或改动手动清单。摘要只判断是否变化，不证明文件来源。仅持久保存语言偏好。完整 SHA-256 与文件路径仅在本会话内存中保留，用毕可清除。DSH 中已展示或记录的报告可能保留。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

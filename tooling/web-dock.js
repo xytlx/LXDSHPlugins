@@ -25,6 +25,12 @@ export function present(def, result) {
   }
 }
 
+// An IME uses Escape to dismiss its own candidate list.
+export function dismiss(event) {
+  return event.key === 'Escape' && !event.defaultPrevented && !event.isComposing &&
+    !event.nativeEvent?.isComposing && event.keyCode !== 229 && event.nativeEvent?.keyCode !== 229
+}
+
 export function subscribeResults(def) {
   const views = new Map()
   return {
@@ -64,6 +70,9 @@ function client(require, def) {
     help: ['Help', '帮助'],
     bytes: ['Bytes', '字节'],
     empty: ['Empty file', '空文件'],
+    copy: def.reader ? ['Copy segment', '复制本段'] : ['Copy report', '复制报告'],
+    copied: def.reader ? ['Segment copied', '本段已复制'] : ['Report copied', '报告已复制'],
+    blocked: ['Copy unavailable. Select the result text to copy it.', '无法复制，请手动选取结果文字。'],
     error: ['Check input', '请检查输入'],
     failure: [
       'Cannot run this command. Check your connection and retry.',
@@ -139,8 +148,8 @@ function client(require, def) {
               if (/未保存|could not be saved/iu.test(result.content))
                 setNotice(t('unsaved.' + (nextLanguage ? 'zh' : 'en')))
               if (view.page) result = { ...view, zh: nextLanguage }
-              else if (!view.error && view.content.startsWith('LX') && view.content.includes('\n')) {
-                const key = def.reader ? 'help' : 'show'
+              else if ((!def.reader && view.error) || (!view.error && view.content.startsWith('LX') && view.content.includes('\n'))) {
+                const key = def.reader || view.help ? 'help' : 'show'
                 result = await issue(key)
               }
             }
@@ -162,6 +171,18 @@ function client(require, def) {
             },
             label,
           )
+        async function copyResult() {
+          const key = epoch.current
+          try {
+            await navigator.clipboard.writeText(view.content)
+            if (key === epoch.current) setNotice(tr('copied'))
+          } catch {
+            if (key === epoch.current) setNotice(tr('blocked'))
+          }
+        }
+        const copy = !error && !view.help && view.content && (!def.reader || page)
+          ? button(tr('copy'), copyResult)
+          : null
         const range = page ? tr('bytes') + ' [' + page.start + ', ' + page.end + ') / ' + page.total : ''
         const progress = page ? (page.total ? (100 * page.end) / page.total : 100) : 0
         const label = page
@@ -232,6 +253,7 @@ function client(require, def) {
               className: 'lx-main',
               disabled: busy || (!input.trim() && !def.allowEmpty),
             }),
+            copy,
             ...(def.extra || []).map(([key, en, cn]) => button(zh ? cn : en, () => act(key), { key })),
           )
         const footer = page
@@ -240,6 +262,7 @@ function client(require, def) {
               { className: 'lx-bar' },
               h('span', { role: 'status', className: 'lx-position' }, label),
               h('span', { className: 'lx-spacer' }),
+              copy,
               button(page.next ? tr('stop') : tr('help'), () => act(page.next ? 'stop' : 'help')),
               page.next ? button(tr('next'), () => act('next'), { className: 'lx-main' }) : null,
             )
@@ -253,7 +276,7 @@ function client(require, def) {
             'aria-label': tr('title'),
             'aria-busy': busy,
             onKeyDown: (e) => {
-              if (e.key === 'Escape') {
+              if (dismiss(e)) {
                 e.preventDefault()
                 e.stopPropagation()
                 close()
@@ -311,7 +334,7 @@ function client(require, def) {
 }
 
 const css = [
-  '@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;background:color-mix(in srgb,currentColor 2.5%,transparent);font-size:14px;color:inherit;line-height:1.5;font-variant-numeric:tabular-nums}',
+  '@self{box-sizing:border-box;width:100%;min-width:0;text-align:left;margin:0 0 10px;padding:12px 14px;display:flex;flex-direction:column;gap:10px;border:1px solid color-mix(in srgb,currentColor 19%,transparent);border-radius:16px;color-scheme:light dark;background:light-dark(#ffffff,#101d28);font-size:14px;color:light-dark(#112431,#effaff);line-height:1.5;font-variant-numeric:tabular-nums}',
   '@self *{box-sizing:border-box}',
   '@self .lx-bar,@self .lx-switch{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0}',
   '@self .lx-switch{gap:0;background:color-mix(in srgb,currentColor 6%,transparent);padding:2px;border-radius:9px}',
@@ -320,7 +343,7 @@ const css = [
   '@self .lx-data{user-select:text;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:clamp(90px,24vh,280px);padding:10px 12px;border-radius:8px;background:color-mix(in srgb,currentColor 4.6%,transparent);font:13px/1.62 ui-monospace,Consolas,monospace;overscroll-behavior:contain}',
   '@self .lx-data.lx-intro{font:inherit;background:none;padding:1px 0 3px}',
   '@self .lx-detail{font-size:13px;margin-top:4px;opacity:.86}',
-  '@self .lx-warning{border-inline-start:3px solid #cf741d}',
+  '@self .lx-warning{border-inline-start:3px solid light-dark(#65428b,#c3adff)}',
   '@self .lx-track{height:4px;border-radius:4px;background:color-mix(in srgb,currentColor 9%,transparent);overflow:hidden}',
   '@self .lx-track>div{height:100%;background:#199777}',
   '@self input,@self button{min-height:34px;color:inherit;font:inherit;line-height:1.4;padding:6px 11px;background:transparent;border:1px solid color-mix(in srgb,currentColor 22%,transparent);border-radius:8px}',
@@ -426,7 +449,7 @@ function inspector(require,def) {
     const label=head.startsWith(def.identity+' · ')?head.slice(def.identity.length+3):head
     return h('section',{
      'data-lx-panel':def.id,lang:zh?'zh-CN':'en',role:'region','aria-label':tr('title'),'aria-busy':busy,
-     onKeyDown:e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();reset(null)}}},
+     onKeyDown:e=>{if(dismiss(e)){e.preventDefault();e.stopPropagation();reset(null)}}},
      h('style',null,css.replaceAll('@self',selector)),
      h('div',{className:'lx-bar'},
       h('svg',{width:26,height:26,viewBox:'0 0 24 24','aria-hidden':true,fill:'none',stroke:'currentColor',strokeWidth:1.7,strokeLinejoin:'round',strokeLinecap:'round'},h('path',{d:def.path})),
@@ -472,8 +495,8 @@ const inspectionStyles=[
 export function artifact(def) {
   const modern = def.version === "0.2.0"
   const current = def.version === "0.4.0"
-  const code = current ? [present, subscribeResults, readReport, selectRows, workbench]
-    : [present, subscribeResults, modern ? inspector : client]
+  const code = current ? [present, subscribeResults, dismiss, readReport, selectRows, workbench]
+    : [present, subscribeResults, dismiss, modern ? inspector : client]
   const functions = code
     .map((fn) => fn.toString().replaceAll('\r\n', '\n'))
     .join('\n\n')

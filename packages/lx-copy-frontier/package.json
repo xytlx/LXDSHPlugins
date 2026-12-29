@@ -1,6 +1,6 @@
 {
   "name": "lx-copy-frontier",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare a saved paste with its source and find the first missing UTF-8 byte, line and column.",
   "author": "xytlx",

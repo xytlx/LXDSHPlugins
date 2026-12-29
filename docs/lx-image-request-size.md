@@ -1,6 +1,6 @@
 # LXImageRequestSize · Image request budget / 图片请求体积预算
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-image-request-size-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-request-size/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-image-request-size-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-request-size/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Reads up to 64 KiB of each PNG, GIF, JPEG or WebP header. Headers cannot establi
 
 读取每个 PNG、GIF、JPEG 或 WebP 文件前 64 KiB 的格式与尺寸，不保证图片完整。按每张图单独计算 Base64，未计入 JSON、网址、其他字段和服务端处理。预算支持正整数 B、KiB 或 MiB。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

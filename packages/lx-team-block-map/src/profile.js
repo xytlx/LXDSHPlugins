@@ -33,7 +33,7 @@ export default {
   "noInput": true,
   "allowEmpty": true,
   "history": true,
-  "tone": "#475634",
+  "tone": "#206248",
   "path": "M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4",
   "detail": [
     "Read the latest visible revision for each task and use @ to locate the event.",

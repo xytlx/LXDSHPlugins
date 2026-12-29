@@ -1,6 +1,6 @@
 # LXImageEviction · Offloaded image locator / 历史图片卸载定位
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-image-eviction-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-eviction/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-image-eviction-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-image-eviction/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Check
 
 限本会话最近 2,048 条事件，排除分支继承记录。核对最多 30,000 条图片引用。范围之外的事件标为回合未知。不打开或恢复图片字节，不能据历史记录断言服务商当前可见性。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

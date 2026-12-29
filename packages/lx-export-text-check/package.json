@@ -1,6 +1,6 @@
 {
   "name": "lx-export-text-check",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare original text with an extracted export and locate the first meaningful change.",
   "author": "xytlx",

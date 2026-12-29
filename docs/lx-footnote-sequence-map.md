@@ -1,6 +1,6 @@
 # LXFootnoteSequenceMap · Footnote renumbering / 脚注引用重排
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-footnote-sequence-map-0.4.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-footnote-sequence-map/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-footnote-sequence-map-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-footnote-sequence-map/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 

@@ -1,6 +1,6 @@
 # LXDeliveryTrail · Presented file history / 交付文件回溯
 
-[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.0/lx-delivery-trail-0.3.0.tgz) · [Full instructions / 安装与卸载](../packages/lx-delivery-trail/README.md) · [All plugins / 全部插件](../README.md)
+[Download / 下载 `.tgz`](https://github.com/xytlx/LXDSHPlugins/releases/download/v0.4.1/lx-delivery-trail-0.4.1.tgz) · [Full instructions / 安装与卸载](../packages/lx-delivery-trail/README.md) · [All plugins / 全部插件](../README.md)
 
 ## English
 
@@ -38,4 +38,4 @@ Only the last 2,048 events in this session, excluding an inherited prefix. Uses 
 
 限本会话最近 2,048 条事件，排除分支继承记录。读取文件呈交事件，最多 5,000 项。统一斜杠后按记录路径归并，不打开文件。不能证明下载成功、文件版本或文件实际身份。过长名称可能缩略。仅保存语言偏好。本会话可在 10 分钟内重新显示上次报告。
 
-Windows · DSH Web 0.3.0-rc.5 · Synthetic local samples / 合成本地样例
+Windows · DSH Web 0.4.0-rc.1 · Synthetic local samples / 合成本地样例

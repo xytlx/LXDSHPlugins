@@ -1,6 +1,6 @@
 {
   "name": "lx-reply-wait-chart",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Compare first-token waits against a budget and locate slow streaks and the nearest-rank P95.",
   "author": "xytlx",

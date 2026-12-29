@@ -1,6 +1,6 @@
 {
   "name": "lx-quote-evidence-kit",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check quotations against declared source lines and separate whitespace changes from mismatches.",
   "author": "xytlx",

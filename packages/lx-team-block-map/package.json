@@ -1,6 +1,6 @@
 {
   "name": "lx-team-block-map",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Check team task prerequisites for open chains, missing tasks and cycles.",
   "author": "xytlx",

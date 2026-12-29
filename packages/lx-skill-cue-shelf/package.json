@@ -1,6 +1,6 @@
 {
   "name": "lx-skill-cue-shelf",
-  "version": "0.3.0",
+  "version": "0.4.1",
   "type": "module",
   "description": "Find registered skills by task words and separate user and model entry points.",
   "author": "xytlx",

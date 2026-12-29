@@ -31,7 +31,7 @@ export default {
   ],
   "example": "soil density",
   "history": true,
-  "tone": "#82432b",
+  "tone": "#0c6081",
   "path": "M3 5h5v5H4l2 3m5-8h5v5h-4l2 3M19 17a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-1 3 3 2",
   "detail": [
     "Enter a phrase. Matches that differ only in spaces or line breaks get their own label.",
